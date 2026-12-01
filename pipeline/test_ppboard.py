@@ -52,6 +52,8 @@ class Snapshot(unittest.TestCase):
             self.assertTrue(os.path.exists(p))
             self.assertEqual(B.latest("2026-12-01", raw=t), p)
             self.assertEqual(json.load(open(p))["counts"], {"CS2": 5})
+            rawf = json.load(open(p[:-5] + ".raw.json"))
+            self.assertEqual(len(rawf["leagues"]["CS2"]["data"]), 7)          # the unfiltered feed: the alternate and the other stat are still there
 
 
 if __name__ == "__main__":

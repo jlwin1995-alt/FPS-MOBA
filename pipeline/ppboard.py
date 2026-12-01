@@ -1,6 +1,6 @@
 """Snapshot PrizePicks' board and check the frozen lines against it.
 
-  python -m pipeline.ppboard --snapshot --slate 2026-12-01       # fetch CS2/VAL/LOL/DOTA now -> data/raw/prizepicks/<slate>/<UTC stamp>.json
+  python -m pipeline.ppboard --snapshot --slate 2026-12-01       # fetch CS2/VAL/LOL/DOTA now -> data/raw/prizepicks/<slate>/<UTC stamp>.json (parsed) and <UTC stamp>.raw.json (the feed as returned)
   python -m pipeline.ppboard --compare  --slate 2026-12-01       # latest snapshot vs the frozen Log lines -> data/raw/prizepicks/<slate>/moves.json
   python -m pipeline.ppboard --snapshot --compare --slate ...    # both; --feed-file F.json --title CS2 reads a saved board instead of the network
 
@@ -17,14 +17,16 @@ LOG = "site/data/log"
 
 def snapshot(slate, feed_file=None, title=None, raw=RAW, now=None):
     now = now or datetime.now(timezone.utc)
-    legs, skipped, got = [], {}, {}
+    legs, skipped, got, raws = [], {}, {}, {}
     if feed_file:
-        l, s = PP.parse(json.load(open(feed_file)), title or "CS2")
+        raws[title or "CS2"] = json.load(open(feed_file))
+        l, s = PP.parse(raws[title or "CS2"], title or "CS2")
         legs, skipped, got = l, s, {title or "CS2": len(l)}
     else:
         for t in PP.LEAGUES:
             try:
-                l, s = PP.board(t)
+                raws[t] = PP.raw_board(t)
+                l, s = PP.parse(raws[t], t)
             except Exception as e:
                 print(f"ppboard: {t} board unavailable ({type(e).__name__}: {e}); skipped")
                 continue
@@ -38,6 +40,8 @@ def snapshot(slate, feed_file=None, title=None, raw=RAW, now=None):
     path = f"{raw}/{slate}/{now.strftime('%Y%m%dT%H%M%SZ')}.json"
     os.makedirs(os.path.dirname(path), exist_ok=True)
     json.dump(dict(schema=1, slate=slate, captured_utc=now.isoformat(timespec="seconds"), counts=got, skipped=skipped, legs=legs), open(path, "w"))
+    # the unfiltered feed, as returned (every stat type, alternates, combos): for anyone who needs markets the parser skips
+    json.dump(dict(schema=1, slate=slate, captured_utc=now.isoformat(timespec="seconds"), source=PP.BASE + "/projections", leagues=raws), open(path[:-5] + ".raw.json", "w"))
     print(f"ppboard: {len(legs)} lines {got} -> {path}" + (f"; skipped {skipped}" if skipped else ""))
     return path
 
@@ -68,7 +72,7 @@ def compare(log_legs, snap):
 
 
 def latest(slate, raw=RAW):
-    fs = sorted(f for f in glob.glob(f"{raw}/{slate}/*.json") if not f.endswith("moves.json"))
+    fs = sorted(f for f in glob.glob(f"{raw}/{slate}/*.json") if not f.endswith(("moves.json", ".raw.json")))
     return fs[-1] if fs else None
 
 

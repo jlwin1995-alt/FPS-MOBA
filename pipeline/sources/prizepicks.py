@@ -55,8 +55,12 @@ def parse(d, title):
     return legs, skipped
 
 
-def board(title, league_id=None):
-    """one league's board -> (legs, skipped). Raises Refused / URL errors; the caller decides what a failure means."""
+def raw_board(title, league_id=None):
+    """one league's board exactly as the feed returned it ({data, included, ...}). Raises Refused / URL errors; the caller decides what a failure means."""
     lid = league_id or LEAGUES[title]
-    d = json.loads(fetch(f"{BASE}/projections?league_id={lid}&per_page=10000&single_stat=true"))
-    return parse(d, title)
+    return json.loads(fetch(f"{BASE}/projections?league_id={lid}&per_page=10000&single_stat=true"))
+
+
+def board(title, league_id=None):
+    """one league's board -> (legs, skipped)."""
+    return parse(raw_board(title, league_id), title)
