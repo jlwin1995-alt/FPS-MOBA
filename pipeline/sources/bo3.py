@@ -40,7 +40,7 @@ def match_maps(m):
             sp = r.get("steam_profile") or {}
             pl = sp.get("player") or {}
             players.append(dict(name=pl.get("nickname") or sp.get("nickname"), alias=sp.get("nickname"), team=(r.get("team_clan") or {}).get("clan_name") or r.get("clan_name"),
-                                kills=r["kills"], hs=r["headshots"], deaths=r["death"], steam=sp.get("steam_id_64")))
+                                kills=r["kills"], hs=r["headshots"], deaths=r["death"], fk=r.get("first_kills"), fd=r.get("first_death"), steam=sp.get("steam_id_64")))
         maps.append(dict(n=g["number"], map=g["map_name"], rounds=g["rounds_count"], winner=g["winner_clan_name"], score=[g["winner_clan_score"], g["loser_clan_score"]], state=g["state"], players=players))
         for p in players:
             per_player_games.setdefault(p["steam"], []).append(p["kills"])

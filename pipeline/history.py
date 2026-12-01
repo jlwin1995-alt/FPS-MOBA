@@ -4,7 +4,7 @@
   python -m pipeline.history --recent 3                              # the daily job: the last 3 days
 
 One file per start date, `data/raw/history/cs2/<YYYY-MM-DD>.jsonl`, one line per match:
-  {id, slug, start, ok, maps:[{n, map, rounds, ok, players:[{name, alias, team, kills, hs}]}]}
+  {id, slug, start, ok, maps:[{n, map, rounds, ok, players:[{name, alias, team, kills, hs, fk, fd}]}]}   (fk, fd: first kills and first deaths)
 `ok` on a map is bo3's own identity check (10 players 5 v 5, kills vs deaths, hs <= kills, rounds add up) from pipeline.sources.bo3; a map with no player rows
 (lower-tier events) is kept with `ok` false and no players so it is not fetched again. Matches that started within the last 3 days are re-fetched, because stats can
 arrive late. Nothing here touches a frozen Log, a play or a rule.
@@ -21,7 +21,7 @@ def compact(m, r):
     for g, ck in zip(r["maps"], r["checks"]):
         ok = bool(g["players"]) and ck["players_ok"] and ck["kills_vs_deaths_ok"] and ck["hs_le_kills"] and ck["rounds_ok"]
         maps.append(dict(n=g["n"], map=g["map"], rounds=g["rounds"], ok=bool(ok),
-                         players=[dict(name=p["name"], alias=p["alias"], team=p["team"], kills=p["kills"], hs=p["hs"]) for p in g["players"]]))
+                         players=[dict(name=p["name"], alias=p["alias"], team=p["team"], kills=p["kills"], hs=p["hs"], fk=p.get("fk"), fd=p.get("fd")) for p in g["players"]]))
     return dict(id=m["id"], slug=m["slug"], start=m["start_date"], ok=bool(maps) and all(x["ok"] for x in maps) and not r["route2"]["mismatched"], maps=maps)
 
 
@@ -50,7 +50,8 @@ def run(since, until, d=DIR, now=None, fetch=lambda a, b: bo3.finished_matches(a
     for m in ms:
         day = m["start_date"][:10]
         old = have[day].get(m["id"])
-        if old and (old["start"] < fresh or old["ok"]):
+        stale = bool(old) and old["ok"] and any("fk" not in p for g in old["maps"] for p in g["players"])      # stored before first kills were kept
+        if old and (old["start"] < fresh or old["ok"]) and not stale:
             continue
         try:
             rec = compact(m, maps(m))
