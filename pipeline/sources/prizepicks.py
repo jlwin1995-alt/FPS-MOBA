@@ -7,17 +7,18 @@ from .http import fetch, Refused
 
 BASE = "https://partner-api.prizepicks.com"
 LEAGUES = {"CS2": 265, "VAL": 159, "LOL": 121, "DOTA": 174}        # league ids from /leagues (checked 2026-11-30)
-_STAT = re.compile(r"^maps?\s+(\d)(?:\s*-\s*(\d))?\s+(kills|headshots)$", re.I)
+_STAT = re.compile(r"^maps?\s+(\d)(?:\s*-\s*(\d))?\s+(kills|headshots|first\s*bloods?)$", re.I)
 
 
 def market(stat_type):
-    """'MAPS 1-2 Headshots' -> 'Maps 1-2 HS', 'MAP 1 Kills' -> 'Map 1 Kills'; None for any stat the model does not price."""
+    """'MAPS 1-2 Headshots' -> 'Maps 1-2 HS', 'MAP 1 Kills' -> 'Map 1 Kills', 'MAPS 1-2 First Bloods' -> 'Maps 1-2 FB'; None for any stat the model does not price."""
     m = _STAT.match((stat_type or "").strip())
     if not m:
         return None
     a, b, what = m.groups()
     span = f"Maps {a}-{b}" if b else f"Map {a}"
-    return f"{span} {'HS' if what.lower() == 'headshots' else 'Kills'}"
+    w = what.lower()
+    return f"{span} {'HS' if w == 'headshots' else 'Kills' if w == 'kills' else 'FB'}"
 
 
 def opponent(desc):
