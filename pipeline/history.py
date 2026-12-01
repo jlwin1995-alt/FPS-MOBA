@@ -37,7 +37,7 @@ def save_day(day, recs, d=DIR):
             f.write(json.dumps(r, separators=(",", ":")) + "\n")
 
 
-def run(since, until, d=DIR, now=None, fetch=bo3.finished_matches, maps=bo3.match_maps):
+def run(since, until, d=DIR, now=None, fetch=lambda a, b: bo3.finished_matches(a, b, max_pages=80), maps=bo3.match_maps):
     now = now or datetime.now(timezone.utc)
     fresh = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%S")
     ms = sorted(fetch(since, until), key=lambda m: m["start_date"])
