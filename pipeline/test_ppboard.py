@@ -19,6 +19,8 @@ class Parse(unittest.TestCase):
         self.assertEqual(len(legs), 5)
         self.assertEqual(skipped, {"alternate line": 1, "stat Fantasy Score": 1})
         self.assertTrue(all(l["start"].endswith("+00:00") for l in legs))
+        self.assertEqual(PP.opponent("100 Thieves MAPS 1-2"), "100 Thieves")
+        self.assertTrue(all(l["opp"] and l["opp"] != l["team"] for l in legs))
 
 
 class Compare(unittest.TestCase):

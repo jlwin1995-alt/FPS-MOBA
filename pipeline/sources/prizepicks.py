@@ -20,6 +20,11 @@ def market(stat_type):
     return f"{span} {'HS' if what.lower() == 'headshots' else 'Kills'}"
 
 
+def opponent(desc):
+    """The board's description names the OPPONENT, not the player's team: 'MIBR MAPS 1-2' on a Nemiga player means Nemiga v MIBR."""
+    return re.sub(r"\s+maps?\s+\d.*$", "", desc or "", flags=re.I).strip() or None
+
+
 def parse(d, title):
     """-> (legs, skipped). legs: standard, pre-game, single-player lines in our markets; skipped: {reason: count}."""
     inc = {(i["type"], i["id"]): i["attributes"] for i in d.get("included", [])}
@@ -42,7 +47,7 @@ def parse(d, title):
             if not pl or pl.get("combo") or "/" in (pl.get("team") or ""):
                 skipped["combo or no player"] = skipped.get("combo or no player", 0) + 1
                 continue
-            legs.append(dict(title=title, player=pl.get("display_name") or pl["name"], team=pl.get("team"), market=mk, line=float(a["line_score"]),
+            legs.append(dict(title=title, player=pl.get("display_name") or pl["name"], team=pl.get("team"), opp=opponent(a.get("description")), market=mk, line=float(a["line_score"]),
                              desc=a.get("description"), start=datetime.fromisoformat(a["start_time"]).astimezone(timezone.utc).isoformat(timespec="seconds"),
                              updated=a.get("updated_at") or ""))
         except (KeyError, TypeError, ValueError):
