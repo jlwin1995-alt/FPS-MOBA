@@ -52,7 +52,7 @@ def board(league_id):
         if a["odds_type"] != "standard" or a["status"] != "pre_game" or a.get("is_live") or a.get("in_game"): continue
         pl = players[("new_player", p["relationships"]["new_player"]["data"]["id"])]
         if pl.get("combo") or "/" in (pl.get("team") or ""): continue
-        out.append(dict(player=pl["display_name"], team=pl["team"], opp=re.sub(r"\s+maps?\s+\d.*$", "", a["description"], flags=re.I),
+        out.append(dict(player=pl.get("display_name") or pl["name"], team=pl["team"], opp=re.sub(r"\s+maps?\s+\d.*$", "", a["description"], flags=re.I),
                         market=a["stat_type"], line=float(a["line_score"]),
                         start_utc=datetime.fromisoformat(a["start_time"]).astimezone(timezone.utc).isoformat()))
     return out
