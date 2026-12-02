@@ -3,14 +3,14 @@
   "2026-10-16",
   "2026-12-01"
  ],
- "legs": 6663,
- "observations": 6381,
- "players": 797,
+ "legs": 6672,
+ "observations": 6390,
+ "players": 806,
  "min_n": 8,
  "shrink": {
-  "tau": 0.167,
-  "within_sd": 0.3673,
-  "shrink_k": 4.84
+  "tau": 0.1671,
+  "within_sd": 0.3671,
+  "shrink_k": 4.83
  },
  "walk_forward": {
   "over_rate_of_legs": {
@@ -25,8 +25,8 @@
     "rate": 0.46
    },
    "NONE": {
-    "over": 2999,
-    "n": 6010,
+    "over": 3006,
+    "n": 6019,
     "rate": 0.499
    }
   },
@@ -43,7 +43,7 @@
    "err_vs_line": 0.6695,
    "se_line": 0.2401,
    "err_vs_proj": 0.4704,
-   "shrunk_vs_line": 0.465,
+   "shrunk_vs_line": 0.4653,
    "z": 5.04,
    "K": {
     "matches": 11,
@@ -60,7 +60,7 @@
    "err_vs_line": 0.4188,
    "se_line": 0.1785,
    "err_vs_proj": 0.2291,
-   "shrunk_vs_line": 0.3052,
+   "shrunk_vs_line": 0.3054,
    "z": 3.51,
    "K": {
     "matches": 13,
@@ -77,7 +77,7 @@
    "err_vs_line": 0.4128,
    "se_line": 0.1084,
    "err_vs_proj": 0.2987,
-   "shrunk_vs_line": 0.3008,
+   "shrunk_vs_line": 0.301,
    "z": 3.46,
    "K": {
     "matches": 13,
@@ -94,7 +94,7 @@
    "err_vs_line": 0.3463,
    "se_line": 0.1507,
    "err_vs_proj": 0.2187,
-   "shrunk_vs_line": 0.2524,
+   "shrunk_vs_line": 0.2525,
    "z": 2.9,
    "K": {
     "matches": 13,
@@ -111,7 +111,7 @@
    "err_vs_line": 0.3663,
    "se_line": 0.1902,
    "err_vs_proj": 0.0546,
-   "shrunk_vs_line": 0.2544,
+   "shrunk_vs_line": 0.2546,
    "z": 2.76,
    "K": {
     "matches": 11,
@@ -128,8 +128,8 @@
    "err_vs_line": 0.3091,
    "se_line": 0.0754,
    "err_vs_proj": 0.1954,
-   "shrunk_vs_line": 0.2297,
-   "z": 2.71,
+   "shrunk_vs_line": 0.2298,
+   "z": 2.72,
    "K": {
     "matches": 7,
     "err_vs_line": 0.2735
@@ -149,7 +149,7 @@
    "err_vs_line": 0.3382,
    "se_line": 0.2139,
    "err_vs_proj": 0.1961,
-   "shrunk_vs_line": 0.241,
+   "shrunk_vs_line": 0.2411,
    "z": 2.69,
    "K": {
     "matches": 12,
@@ -166,7 +166,7 @@
    "err_vs_line": -0.2054,
    "se_line": 0.0538,
    "err_vs_proj": -0.1958,
-   "shrunk_vs_line": -0.1731,
+   "shrunk_vs_line": -0.1732,
    "z": -2.62,
    "K": {
     "matches": 13,
@@ -187,7 +187,7 @@
    "err_vs_line": -0.1986,
    "se_line": 0.0646,
    "err_vs_proj": -0.1605,
-   "shrunk_vs_line": -0.1674,
+   "shrunk_vs_line": -0.1675,
    "z": -2.53,
    "K": {
     "matches": 13,
@@ -208,7 +208,7 @@
    "err_vs_line": 0.1616,
    "se_line": 0.0476,
    "err_vs_proj": 0.1354,
-   "shrunk_vs_line": 0.1424,
+   "shrunk_vs_line": 0.1425,
    "z": 2.48,
    "K": {
     "matches": 18,
@@ -229,7 +229,7 @@
    "err_vs_line": 0.241,
    "se_line": 0.0685,
    "err_vs_proj": 0.2251,
-   "shrunk_vs_line": 0.1899,
+   "shrunk_vs_line": 0.19,
    "z": 2.47,
    "K": {
     "matches": 10,
@@ -250,7 +250,7 @@
    "err_vs_line": 0.2933,
    "se_line": 0.1592,
    "err_vs_proj": 0.2282,
-   "shrunk_vs_line": 0.2137,
+   "shrunk_vs_line": 0.2139,
    "z": 2.46,
    "K": {
     "matches": 13,
@@ -267,7 +267,7 @@
    "err_vs_line": 0.3361,
    "se_line": 0.0974,
    "err_vs_proj": 0.2274,
-   "shrunk_vs_line": 0.2265,
+   "shrunk_vs_line": 0.2267,
    "z": 2.38,
    "K": {
     "matches": 5,
@@ -288,8 +288,8 @@
    "err_vs_line": 0.3061,
    "se_line": 0.252,
    "err_vs_proj": 0.1931,
-   "shrunk_vs_line": 0.2126,
-   "z": 2.3,
+   "shrunk_vs_line": 0.2127,
+   "z": 2.31,
    "K": {
     "matches": 11,
     "err_vs_line": 0.3061
@@ -305,7 +305,7 @@
    "err_vs_line": -0.2587,
    "se_line": 0.0971,
    "err_vs_proj": -0.2319,
-   "shrunk_vs_line": -0.1923,
+   "shrunk_vs_line": -0.1924,
    "z": -2.27,
    "K": {
     "matches": 7,
@@ -326,7 +326,7 @@
    "err_vs_line": -0.3152,
    "se_line": 0.0757,
    "err_vs_proj": -0.3488,
-   "shrunk_vs_line": -0.2125,
+   "shrunk_vs_line": -0.2126,
    "z": -2.23,
    "K": {
     "matches": 5,
@@ -347,11 +347,32 @@
    "err_vs_line": 0.246,
    "se_line": 0.145,
    "err_vs_proj": 0.0764,
-   "shrunk_vs_line": 0.1828,
+   "shrunk_vs_line": 0.1829,
    "z": 2.16,
    "K": {
     "matches": 14,
     "err_vs_line": 0.246
+   },
+   "flag": "OVER"
+  },
+  {
+   "player": "m1N1",
+   "title": "CS2",
+   "matches": 10,
+   "legs": 10,
+   "over_rate": 0.8,
+   "err_vs_line": 0.3034,
+   "se_line": 0.0944,
+   "err_vs_proj": 0.2486,
+   "shrunk_vs_line": 0.2046,
+   "z": 2.15,
+   "K": {
+    "matches": 5,
+    "err_vs_line": 0.3743
+   },
+   "HS": {
+    "matches": 5,
+    "err_vs_line": 0.2324
    },
    "flag": "OVER"
   },
@@ -364,7 +385,7 @@
    "err_vs_line": -0.3031,
    "se_line": 0.0832,
    "err_vs_proj": -0.2922,
-   "shrunk_vs_line": -0.2043,
+   "shrunk_vs_line": -0.2044,
    "z": -2.14,
    "K": {
     "matches": 5,
@@ -375,27 +396,6 @@
     "err_vs_line": -0.3342
    },
    "flag": "UNDER"
-  },
-  {
-   "player": "m1N1",
-   "title": "CS2",
-   "matches": 10,
-   "legs": 10,
-   "over_rate": 0.8,
-   "err_vs_line": 0.3034,
-   "se_line": 0.0944,
-   "err_vs_proj": 0.2486,
-   "shrunk_vs_line": 0.2044,
-   "z": 2.14,
-   "K": {
-    "matches": 5,
-    "err_vs_line": 0.3743
-   },
-   "HS": {
-    "matches": 5,
-    "err_vs_line": 0.2324
-   },
-   "flag": "OVER"
   },
   {
    "player": "Soulfly",
@@ -427,7 +427,7 @@
    "err_vs_line": 0.2872,
    "se_line": 0.0514,
    "err_vs_proj": 0.2769,
-   "shrunk_vs_line": 0.1936,
+   "shrunk_vs_line": 0.1937,
    "z": 2.03,
    "K": {
     "matches": 5,
@@ -448,11 +448,32 @@
    "err_vs_line": 0.2672,
    "se_line": 0.2379,
    "err_vs_proj": 0.2173,
-   "shrunk_vs_line": 0.1856,
+   "shrunk_vs_line": 0.1857,
    "z": 2.01,
    "K": {
     "matches": 11,
     "err_vs_line": 0.2672
+   },
+   "flag": "OVER"
+  },
+  {
+   "player": "ultimate",
+   "title": "CS2",
+   "matches": 13,
+   "legs": 13,
+   "over_rate": 0.846,
+   "err_vs_line": 0.2343,
+   "se_line": 0.0803,
+   "err_vs_proj": 0.2211,
+   "shrunk_vs_line": 0.1709,
+   "z": 1.97,
+   "K": {
+    "matches": 8,
+    "err_vs_line": 0.2936
+   },
+   "HS": {
+    "matches": 5,
+    "err_vs_line": 0.1395
    },
    "flag": "OVER"
   },
@@ -478,27 +499,6 @@
    "flag": "UNDER"
   },
   {
-   "player": "ultimate",
-   "title": "CS2",
-   "matches": 13,
-   "legs": 13,
-   "over_rate": 0.846,
-   "err_vs_line": 0.2343,
-   "se_line": 0.0803,
-   "err_vs_proj": 0.2211,
-   "shrunk_vs_line": 0.1708,
-   "z": 1.96,
-   "K": {
-    "matches": 8,
-    "err_vs_line": 0.2936
-   },
-   "HS": {
-    "matches": 5,
-    "err_vs_line": 0.1395
-   },
-   "flag": "OVER"
-  },
-  {
    "player": "bluewh1te",
    "title": "CS2",
    "matches": 14,
@@ -507,7 +507,7 @@
    "err_vs_line": 0.2185,
    "se_line": 0.0836,
    "err_vs_proj": 0.2433,
-   "shrunk_vs_line": 0.1624,
+   "shrunk_vs_line": 0.1625,
    "z": 1.92,
    "K": {
     "matches": 7,
@@ -549,7 +549,7 @@
    "err_vs_line": -0.1966,
    "se_line": 0.0425,
    "err_vs_proj": -0.1905,
-   "shrunk_vs_line": -0.1509,
+   "shrunk_vs_line": -0.151,
    "z": -1.88,
    "K": {
     "matches": 8,
@@ -570,7 +570,7 @@
    "err_vs_line": 0.1894,
    "se_line": 0.0788,
    "err_vs_proj": 0.2347,
-   "shrunk_vs_line": 0.1474,
+   "shrunk_vs_line": 0.1475,
    "z": 1.88,
    "K": {
     "matches": 9,
@@ -591,7 +591,7 @@
    "err_vs_line": -0.1433,
    "se_line": 0.0746,
    "err_vs_proj": -0.1391,
-   "shrunk_vs_line": -0.1215,
+   "shrunk_vs_line": -0.1216,
    "z": -1.87,
    "K": {
     "matches": 14,
@@ -612,7 +612,7 @@
    "err_vs_line": -0.3023,
    "se_line": 0.0915,
    "err_vs_proj": -0.3293,
-   "shrunk_vs_line": -0.1884,
+   "shrunk_vs_line": -0.1885,
    "z": -1.84,
    "K": {
     "matches": 4,
@@ -633,7 +633,7 @@
    "err_vs_line": 0.2434,
    "se_line": 0.1542,
    "err_vs_proj": 0.1627,
-   "shrunk_vs_line": 0.1691,
+   "shrunk_vs_line": 0.1692,
    "z": 1.83,
    "K": {
     "matches": 11,
@@ -650,7 +650,7 @@
    "err_vs_line": 0.1842,
    "se_line": 0.0597,
    "err_vs_proj": 0.1232,
-   "shrunk_vs_line": 0.1414,
+   "shrunk_vs_line": 0.1415,
    "z": 1.76,
    "K": {
     "matches": 8,
@@ -671,7 +671,7 @@
    "err_vs_line": 0.1678,
    "se_line": 0.1057,
    "err_vs_proj": 0.244,
-   "shrunk_vs_line": 0.1322,
+   "shrunk_vs_line": 0.1323,
    "z": 1.72,
    "K": {
     "matches": 9,
@@ -713,8 +713,8 @@
    "err_vs_line": 0.2224,
    "se_line": 0.085,
    "err_vs_proj": 0.2095,
-   "shrunk_vs_line": 0.1545,
-   "z": 1.67,
+   "shrunk_vs_line": 0.1546,
+   "z": 1.68,
    "K": {
     "matches": 6,
     "err_vs_line": 0.2596
@@ -776,7 +776,7 @@
    "err_vs_line": -0.1241,
    "se_line": 0.047,
    "err_vs_proj": -0.123,
-   "shrunk_vs_line": -0.1058,
+   "shrunk_vs_line": -0.1059,
    "z": -1.65,
    "K": {
     "matches": 14,
@@ -789,6 +789,23 @@
    "flag": "UNDER"
   },
   {
+   "player": "Kiritych~",
+   "title": "DOTA",
+   "matches": 10,
+   "legs": 10,
+   "over_rate": 0.2,
+   "err_vs_line": -0.2327,
+   "se_line": 0.1275,
+   "err_vs_proj": -0.1322,
+   "shrunk_vs_line": -0.1569,
+   "z": -1.65,
+   "K": {
+    "matches": 10,
+    "err_vs_line": -0.2327
+   },
+   "flag": "UNDER"
+  },
+  {
    "player": "bL4SEZ",
    "title": "CS2",
    "matches": 9,
@@ -797,7 +814,7 @@
    "err_vs_line": -0.2494,
    "se_line": 0.1078,
    "err_vs_proj": -0.2236,
-   "shrunk_vs_line": -0.1622,
+   "shrunk_vs_line": -0.1623,
    "z": -1.64,
    "K": {
     "matches": 5,
@@ -810,23 +827,6 @@
    "flag": "UNDER"
   },
   {
-   "player": "Kiritych~",
-   "title": "DOTA",
-   "matches": 10,
-   "legs": 10,
-   "over_rate": 0.2,
-   "err_vs_line": -0.2327,
-   "se_line": 0.1275,
-   "err_vs_proj": -0.1322,
-   "shrunk_vs_line": -0.1568,
-   "z": -1.64,
-   "K": {
-    "matches": 10,
-    "err_vs_line": -0.2327
-   },
-   "flag": "UNDER"
-  },
-  {
    "player": "ztr",
    "title": "CS2",
    "matches": 13,
@@ -835,7 +835,7 @@
    "err_vs_line": 0.193,
    "se_line": 0.0911,
    "err_vs_proj": 0.1313,
-   "shrunk_vs_line": 0.1407,
+   "shrunk_vs_line": 0.1408,
    "z": 1.62,
    "K": {
     "matches": 7,
@@ -856,7 +856,7 @@
    "err_vs_line": -0.1571,
    "se_line": 0.0456,
    "err_vs_proj": -0.088,
-   "shrunk_vs_line": -0.1238,
+   "shrunk_vs_line": -0.1239,
    "z": -1.61,
    "K": {
     "matches": 9,
@@ -898,7 +898,7 @@
    "err_vs_line": -0.2218,
    "se_line": 0.1171,
    "err_vs_proj": -0.2682,
-   "shrunk_vs_line": -0.1495,
+   "shrunk_vs_line": -0.1496,
    "z": -1.57,
    "K": {
     "matches": 5,
@@ -919,7 +919,7 @@
    "err_vs_line": -0.1579,
    "se_line": 0.0702,
    "err_vs_proj": -0.1413,
-   "shrunk_vs_line": -0.1229,
+   "shrunk_vs_line": -0.123,
    "z": -1.56,
    "K": {
     "matches": 9,
@@ -993,6 +993,27 @@
     "err_vs_line": 0.1611
    },
    "flag": "OVER"
+  },
+  {
+   "player": "JDC",
+   "title": "CS2",
+   "matches": 20,
+   "legs": 20,
+   "over_rate": 0.7,
+   "err_vs_line": 0.1368,
+   "se_line": 0.0651,
+   "err_vs_proj": 0.1672,
+   "shrunk_vs_line": 0.1102,
+   "z": 1.5,
+   "K": {
+    "matches": 10,
+    "err_vs_line": 0.1346
+   },
+   "HS": {
+    "matches": 10,
+    "err_vs_line": 0.1389
+   },
+   "flag": "OVER"
   }
  ],
  "table": [
@@ -1005,7 +1026,7 @@
    "err_vs_line": 0.6695,
    "se_line": 0.2401,
    "err_vs_proj": 0.4704,
-   "shrunk_vs_line": 0.465,
+   "shrunk_vs_line": 0.4653,
    "z": 5.04,
    "K": {
     "matches": 11,
@@ -1022,7 +1043,7 @@
    "err_vs_line": 0.4188,
    "se_line": 0.1785,
    "err_vs_proj": 0.2291,
-   "shrunk_vs_line": 0.3052,
+   "shrunk_vs_line": 0.3054,
    "z": 3.51,
    "K": {
     "matches": 13,
@@ -1039,7 +1060,7 @@
    "err_vs_line": 0.4128,
    "se_line": 0.1084,
    "err_vs_proj": 0.2987,
-   "shrunk_vs_line": 0.3008,
+   "shrunk_vs_line": 0.301,
    "z": 3.46,
    "K": {
     "matches": 13,
@@ -1056,7 +1077,7 @@
    "err_vs_line": 3.0,
    "se_line": null,
    "err_vs_proj": 1.7778,
-   "shrunk_vs_line": 0.5139,
+   "shrunk_vs_line": 0.5148,
    "z": 3.38,
    "K": {
     "matches": 1,
@@ -1073,8 +1094,8 @@
    "err_vs_line": 1.1389,
    "se_line": 1.1925,
    "err_vs_proj": 0.66,
-   "shrunk_vs_line": 0.4359,
-   "z": 3.32,
+   "shrunk_vs_line": 0.4365,
+   "z": 3.33,
    "K": {
     "matches": 3,
     "err_vs_line": 1.1389
@@ -1090,7 +1111,7 @@
    "err_vs_line": 1.0556,
    "se_line": 0.6407,
    "err_vs_proj": 0.5912,
-   "shrunk_vs_line": 0.404,
+   "shrunk_vs_line": 0.4045,
    "z": 3.08,
    "K": {
     "matches": 3,
@@ -1107,7 +1128,7 @@
    "err_vs_line": -1.0,
    "se_line": null,
    "err_vs_proj": -1.0,
-   "shrunk_vs_line": -0.3828,
+   "shrunk_vs_line": -0.3832,
    "z": -2.92,
    "K": {
     "matches": 3,
@@ -1124,7 +1145,7 @@
    "err_vs_line": 0.3463,
    "se_line": 0.1507,
    "err_vs_proj": 0.2187,
-   "shrunk_vs_line": 0.2524,
+   "shrunk_vs_line": 0.2525,
    "z": 2.9,
    "K": {
     "matches": 13,
@@ -1141,8 +1162,8 @@
    "err_vs_line": 0.9913,
    "se_line": 0.8323,
    "err_vs_proj": 0.5528,
-   "shrunk_vs_line": 0.3794,
-   "z": 2.89,
+   "shrunk_vs_line": 0.3799,
+   "z": 2.9,
    "K": {
     "matches": 3,
     "err_vs_line": 0.9913
@@ -1158,7 +1179,7 @@
    "err_vs_line": 1.3333,
    "se_line": 1.6667,
    "err_vs_proj": 1.1852,
-   "shrunk_vs_line": 0.39,
+   "shrunk_vs_line": 0.3906,
    "z": 2.78,
    "K": {
     "matches": 2,
@@ -1175,7 +1196,7 @@
    "err_vs_line": 0.3663,
    "se_line": 0.1902,
    "err_vs_proj": 0.0546,
-   "shrunk_vs_line": 0.2544,
+   "shrunk_vs_line": 0.2546,
    "z": 2.76,
    "K": {
     "matches": 11,
@@ -1192,8 +1213,8 @@
    "err_vs_line": 0.3091,
    "se_line": 0.0754,
    "err_vs_proj": 0.1954,
-   "shrunk_vs_line": 0.2297,
-   "z": 2.71,
+   "shrunk_vs_line": 0.2298,
+   "z": 2.72,
    "K": {
     "matches": 7,
     "err_vs_line": 0.2735
@@ -1213,7 +1234,7 @@
    "err_vs_line": 0.3382,
    "se_line": 0.2139,
    "err_vs_proj": 0.1961,
-   "shrunk_vs_line": 0.241,
+   "shrunk_vs_line": 0.2411,
    "z": 2.69,
    "K": {
     "matches": 12,
@@ -1230,7 +1251,7 @@
    "err_vs_line": -0.2054,
    "se_line": 0.0538,
    "err_vs_proj": -0.1958,
-   "shrunk_vs_line": -0.1731,
+   "shrunk_vs_line": -0.1732,
    "z": -2.62,
    "K": {
     "matches": 13,
@@ -1251,7 +1272,7 @@
    "err_vs_line": -0.1986,
    "se_line": 0.0646,
    "err_vs_proj": -0.1605,
-   "shrunk_vs_line": -0.1674,
+   "shrunk_vs_line": -0.1675,
    "z": -2.53,
    "K": {
     "matches": 13,
@@ -1272,7 +1293,7 @@
    "err_vs_line": 0.1616,
    "se_line": 0.0476,
    "err_vs_proj": 0.1354,
-   "shrunk_vs_line": 0.1424,
+   "shrunk_vs_line": 0.1425,
    "z": 2.48,
    "K": {
     "matches": 18,
@@ -1293,7 +1314,7 @@
    "err_vs_line": 0.241,
    "se_line": 0.0685,
    "err_vs_proj": 0.2251,
-   "shrunk_vs_line": 0.1899,
+   "shrunk_vs_line": 0.19,
    "z": 2.47,
    "K": {
     "matches": 10,
@@ -1314,7 +1335,7 @@
    "err_vs_line": 0.2933,
    "se_line": 0.1592,
    "err_vs_proj": 0.2282,
-   "shrunk_vs_line": 0.2137,
+   "shrunk_vs_line": 0.2139,
    "z": 2.46,
    "K": {
     "matches": 13,
@@ -1331,7 +1352,7 @@
    "err_vs_line": -0.4928,
    "se_line": 0.1148,
    "err_vs_proj": -0.5251,
-   "shrunk_vs_line": -0.2728,
+   "shrunk_vs_line": -0.2731,
    "z": -2.45,
    "K": {
     "matches": 6,
@@ -1348,7 +1369,7 @@
    "err_vs_line": 0.3361,
    "se_line": 0.0974,
    "err_vs_proj": 0.2274,
-   "shrunk_vs_line": 0.2265,
+   "shrunk_vs_line": 0.2267,
    "z": 2.38,
    "K": {
     "matches": 5,
@@ -1361,23 +1382,6 @@
    "flag": "OVER"
   },
   {
-   "player": "Zeka",
-   "title": "LOL",
-   "matches": 3,
-   "legs": 3,
-   "over_rate": 0.667,
-   "err_vs_line": 0.7913,
-   "se_line": 0.8438,
-   "err_vs_proj": 0.6808,
-   "shrunk_vs_line": 0.3029,
-   "z": 2.31,
-   "K": {
-    "matches": 3,
-    "err_vs_line": 0.7913
-   },
-   "flag": null
-  },
-  {
    "player": "Malady",
    "title": "DOTA",
    "matches": 11,
@@ -1386,13 +1390,30 @@
    "err_vs_line": 0.3061,
    "se_line": 0.252,
    "err_vs_proj": 0.1931,
-   "shrunk_vs_line": 0.2126,
-   "z": 2.3,
+   "shrunk_vs_line": 0.2127,
+   "z": 2.31,
    "K": {
     "matches": 11,
     "err_vs_line": 0.3061
    },
    "flag": "OVER"
+  },
+  {
+   "player": "Zeka",
+   "title": "LOL",
+   "matches": 3,
+   "legs": 3,
+   "over_rate": 0.667,
+   "err_vs_line": 0.7913,
+   "se_line": 0.8438,
+   "err_vs_proj": 0.6808,
+   "shrunk_vs_line": 0.3033,
+   "z": 2.31,
+   "K": {
+    "matches": 3,
+    "err_vs_line": 0.7913
+   },
+   "flag": null
   },
   {
    "player": "Duro",
@@ -1403,7 +1424,7 @@
    "err_vs_line": 0.7778,
    "se_line": 1.1759,
    "err_vs_proj": 0.5087,
-   "shrunk_vs_line": 0.2977,
+   "shrunk_vs_line": 0.2981,
    "z": 2.27,
    "K": {
     "matches": 3,
@@ -1420,7 +1441,7 @@
    "err_vs_line": -0.2587,
    "se_line": 0.0971,
    "err_vs_proj": -0.2319,
-   "shrunk_vs_line": -0.1923,
+   "shrunk_vs_line": -0.1924,
    "z": -2.27,
    "K": {
     "matches": 7,
@@ -1441,7 +1462,7 @@
    "err_vs_line": -0.3152,
    "se_line": 0.0757,
    "err_vs_proj": -0.3488,
-   "shrunk_vs_line": -0.2125,
+   "shrunk_vs_line": -0.2126,
    "z": -2.23,
    "K": {
     "matches": 5,
@@ -1462,8 +1483,8 @@
    "err_vs_line": 0.7556,
    "se_line": 0.299,
    "err_vs_proj": 0.654,
-   "shrunk_vs_line": 0.2892,
-   "z": 2.2,
+   "shrunk_vs_line": 0.2896,
+   "z": 2.21,
    "K": {
     "matches": 3,
     "err_vs_line": 0.7556
@@ -1479,11 +1500,32 @@
    "err_vs_line": 0.246,
    "se_line": 0.145,
    "err_vs_proj": 0.0764,
-   "shrunk_vs_line": 0.1828,
+   "shrunk_vs_line": 0.1829,
    "z": 2.16,
    "K": {
     "matches": 14,
     "err_vs_line": 0.246
+   },
+   "flag": "OVER"
+  },
+  {
+   "player": "m1N1",
+   "title": "CS2",
+   "matches": 10,
+   "legs": 10,
+   "over_rate": 0.8,
+   "err_vs_line": 0.3034,
+   "se_line": 0.0944,
+   "err_vs_proj": 0.2486,
+   "shrunk_vs_line": 0.2046,
+   "z": 2.15,
+   "K": {
+    "matches": 5,
+    "err_vs_line": 0.3743
+   },
+   "HS": {
+    "matches": 5,
+    "err_vs_line": 0.2324
    },
    "flag": "OVER"
   },
@@ -1496,7 +1538,7 @@
    "err_vs_line": -0.3031,
    "se_line": 0.0832,
    "err_vs_proj": -0.2922,
-   "shrunk_vs_line": -0.2043,
+   "shrunk_vs_line": -0.2044,
    "z": -2.14,
    "K": {
     "matches": 5,
@@ -1509,27 +1551,6 @@
    "flag": "UNDER"
   },
   {
-   "player": "m1N1",
-   "title": "CS2",
-   "matches": 10,
-   "legs": 10,
-   "over_rate": 0.8,
-   "err_vs_line": 0.3034,
-   "se_line": 0.0944,
-   "err_vs_proj": 0.2486,
-   "shrunk_vs_line": 0.2044,
-   "z": 2.14,
-   "K": {
-    "matches": 5,
-    "err_vs_line": 0.3743
-   },
-   "HS": {
-    "matches": 5,
-    "err_vs_line": 0.2324
-   },
-   "flag": "OVER"
-  },
-  {
    "player": "TA2000",
    "title": "DOTA",
    "matches": 2,
@@ -1538,7 +1559,7 @@
    "err_vs_line": 1.0189,
    "se_line": 0.4327,
    "err_vs_proj": 1.1552,
-   "shrunk_vs_line": 0.298,
+   "shrunk_vs_line": 0.2985,
    "z": 2.12,
    "K": {
     "matches": 2,
@@ -1555,7 +1576,7 @@
    "err_vs_line": -0.7222,
    "se_line": 0.147,
    "err_vs_proj": -0.7292,
-   "shrunk_vs_line": -0.2764,
+   "shrunk_vs_line": -0.2768,
    "z": -2.11,
    "K": {
     "matches": 3,
@@ -1572,7 +1593,7 @@
    "err_vs_line": -1.0,
    "se_line": null,
    "err_vs_proj": -1.0,
-   "shrunk_vs_line": -0.2925,
+   "shrunk_vs_line": -0.2929,
    "z": -2.08,
    "K": {
     "matches": 2,
@@ -1610,11 +1631,32 @@
    "err_vs_line": -0.6996,
    "se_line": 0.1778,
    "err_vs_proj": -0.7062,
-   "shrunk_vs_line": -0.2678,
+   "shrunk_vs_line": -0.2681,
    "z": -2.04,
    "K": {
     "matches": 3,
     "err_vs_line": -0.6996
+   },
+   "flag": null
+  },
+  {
+   "player": "Shr",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 1.0,
+   "err_vs_line": 0.9772,
+   "se_line": 0.1677,
+   "err_vs_proj": 0.8629,
+   "shrunk_vs_line": 0.2862,
+   "z": 2.04,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 1.1449
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": 0.8095
    },
    "flag": null
   },
@@ -1627,7 +1669,7 @@
    "err_vs_line": 0.2872,
    "se_line": 0.0514,
    "err_vs_proj": 0.2769,
-   "shrunk_vs_line": 0.1936,
+   "shrunk_vs_line": 0.1937,
    "z": 2.03,
    "K": {
     "matches": 5,
@@ -1640,27 +1682,6 @@
    "flag": "OVER"
   },
   {
-   "player": "Shr",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 1.0,
-   "err_vs_line": 0.9772,
-   "se_line": 0.1677,
-   "err_vs_proj": 0.8629,
-   "shrunk_vs_line": 0.2858,
-   "z": 2.03,
-   "K": {
-    "matches": 1,
-    "err_vs_line": 1.1449
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": 0.8095
-   },
-   "flag": null
-  },
-  {
    "player": "Saksa",
    "title": "DOTA",
    "matches": 11,
@@ -1669,11 +1690,32 @@
    "err_vs_line": 0.2672,
    "se_line": 0.2379,
    "err_vs_proj": 0.2173,
-   "shrunk_vs_line": 0.1856,
+   "shrunk_vs_line": 0.1857,
    "z": 2.01,
    "K": {
     "matches": 11,
     "err_vs_line": 0.2672
+   },
+   "flag": "OVER"
+  },
+  {
+   "player": "ultimate",
+   "title": "CS2",
+   "matches": 13,
+   "legs": 13,
+   "over_rate": 0.846,
+   "err_vs_line": 0.2343,
+   "se_line": 0.0803,
+   "err_vs_proj": 0.2211,
+   "shrunk_vs_line": 0.1709,
+   "z": 1.97,
+   "K": {
+    "matches": 8,
+    "err_vs_line": 0.2936
+   },
+   "HS": {
+    "matches": 5,
+    "err_vs_line": 0.1395
    },
    "flag": "OVER"
   },
@@ -1686,7 +1728,7 @@
    "err_vs_line": -0.6742,
    "se_line": 0.2133,
    "err_vs_proj": -0.6341,
-   "shrunk_vs_line": -0.2581,
+   "shrunk_vs_line": -0.2584,
    "z": -1.97,
    "K": {
     "matches": 3,
@@ -1716,27 +1758,6 @@
    "flag": "UNDER"
   },
   {
-   "player": "ultimate",
-   "title": "CS2",
-   "matches": 13,
-   "legs": 13,
-   "over_rate": 0.846,
-   "err_vs_line": 0.2343,
-   "se_line": 0.0803,
-   "err_vs_proj": 0.2211,
-   "shrunk_vs_line": 0.1708,
-   "z": 1.96,
-   "K": {
-    "matches": 8,
-    "err_vs_line": 0.2936
-   },
-   "HS": {
-    "matches": 5,
-    "err_vs_line": 0.1395
-   },
-   "flag": "OVER"
-  },
-  {
    "player": "Pout",
    "title": "LOL",
    "matches": 3,
@@ -1745,8 +1766,8 @@
    "err_vs_line": -0.6667,
    "se_line": 0.1925,
    "err_vs_proj": -0.726,
-   "shrunk_vs_line": -0.2552,
-   "z": -1.94,
+   "shrunk_vs_line": -0.2555,
+   "z": -1.95,
    "K": {
     "matches": 3,
     "err_vs_line": -0.6667
@@ -1762,7 +1783,7 @@
    "err_vs_line": 0.2185,
    "se_line": 0.0836,
    "err_vs_proj": 0.2433,
-   "shrunk_vs_line": 0.1624,
+   "shrunk_vs_line": 0.1625,
    "z": 1.92,
    "K": {
     "matches": 7,
@@ -1804,7 +1825,7 @@
    "err_vs_line": 0.9167,
    "se_line": 0.4167,
    "err_vs_proj": 1.292,
-   "shrunk_vs_line": 0.2681,
+   "shrunk_vs_line": 0.2685,
    "z": 1.91,
    "K": {
     "matches": 2,
@@ -1821,7 +1842,7 @@
    "err_vs_line": -0.1966,
    "se_line": 0.0425,
    "err_vs_proj": -0.1905,
-   "shrunk_vs_line": -0.1509,
+   "shrunk_vs_line": -0.151,
    "z": -1.88,
    "K": {
     "matches": 8,
@@ -1842,7 +1863,7 @@
    "err_vs_line": 0.1894,
    "se_line": 0.0788,
    "err_vs_proj": 0.2347,
-   "shrunk_vs_line": 0.1474,
+   "shrunk_vs_line": 0.1475,
    "z": 1.88,
    "K": {
     "matches": 9,
@@ -1863,7 +1884,7 @@
    "err_vs_line": -0.1433,
    "se_line": 0.0746,
    "err_vs_proj": -0.1391,
-   "shrunk_vs_line": -0.1215,
+   "shrunk_vs_line": -0.1216,
    "z": -1.87,
    "K": {
     "matches": 14,
@@ -1884,7 +1905,7 @@
    "err_vs_line": 0.5054,
    "se_line": 0.0491,
    "err_vs_proj": 0.5342,
-   "shrunk_vs_line": 0.2287,
+   "shrunk_vs_line": 0.229,
    "z": 1.85,
    "K": {
     "matches": 2,
@@ -1905,7 +1926,7 @@
    "err_vs_line": -0.3023,
    "se_line": 0.0915,
    "err_vs_proj": -0.3293,
-   "shrunk_vs_line": -0.1884,
+   "shrunk_vs_line": -0.1885,
    "z": -1.84,
    "K": {
     "matches": 4,
@@ -1926,7 +1947,7 @@
    "err_vs_line": 0.2434,
    "se_line": 0.1542,
    "err_vs_proj": 0.1627,
-   "shrunk_vs_line": 0.1691,
+   "shrunk_vs_line": 0.1692,
    "z": 1.83,
    "K": {
     "matches": 11,
@@ -1943,7 +1964,7 @@
    "err_vs_line": 0.1842,
    "se_line": 0.0597,
    "err_vs_proj": 0.1232,
-   "shrunk_vs_line": 0.1414,
+   "shrunk_vs_line": 0.1415,
    "z": 1.76,
    "K": {
     "matches": 8,
@@ -1964,7 +1985,7 @@
    "err_vs_line": 0.8409,
    "se_line": 0.3409,
    "err_vs_proj": 0.719,
-   "shrunk_vs_line": 0.246,
+   "shrunk_vs_line": 0.2463,
    "z": 1.75,
    "K": {
     "matches": 2,
@@ -1981,7 +2002,7 @@
    "err_vs_line": 0.4778,
    "se_line": 0.0785,
    "err_vs_proj": 0.5173,
-   "shrunk_vs_line": 0.2162,
+   "shrunk_vs_line": 0.2165,
    "z": 1.75,
    "K": {
     "matches": 2,
@@ -2002,7 +2023,7 @@
    "err_vs_line": 0.8345,
    "se_line": 0.2607,
    "err_vs_proj": 0.8948,
-   "shrunk_vs_line": 0.2441,
+   "shrunk_vs_line": 0.2444,
    "z": 1.74,
    "K": {
     "matches": 1,
@@ -2023,7 +2044,7 @@
    "err_vs_line": 0.1678,
    "se_line": 0.1057,
    "err_vs_proj": 0.244,
-   "shrunk_vs_line": 0.1322,
+   "shrunk_vs_line": 0.1323,
    "z": 1.72,
    "K": {
     "matches": 9,
@@ -2044,7 +2065,7 @@
    "err_vs_line": 0.825,
    "se_line": 0.575,
    "err_vs_proj": 0.1894,
-   "shrunk_vs_line": 0.2413,
+   "shrunk_vs_line": 0.2417,
    "z": 1.72,
    "K": {
     "matches": 2,
@@ -2082,8 +2103,8 @@
    "err_vs_line": 0.2224,
    "se_line": 0.085,
    "err_vs_proj": 0.2095,
-   "shrunk_vs_line": 0.1545,
-   "z": 1.67,
+   "shrunk_vs_line": 0.1546,
+   "z": 1.68,
    "K": {
     "matches": 6,
     "err_vs_line": 0.2596
@@ -2145,7 +2166,7 @@
    "err_vs_line": -0.1241,
    "se_line": 0.047,
    "err_vs_proj": -0.123,
-   "shrunk_vs_line": -0.1058,
+   "shrunk_vs_line": -0.1059,
    "z": -1.65,
    "K": {
     "matches": 14,
@@ -2166,7 +2187,7 @@
    "err_vs_line": -0.3327,
    "se_line": 0.1572,
    "err_vs_proj": -0.3577,
-   "shrunk_vs_line": -0.1842,
+   "shrunk_vs_line": -0.1843,
    "z": -1.65,
    "K": {
     "matches": 3,
@@ -2179,6 +2200,23 @@
    "flag": null
   },
   {
+   "player": "Kiritych~",
+   "title": "DOTA",
+   "matches": 10,
+   "legs": 10,
+   "over_rate": 0.2,
+   "err_vs_line": -0.2327,
+   "se_line": 0.1275,
+   "err_vs_proj": -0.1322,
+   "shrunk_vs_line": -0.1569,
+   "z": -1.65,
+   "K": {
+    "matches": 10,
+    "err_vs_line": -0.2327
+   },
+   "flag": "UNDER"
+  },
+  {
    "player": "bL4SEZ",
    "title": "CS2",
    "matches": 9,
@@ -2187,7 +2225,7 @@
    "err_vs_line": -0.2494,
    "se_line": 0.1078,
    "err_vs_proj": -0.2236,
-   "shrunk_vs_line": -0.1622,
+   "shrunk_vs_line": -0.1623,
    "z": -1.64,
    "K": {
     "matches": 5,
@@ -2200,23 +2238,6 @@
    "flag": "UNDER"
   },
   {
-   "player": "Kiritych~",
-   "title": "DOTA",
-   "matches": 10,
-   "legs": 10,
-   "over_rate": 0.2,
-   "err_vs_line": -0.2327,
-   "se_line": 0.1275,
-   "err_vs_proj": -0.1322,
-   "shrunk_vs_line": -0.1568,
-   "z": -1.64,
-   "K": {
-    "matches": 10,
-    "err_vs_line": -0.2327
-   },
-   "flag": "UNDER"
-  },
-  {
    "player": "ZEDKO",
    "title": "CS2",
    "matches": 6,
@@ -2225,7 +2246,7 @@
    "err_vs_line": 0.3309,
    "se_line": 0.1081,
    "err_vs_proj": 0.2964,
-   "shrunk_vs_line": 0.1832,
+   "shrunk_vs_line": 0.1834,
    "z": 1.64,
    "K": {
     "matches": 3,
@@ -2246,7 +2267,7 @@
    "err_vs_line": 0.193,
    "se_line": 0.0911,
    "err_vs_proj": 0.1313,
-   "shrunk_vs_line": 0.1407,
+   "shrunk_vs_line": 0.1408,
    "z": 1.62,
    "K": {
     "matches": 7,
@@ -2267,7 +2288,7 @@
    "err_vs_line": 0.4414,
    "se_line": 0.0711,
    "err_vs_proj": 0.4336,
-   "shrunk_vs_line": 0.1998,
+   "shrunk_vs_line": 0.2,
    "z": 1.62,
    "K": {
     "matches": 2,
@@ -2288,7 +2309,7 @@
    "err_vs_line": -0.1571,
    "se_line": 0.0456,
    "err_vs_proj": -0.088,
-   "shrunk_vs_line": -0.1238,
+   "shrunk_vs_line": -0.1239,
    "z": -1.61,
    "K": {
     "matches": 9,
@@ -2309,11 +2330,28 @@
    "err_vs_line": 0.7648,
    "se_line": 0.0417,
    "err_vs_proj": 0.6691,
-   "shrunk_vs_line": 0.2237,
+   "shrunk_vs_line": 0.224,
    "z": 1.59,
    "K": {
     "matches": 2,
     "err_vs_line": 0.7648
+   },
+   "flag": null
+  },
+  {
+   "player": "Kyeahoo",
+   "title": "LOL",
+   "matches": 5,
+   "legs": 5,
+   "over_rate": 0.2,
+   "err_vs_line": -0.3629,
+   "se_line": 0.1575,
+   "err_vs_proj": -0.0364,
+   "shrunk_vs_line": -0.1846,
+   "z": -1.58,
+   "K": {
+    "matches": 5,
+    "err_vs_line": -0.3629
    },
    "flag": null
   },
@@ -2347,28 +2385,11 @@
    "err_vs_line": 1.4,
    "se_line": null,
    "err_vs_proj": 1.1938,
-   "shrunk_vs_line": 0.2398,
+   "shrunk_vs_line": 0.2402,
    "z": 1.58,
    "K": {
     "matches": 1,
     "err_vs_line": 1.4
-   },
-   "flag": null
-  },
-  {
-   "player": "Kyeahoo",
-   "title": "LOL",
-   "matches": 5,
-   "legs": 5,
-   "over_rate": 0.2,
-   "err_vs_line": -0.3629,
-   "se_line": 0.1575,
-   "err_vs_proj": -0.0364,
-   "shrunk_vs_line": -0.1844,
-   "z": -1.57,
-   "K": {
-    "matches": 5,
-    "err_vs_line": -0.3629
    },
    "flag": null
   },
@@ -2381,7 +2402,7 @@
    "err_vs_line": -0.2218,
    "se_line": 0.1171,
    "err_vs_proj": -0.2682,
-   "shrunk_vs_line": -0.1495,
+   "shrunk_vs_line": -0.1496,
    "z": -1.57,
    "K": {
     "matches": 5,
@@ -2402,7 +2423,7 @@
    "err_vs_line": -0.1579,
    "se_line": 0.0702,
    "err_vs_proj": -0.1413,
-   "shrunk_vs_line": -0.1229,
+   "shrunk_vs_line": -0.123,
    "z": -1.56,
    "K": {
     "matches": 9,
@@ -2423,7 +2444,7 @@
    "err_vs_line": -0.5319,
    "se_line": 0.1897,
    "err_vs_proj": -0.6066,
-   "shrunk_vs_line": -0.2036,
+   "shrunk_vs_line": -0.2038,
    "z": -1.55,
    "K": {
     "matches": 3,
@@ -2440,7 +2461,7 @@
    "err_vs_line": 0.3095,
    "se_line": 0.256,
    "err_vs_proj": 0.3295,
-   "shrunk_vs_line": 0.1714,
+   "shrunk_vs_line": 0.1715,
    "z": 1.54,
    "K": {
     "matches": 3,
@@ -2524,8 +2545,8 @@
    "err_vs_line": 0.1368,
    "se_line": 0.0651,
    "err_vs_proj": 0.1672,
-   "shrunk_vs_line": 0.1101,
-   "z": 1.49,
+   "shrunk_vs_line": 0.1102,
+   "z": 1.5,
    "K": {
     "matches": 10,
     "err_vs_line": 0.1346
@@ -2534,7 +2555,7 @@
     "matches": 10,
     "err_vs_line": 0.1389
    },
-   "flag": null
+   "flag": "OVER"
   },
   {
    "player": "Rein",
@@ -2545,7 +2566,7 @@
    "err_vs_line": 0.5111,
    "se_line": 0.2475,
    "err_vs_proj": 0.6631,
-   "shrunk_vs_line": 0.1956,
+   "shrunk_vs_line": 0.1959,
    "z": 1.49,
    "K": {
     "matches": 3,
@@ -2583,7 +2604,7 @@
    "err_vs_line": 0.2438,
    "se_line": 0.0789,
    "err_vs_proj": 0.2247,
-   "shrunk_vs_line": 0.1519,
+   "shrunk_vs_line": 0.152,
    "z": 1.48,
    "K": {
     "matches": 4,
@@ -2604,7 +2625,7 @@
    "err_vs_line": 0.2917,
    "se_line": 0.1375,
    "err_vs_proj": 0.2148,
-   "shrunk_vs_line": 0.1615,
+   "shrunk_vs_line": 0.1616,
    "z": 1.45,
    "K": {
     "matches": 3,
@@ -2613,23 +2634,6 @@
    "HS": {
     "matches": 3,
     "err_vs_line": 0.4179
-   },
-   "flag": null
-  },
-  {
-   "player": "Hope",
-   "title": "LOL",
-   "matches": 3,
-   "legs": 3,
-   "over_rate": 0.0,
-   "err_vs_line": -0.4912,
-   "se_line": 0.0584,
-   "err_vs_proj": -0.4522,
-   "shrunk_vs_line": -0.188,
-   "z": -1.43,
-   "K": {
-    "matches": 3,
-    "err_vs_line": -0.4912
    },
    "flag": null
   },
@@ -2643,7 +2647,7 @@
    "se_line": 0.1385,
    "err_vs_proj": 0.142,
    "shrunk_vs_line": 0.1359,
-   "z": 1.42,
+   "z": 1.43,
    "K": {
     "matches": 5,
     "err_vs_line": 0.1161
@@ -2651,6 +2655,23 @@
    "HS": {
     "matches": 5,
     "err_vs_line": 0.2871
+   },
+   "flag": null
+  },
+  {
+   "player": "Hope",
+   "title": "LOL",
+   "matches": 3,
+   "legs": 3,
+   "over_rate": 0.0,
+   "err_vs_line": -0.4912,
+   "se_line": 0.0584,
+   "err_vs_proj": -0.4522,
+   "shrunk_vs_line": -0.1883,
+   "z": -1.43,
+   "K": {
+    "matches": 3,
+    "err_vs_line": -0.4912
    },
    "flag": null
   },
@@ -2676,6 +2697,23 @@
    "flag": null
   },
   {
+   "player": "Xakoda",
+   "title": "DOTA",
+   "matches": 5,
+   "legs": 4,
+   "over_rate": 1.0,
+   "err_vs_line": 0.3212,
+   "se_line": 0.1322,
+   "err_vs_proj": 0.3796,
+   "shrunk_vs_line": 0.1634,
+   "z": 1.4,
+   "K": {
+    "matches": 5,
+    "err_vs_line": 0.3212
+   },
+   "flag": null
+  },
+  {
    "player": "Shanks",
    "title": "LOL",
    "matches": 3,
@@ -2684,7 +2722,7 @@
    "err_vs_line": -0.4755,
    "se_line": 0.166,
    "err_vs_proj": -0.4564,
-   "shrunk_vs_line": -0.182,
+   "shrunk_vs_line": -0.1822,
    "z": -1.39,
    "K": {
     "matches": 3,
@@ -2701,7 +2739,7 @@
    "err_vs_line": 0.1747,
    "se_line": 0.1074,
    "err_vs_proj": 0.1466,
-   "shrunk_vs_line": 0.1245,
+   "shrunk_vs_line": 0.1246,
    "z": 1.39,
    "K": {
     "matches": 6,
@@ -2714,23 +2752,6 @@
    "flag": null
   },
   {
-   "player": "Xakoda",
-   "title": "DOTA",
-   "matches": 5,
-   "legs": 4,
-   "over_rate": 1.0,
-   "err_vs_line": 0.3212,
-   "se_line": 0.1322,
-   "err_vs_proj": 0.3796,
-   "shrunk_vs_line": 0.1633,
-   "z": 1.39,
-   "K": {
-    "matches": 5,
-    "err_vs_line": 0.3212
-   },
-   "flag": null
-  },
-  {
    "player": "zmb",
    "title": "CS2",
    "matches": 6,
@@ -2739,7 +2760,7 @@
    "err_vs_line": -0.2782,
    "se_line": 0.0723,
    "err_vs_proj": -0.2514,
-   "shrunk_vs_line": -0.154,
+   "shrunk_vs_line": -0.1542,
    "z": -1.38,
    "K": {
     "matches": 3,
@@ -2760,7 +2781,7 @@
    "err_vs_line": 0.3767,
    "se_line": 0.3099,
    "err_vs_proj": 0.5014,
-   "shrunk_vs_line": 0.1705,
+   "shrunk_vs_line": 0.1707,
    "z": 1.38,
    "K": {
     "matches": 2,
@@ -2781,7 +2802,7 @@
    "err_vs_line": 0.6571,
    "se_line": 0.0571,
    "err_vs_proj": 0.3828,
-   "shrunk_vs_line": 0.1922,
+   "shrunk_vs_line": 0.1925,
    "z": 1.37,
    "K": {
     "matches": 2,
@@ -2798,7 +2819,7 @@
    "err_vs_line": -0.1287,
    "se_line": 0.0674,
    "err_vs_proj": -0.1026,
-   "shrunk_vs_line": -0.1026,
+   "shrunk_vs_line": -0.1027,
    "z": -1.36,
    "K": {
     "matches": 9,
@@ -2819,7 +2840,7 @@
    "err_vs_line": 0.2243,
    "se_line": 0.1619,
    "err_vs_proj": 0.2689,
-   "shrunk_vs_line": 0.1398,
+   "shrunk_vs_line": 0.1399,
    "z": 1.36,
    "K": {
     "matches": 4,
@@ -2840,7 +2861,7 @@
    "err_vs_line": -0.1324,
    "se_line": 0.0628,
    "err_vs_proj": -0.1132,
-   "shrunk_vs_line": -0.1043,
+   "shrunk_vs_line": -0.1044,
    "z": -1.36,
    "K": {
     "matches": 9,
@@ -2861,7 +2882,7 @@
    "err_vs_line": 0.6538,
    "se_line": 0.0605,
    "err_vs_proj": 0.519,
-   "shrunk_vs_line": 0.1912,
+   "shrunk_vs_line": 0.1915,
    "z": 1.36,
    "K": {
     "matches": 1,
@@ -2924,8 +2945,8 @@
    "err_vs_line": 0.6362,
    "se_line": 0.5991,
    "err_vs_proj": 0.5279,
-   "shrunk_vs_line": 0.1861,
-   "z": 1.32,
+   "shrunk_vs_line": 0.1863,
+   "z": 1.33,
    "K": {
     "matches": 2,
     "err_vs_line": 0.6362
@@ -2941,7 +2962,7 @@
    "err_vs_line": -0.6333,
    "se_line": 0.0333,
    "err_vs_proj": -0.6347,
-   "shrunk_vs_line": -0.1852,
+   "shrunk_vs_line": -0.1855,
    "z": -1.32,
    "K": {
     "matches": 1,
@@ -2962,7 +2983,7 @@
    "err_vs_line": -0.1502,
    "se_line": 0.0663,
    "err_vs_proj": -0.1594,
-   "shrunk_vs_line": -0.1116,
+   "shrunk_vs_line": -0.1117,
    "z": -1.32,
    "K": {
     "matches": 7,
@@ -2983,7 +3004,7 @@
    "err_vs_line": 0.6338,
    "se_line": 0.0855,
    "err_vs_proj": 0.6946,
-   "shrunk_vs_line": 0.1854,
+   "shrunk_vs_line": 0.1857,
    "z": 1.32,
    "K": {
     "matches": 1,
@@ -3004,7 +3025,7 @@
    "err_vs_line": -0.4476,
    "se_line": 0.1524,
    "err_vs_proj": -0.4608,
-   "shrunk_vs_line": -0.1713,
+   "shrunk_vs_line": -0.1715,
    "z": -1.31,
    "K": {
     "matches": 3,
@@ -3021,7 +3042,7 @@
    "err_vs_line": 0.12,
    "se_line": 0.0703,
    "err_vs_proj": 0.1454,
-   "shrunk_vs_line": 0.0966,
+   "shrunk_vs_line": 0.0967,
    "z": 1.31,
    "K": {
     "matches": 11,
@@ -3042,7 +3063,7 @@
    "err_vs_line": -0.1491,
    "se_line": 0.0904,
    "err_vs_proj": -0.2163,
-   "shrunk_vs_line": -0.1108,
+   "shrunk_vs_line": -0.1109,
    "z": -1.31,
    "K": {
     "matches": 7,
@@ -3063,7 +3084,7 @@
    "err_vs_line": 0.3568,
    "se_line": 0.5757,
    "err_vs_proj": 0.4235,
-   "shrunk_vs_line": 0.1615,
+   "shrunk_vs_line": 0.1617,
    "z": 1.31,
    "K": {
     "matches": 4,
@@ -3080,7 +3101,7 @@
    "err_vs_line": -0.1267,
    "se_line": 0.0649,
    "err_vs_proj": -0.1363,
-   "shrunk_vs_line": -0.0998,
+   "shrunk_vs_line": -0.0999,
    "z": -1.3,
    "K": {
     "matches": 9,
@@ -3101,7 +3122,7 @@
    "err_vs_line": -0.4444,
    "se_line": 0.1111,
    "err_vs_proj": -0.4599,
-   "shrunk_vs_line": -0.1701,
+   "shrunk_vs_line": -0.1703,
    "z": -1.3,
    "K": {
     "matches": 3,
@@ -3118,7 +3139,7 @@
    "err_vs_line": -0.184,
    "se_line": 0.0845,
    "err_vs_proj": -0.1817,
-   "shrunk_vs_line": -0.124,
+   "shrunk_vs_line": -0.1241,
    "z": -1.3,
    "K": {
     "matches": 5,
@@ -3139,7 +3160,7 @@
    "err_vs_line": 0.3522,
    "se_line": 0.0719,
    "err_vs_proj": 0.3007,
-   "shrunk_vs_line": 0.1594,
+   "shrunk_vs_line": 0.1596,
    "z": 1.29,
    "K": {
     "matches": 2,
@@ -3160,7 +3181,7 @@
    "err_vs_line": 0.4413,
    "se_line": 0.6129,
    "err_vs_proj": 0.2339,
-   "shrunk_vs_line": 0.1689,
+   "shrunk_vs_line": 0.1691,
    "z": 1.29,
    "K": {
     "matches": 3,
@@ -3177,7 +3198,7 @@
    "err_vs_line": -0.2969,
    "se_line": 0.1067,
    "err_vs_proj": -0.4054,
-   "shrunk_vs_line": -0.1509,
+   "shrunk_vs_line": -0.1511,
    "z": -1.29,
    "K": {
     "matches": 3,
@@ -3198,7 +3219,7 @@
    "err_vs_line": 0.3445,
    "se_line": 0.367,
    "err_vs_proj": 0.2493,
-   "shrunk_vs_line": 0.1559,
+   "shrunk_vs_line": 0.1561,
    "z": 1.26,
    "K": {
     "matches": 4,
@@ -3215,7 +3236,7 @@
    "err_vs_line": -0.2252,
    "se_line": 0.125,
    "err_vs_proj": -0.1348,
-   "shrunk_vs_line": -0.1332,
+   "shrunk_vs_line": -0.1333,
    "z": -1.25,
    "K": {
     "matches": 5,
@@ -3236,7 +3257,7 @@
    "err_vs_line": -0.1215,
    "se_line": 0.0404,
    "err_vs_proj": -0.1229,
-   "shrunk_vs_line": -0.0957,
+   "shrunk_vs_line": -0.0958,
    "z": -1.25,
    "K": {
     "matches": 9,
@@ -3249,6 +3270,27 @@
    "flag": null
   },
   {
+   "player": "tO0RO",
+   "title": "CS2",
+   "matches": 8,
+   "legs": 8,
+   "over_rate": 0.875,
+   "err_vs_line": 0.2047,
+   "se_line": 0.0683,
+   "err_vs_proj": 0.1657,
+   "shrunk_vs_line": 0.1276,
+   "z": 1.25,
+   "K": {
+    "matches": 4,
+    "err_vs_line": 0.1788
+   },
+   "HS": {
+    "matches": 4,
+    "err_vs_line": 0.2306
+   },
+   "flag": null
+  },
+  {
    "player": "fury5k",
    "title": "CS2",
    "matches": 5,
@@ -3257,7 +3299,7 @@
    "err_vs_line": -0.2876,
    "se_line": 0.1635,
    "err_vs_proj": -0.2806,
-   "shrunk_vs_line": -0.1462,
+   "shrunk_vs_line": -0.1463,
    "z": -1.25,
    "K": {
     "matches": 3,
@@ -3278,7 +3320,7 @@
    "err_vs_line": -0.206,
    "se_line": 0.1343,
    "err_vs_proj": -0.1768,
-   "shrunk_vs_line": -0.1284,
+   "shrunk_vs_line": -0.1285,
    "z": -1.25,
    "K": {
     "matches": 4,
@@ -3287,6 +3329,27 @@
    "HS": {
     "matches": 4,
     "err_vs_line": -0.2171
+   },
+   "flag": null
+  },
+  {
+   "player": "Hypex",
+   "title": "CS2",
+   "matches": 14,
+   "legs": 12,
+   "over_rate": 0.583,
+   "err_vs_line": 0.1406,
+   "se_line": 0.076,
+   "err_vs_proj": 0.1493,
+   "shrunk_vs_line": 0.1045,
+   "z": 1.24,
+   "K": {
+    "matches": 7,
+    "err_vs_line": 0.0617
+   },
+   "HS": {
+    "matches": 7,
+    "err_vs_line": 0.2195
    },
    "flag": null
   },
@@ -3312,27 +3375,6 @@
    "flag": null
   },
   {
-   "player": "tO0RO",
-   "title": "CS2",
-   "matches": 8,
-   "legs": 8,
-   "over_rate": 0.875,
-   "err_vs_line": 0.2047,
-   "se_line": 0.0683,
-   "err_vs_proj": 0.1657,
-   "shrunk_vs_line": 0.1275,
-   "z": 1.24,
-   "K": {
-    "matches": 4,
-    "err_vs_line": 0.1788
-   },
-   "HS": {
-    "matches": 4,
-    "err_vs_line": 0.2306
-   },
-   "flag": null
-  },
-  {
    "player": "r3salt",
    "title": "CS2",
    "matches": 8,
@@ -3341,7 +3383,7 @@
    "err_vs_line": -0.2025,
    "se_line": 0.0866,
    "err_vs_proj": -0.1925,
-   "shrunk_vs_line": -0.1262,
+   "shrunk_vs_line": -0.1263,
    "z": -1.23,
    "K": {
     "matches": 5,
@@ -3354,27 +3396,6 @@
    "flag": null
   },
   {
-   "player": "Hypex",
-   "title": "CS2",
-   "matches": 14,
-   "legs": 12,
-   "over_rate": 0.583,
-   "err_vs_line": 0.1406,
-   "se_line": 0.076,
-   "err_vs_proj": 0.1493,
-   "shrunk_vs_line": 0.1045,
-   "z": 1.23,
-   "K": {
-    "matches": 7,
-    "err_vs_line": 0.0617
-   },
-   "HS": {
-    "matches": 7,
-    "err_vs_line": 0.2195
-   },
-   "flag": null
-  },
-  {
    "player": "Tian",
    "title": "LOL",
    "matches": 3,
@@ -3383,7 +3404,7 @@
    "err_vs_line": 0.4222,
    "se_line": 0.212,
    "err_vs_proj": 0.1243,
-   "shrunk_vs_line": 0.1616,
+   "shrunk_vs_line": 0.1618,
    "z": 1.23,
    "K": {
     "matches": 3,
@@ -3400,11 +3421,28 @@
    "err_vs_line": -0.5882,
    "se_line": 0.4118,
    "err_vs_proj": -0.6249,
-   "shrunk_vs_line": -0.172,
-   "z": -1.22,
+   "shrunk_vs_line": -0.1723,
+   "z": -1.23,
    "K": {
     "matches": 2,
     "err_vs_line": -0.5882
+   },
+   "flag": null
+  },
+  {
+   "player": "Yeon",
+   "title": "LOL",
+   "matches": 2,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.5833,
+   "se_line": 0.5833,
+   "err_vs_proj": 0.5304,
+   "shrunk_vs_line": 0.1709,
+   "z": 1.22,
+   "K": {
+    "matches": 2,
+    "err_vs_line": 0.5833
    },
    "flag": null
   },
@@ -3426,23 +3464,6 @@
    "HS": {
     "matches": 6,
     "err_vs_line": 0.214
-   },
-   "flag": null
-  },
-  {
-   "player": "Yeon",
-   "title": "LOL",
-   "matches": 2,
-   "legs": 1,
-   "over_rate": 1.0,
-   "err_vs_line": 0.5833,
-   "se_line": 0.5833,
-   "err_vs_proj": 0.5304,
-   "shrunk_vs_line": 0.1706,
-   "z": 1.21,
-   "K": {
-    "matches": 2,
-    "err_vs_line": 0.5833
    },
    "flag": null
   },
@@ -3476,7 +3497,7 @@
    "err_vs_line": -0.1172,
    "se_line": 0.0563,
    "err_vs_proj": -0.1089,
-   "shrunk_vs_line": -0.0923,
+   "shrunk_vs_line": -0.0924,
    "z": -1.2,
    "K": {
     "matches": 9,
@@ -3497,7 +3518,7 @@
    "err_vs_line": -0.5752,
    "se_line": 0.0038,
    "err_vs_proj": -0.6251,
-   "shrunk_vs_line": -0.1682,
+   "shrunk_vs_line": -0.1685,
    "z": -1.2,
    "K": {
     "matches": 1,
@@ -3581,7 +3602,7 @@
    "err_vs_line": -0.1482,
    "se_line": 0.1329,
    "err_vs_proj": -0.1002,
-   "shrunk_vs_line": -0.1056,
+   "shrunk_vs_line": -0.1057,
    "z": -1.18,
    "K": {
     "matches": 7,
@@ -3602,7 +3623,7 @@
    "err_vs_line": -0.1476,
    "se_line": 0.0557,
    "err_vs_proj": -0.2007,
-   "shrunk_vs_line": -0.1052,
+   "shrunk_vs_line": -0.1053,
    "z": -1.18,
    "K": {
     "matches": 6,
@@ -3657,6 +3678,23 @@
    "flag": null
   },
   {
+   "player": "OmaR",
+   "title": "DOTA",
+   "matches": 6,
+   "legs": 5,
+   "over_rate": 0.6,
+   "err_vs_line": 0.2326,
+   "se_line": 0.2055,
+   "err_vs_proj": 0.1525,
+   "shrunk_vs_line": 0.1289,
+   "z": 1.16,
+   "K": {
+    "matches": 6,
+    "err_vs_line": 0.2326
+   },
+   "flag": null
+  },
+  {
    "player": "stavn",
    "title": "CS2",
    "matches": 18,
@@ -3678,23 +3716,6 @@
    "flag": null
   },
   {
-   "player": "OmaR",
-   "title": "DOTA",
-   "matches": 6,
-   "legs": 5,
-   "over_rate": 0.6,
-   "err_vs_line": 0.2326,
-   "se_line": 0.2055,
-   "err_vs_proj": 0.1525,
-   "shrunk_vs_line": 0.1288,
-   "z": 1.15,
-   "K": {
-    "matches": 6,
-    "err_vs_line": 0.2326
-   },
-   "flag": null
-  },
-  {
    "player": "Jhocam",
    "title": "DOTA",
    "matches": 2,
@@ -3703,7 +3724,7 @@
    "err_vs_line": 0.55,
    "se_line": 0.05,
    "err_vs_proj": 0.9973,
-   "shrunk_vs_line": 0.1609,
+   "shrunk_vs_line": 0.1611,
    "z": 1.15,
    "K": {
     "matches": 2,
@@ -3720,7 +3741,7 @@
    "err_vs_line": 0.1879,
    "se_line": 0.1511,
    "err_vs_proj": -0.0122,
-   "shrunk_vs_line": 0.1171,
+   "shrunk_vs_line": 0.1172,
    "z": 1.14,
    "K": {
     "matches": 4,
@@ -3741,7 +3762,7 @@
    "err_vs_line": -0.1196,
    "se_line": 0.0661,
    "err_vs_proj": -0.0134,
-   "shrunk_vs_line": -0.0918,
+   "shrunk_vs_line": -0.0919,
    "z": -1.14,
    "K": {
     "matches": 8,
@@ -3762,7 +3783,7 @@
    "err_vs_line": 0.1358,
    "se_line": 0.1316,
    "err_vs_proj": 0.2204,
-   "shrunk_vs_line": 0.099,
+   "shrunk_vs_line": 0.0991,
    "z": 1.14,
    "K": {
     "matches": 13,
@@ -3779,7 +3800,7 @@
    "err_vs_line": 0.5486,
    "se_line": 0.0167,
    "err_vs_proj": 0.3999,
-   "shrunk_vs_line": 0.1604,
+   "shrunk_vs_line": 0.1607,
    "z": 1.14,
    "K": {
     "matches": 1,
@@ -3800,7 +3821,7 @@
    "err_vs_line": 0.229,
    "se_line": 0.247,
    "err_vs_proj": 0.0521,
-   "shrunk_vs_line": 0.1268,
+   "shrunk_vs_line": 0.1269,
    "z": 1.14,
    "K": {
     "matches": 3,
@@ -3838,7 +3859,7 @@
    "err_vs_line": 0.3083,
    "se_line": 0.078,
    "err_vs_proj": 0.2571,
-   "shrunk_vs_line": 0.1395,
+   "shrunk_vs_line": 0.1397,
    "z": 1.13,
    "K": {
     "matches": 2,
@@ -3859,7 +3880,7 @@
    "err_vs_line": -1.0,
    "se_line": null,
    "err_vs_proj": -1.0,
-   "shrunk_vs_line": -0.1713,
+   "shrunk_vs_line": -0.1716,
    "z": -1.13,
    "K": {
     "matches": 1,
@@ -3876,7 +3897,7 @@
    "err_vs_line": -1.0,
    "se_line": null,
    "err_vs_proj": -1.0,
-   "shrunk_vs_line": -0.1713,
+   "shrunk_vs_line": -0.1716,
    "z": -1.13,
    "K": {
     "matches": 1,
@@ -3893,7 +3914,7 @@
    "err_vs_line": 1.0,
    "se_line": null,
    "err_vs_proj": 0.5385,
-   "shrunk_vs_line": 0.1713,
+   "shrunk_vs_line": 0.1716,
    "z": 1.13,
    "K": {
     "matches": 1,
@@ -3910,7 +3931,7 @@
    "err_vs_line": -1.0,
    "se_line": null,
    "err_vs_proj": -1.0,
-   "shrunk_vs_line": -0.1713,
+   "shrunk_vs_line": -0.1716,
    "z": -1.13,
    "K": {
     "matches": 1,
@@ -3927,7 +3948,7 @@
    "err_vs_line": 0.3087,
    "se_line": 0.1275,
    "err_vs_proj": 0.3993,
-   "shrunk_vs_line": 0.1397,
+   "shrunk_vs_line": 0.1399,
    "z": 1.13,
    "K": {
     "matches": 2,
@@ -4011,7 +4032,7 @@
    "err_vs_line": -0.373,
    "se_line": 0.2302,
    "err_vs_proj": -0.4225,
-   "shrunk_vs_line": -0.1428,
+   "shrunk_vs_line": -0.143,
    "z": -1.09,
    "K": {
     "matches": 3,
@@ -4049,11 +4070,32 @@
    "err_vs_line": 0.2193,
    "se_line": 0.2198,
    "err_vs_proj": 0.2567,
-   "shrunk_vs_line": 0.1214,
+   "shrunk_vs_line": 0.1215,
    "z": 1.09,
    "K": {
     "matches": 6,
     "err_vs_line": 0.2193
+   },
+   "flag": null
+  },
+  {
+   "player": "drop",
+   "title": "CS2",
+   "matches": 4,
+   "legs": 4,
+   "over_rate": 0.0,
+   "err_vs_line": -0.2933,
+   "se_line": 0.1505,
+   "err_vs_proj": -0.2559,
+   "shrunk_vs_line": -0.1329,
+   "z": -1.08,
+   "K": {
+    "matches": 2,
+    "err_vs_line": -0.2465
+   },
+   "HS": {
+    "matches": 2,
+    "err_vs_line": -0.3402
    },
    "flag": null
   },
@@ -4066,7 +4108,7 @@
    "err_vs_line": -0.1353,
    "se_line": 0.0392,
    "err_vs_proj": -0.1941,
-   "shrunk_vs_line": -0.0964,
+   "shrunk_vs_line": -0.0965,
    "z": -1.08,
    "K": {
     "matches": 6,
@@ -4087,7 +4129,7 @@
    "err_vs_line": 0.5195,
    "se_line": 0.1377,
    "err_vs_proj": 0.5251,
-   "shrunk_vs_line": 0.1519,
+   "shrunk_vs_line": 0.1522,
    "z": 1.08,
    "K": {
     "matches": 1,
@@ -4108,7 +4150,7 @@
    "err_vs_line": -0.2917,
    "se_line": 0.0482,
    "err_vs_proj": -0.3019,
-   "shrunk_vs_line": -0.132,
+   "shrunk_vs_line": -0.1322,
    "z": -1.07,
    "K": {
     "matches": 2,
@@ -4121,23 +4163,23 @@
    "flag": null
   },
   {
-   "player": "drop",
+   "player": "nosraC",
    "title": "CS2",
-   "matches": 4,
-   "legs": 4,
+   "matches": 6,
+   "legs": 6,
    "over_rate": 0.0,
-   "err_vs_line": -0.2933,
-   "se_line": 0.1505,
-   "err_vs_proj": -0.2559,
-   "shrunk_vs_line": -0.1328,
-   "z": -1.07,
+   "err_vs_line": -0.2126,
+   "se_line": 0.0242,
+   "err_vs_proj": -0.209,
+   "shrunk_vs_line": -0.1178,
+   "z": -1.06,
    "K": {
-    "matches": 2,
-    "err_vs_line": -0.2465
+    "matches": 3,
+    "err_vs_line": -0.2055
    },
    "HS": {
-    "matches": 2,
-    "err_vs_line": -0.3402
+    "matches": 3,
+    "err_vs_line": -0.2198
    },
    "flag": null
   },
@@ -4150,7 +4192,7 @@
    "err_vs_line": 0.1493,
    "se_line": 0.1432,
    "err_vs_proj": 0.0815,
-   "shrunk_vs_line": 0.1006,
+   "shrunk_vs_line": 0.1007,
    "z": 1.06,
    "K": {
     "matches": 5,
@@ -4171,7 +4213,7 @@
    "err_vs_line": -0.1405,
    "se_line": 0.0831,
    "err_vs_proj": -0.2198,
-   "shrunk_vs_line": -0.0976,
+   "shrunk_vs_line": -0.0977,
    "z": -1.06,
    "K": {
     "matches": 6,
@@ -4180,48 +4222,6 @@
    "HS": {
     "matches": 5,
     "err_vs_line": -0.1477
-   },
-   "flag": null
-  },
-  {
-   "player": "nosraC",
-   "title": "CS2",
-   "matches": 6,
-   "legs": 6,
-   "over_rate": 0.0,
-   "err_vs_line": -0.2126,
-   "se_line": 0.0242,
-   "err_vs_proj": -0.209,
-   "shrunk_vs_line": -0.1177,
-   "z": -1.05,
-   "K": {
-    "matches": 3,
-    "err_vs_line": -0.2055
-   },
-   "HS": {
-    "matches": 3,
-    "err_vs_line": -0.2198
-   },
-   "flag": null
-  },
-  {
-   "player": "s1mple",
-   "title": "CS2",
-   "matches": 12,
-   "legs": 12,
-   "over_rate": 0.75,
-   "err_vs_line": 0.1323,
-   "se_line": 0.0543,
-   "err_vs_proj": 0.1284,
-   "shrunk_vs_line": 0.0943,
-   "z": 1.05,
-   "K": {
-    "matches": 6,
-    "err_vs_line": 0.1417
-   },
-   "HS": {
-    "matches": 6,
-    "err_vs_line": 0.123
    },
    "flag": null
   },
@@ -4235,7 +4235,7 @@
    "se_line": 0.0445,
    "err_vs_proj": 0.0518,
    "shrunk_vs_line": 0.0638,
-   "z": 1.05,
+   "z": 1.06,
    "K": {
     "matches": 16,
     "err_vs_line": 0.0772
@@ -4243,6 +4243,27 @@
    "HS": {
     "matches": 16,
     "err_vs_line": 0.0698
+   },
+   "flag": null
+  },
+  {
+   "player": "s1mple",
+   "title": "CS2",
+   "matches": 12,
+   "legs": 12,
+   "over_rate": 0.75,
+   "err_vs_line": 0.1323,
+   "se_line": 0.0543,
+   "err_vs_proj": 0.1284,
+   "shrunk_vs_line": 0.0944,
+   "z": 1.05,
+   "K": {
+    "matches": 6,
+    "err_vs_line": 0.1417
+   },
+   "HS": {
+    "matches": 6,
+    "err_vs_line": 0.123
    },
    "flag": null
   },
@@ -4255,7 +4276,7 @@
    "err_vs_line": -0.1314,
    "se_line": 0.0857,
    "err_vs_proj": -0.2303,
-   "shrunk_vs_line": -0.0936,
+   "shrunk_vs_line": -0.0937,
    "z": -1.05,
    "K": {
     "matches": 6,
@@ -4318,7 +4339,7 @@
    "err_vs_line": 0.1122,
    "se_line": 0.0825,
    "err_vs_proj": 0.2649,
-   "shrunk_vs_line": 0.0848,
+   "shrunk_vs_line": 0.0849,
    "z": 1.03,
    "K": {
     "matches": 7,
@@ -4339,7 +4360,7 @@
    "err_vs_line": 0.1079,
    "se_line": 0.0623,
    "err_vs_proj": 0.1434,
-   "shrunk_vs_line": 0.0828,
+   "shrunk_vs_line": 0.0829,
    "z": 1.03,
    "K": {
     "matches": 8,
@@ -4360,7 +4381,7 @@
    "err_vs_line": -0.2801,
    "se_line": 0.0503,
    "err_vs_proj": -0.2481,
-   "shrunk_vs_line": -0.1268,
+   "shrunk_vs_line": -0.1269,
    "z": -1.03,
    "K": {
     "matches": 2,
@@ -4381,7 +4402,7 @@
    "err_vs_line": 0.4953,
    "se_line": 0.0199,
    "err_vs_proj": 0.5278,
-   "shrunk_vs_line": 0.1449,
+   "shrunk_vs_line": 0.1451,
    "z": 1.03,
    "K": {
     "matches": 1,
@@ -4423,7 +4444,7 @@
    "err_vs_line": 0.0708,
    "se_line": 0.049,
    "err_vs_proj": 0.0572,
-   "shrunk_vs_line": 0.0615,
+   "shrunk_vs_line": 0.0616,
    "z": 1.02,
    "K": {
     "matches": 16,
@@ -4444,7 +4465,7 @@
    "err_vs_line": -0.3504,
    "se_line": 0.0171,
    "err_vs_proj": -0.2564,
-   "shrunk_vs_line": -0.1341,
+   "shrunk_vs_line": -0.1343,
    "z": -1.02,
    "K": {
     "matches": 3,
@@ -4482,7 +4503,7 @@
    "err_vs_line": 0.0981,
    "se_line": 0.078,
    "err_vs_proj": 0.127,
-   "shrunk_vs_line": 0.0773,
+   "shrunk_vs_line": 0.0774,
    "z": 1.01,
    "K": {
     "matches": 9,
@@ -4495,6 +4516,27 @@
    "flag": null
   },
   {
+   "player": "Plopski",
+   "title": "CS2",
+   "matches": 18,
+   "legs": 18,
+   "over_rate": 0.611,
+   "err_vs_line": 0.098,
+   "se_line": 0.0899,
+   "err_vs_proj": 0.0699,
+   "shrunk_vs_line": 0.0773,
+   "z": 1.01,
+   "K": {
+    "matches": 9,
+    "err_vs_line": 0.1573
+   },
+   "HS": {
+    "matches": 9,
+    "err_vs_line": 0.0387
+   },
+   "flag": null
+  },
+  {
    "player": "detr0ittJ",
    "title": "CS2",
    "matches": 4,
@@ -4503,7 +4545,7 @@
    "err_vs_line": 0.2765,
    "se_line": 0.1957,
    "err_vs_proj": 0.2491,
-   "shrunk_vs_line": 0.1252,
+   "shrunk_vs_line": 0.1253,
    "z": 1.01,
    "K": {
     "matches": 2,
@@ -4545,7 +4587,7 @@
    "err_vs_line": 0.2042,
    "se_line": 0.1588,
    "err_vs_proj": 0.1905,
-   "shrunk_vs_line": 0.113,
+   "shrunk_vs_line": 0.1131,
    "z": 1.01,
    "K": {
     "matches": 3,
@@ -4566,7 +4608,7 @@
    "err_vs_line": -0.2029,
    "se_line": 0.0446,
    "err_vs_proj": -0.1566,
-   "shrunk_vs_line": -0.1123,
+   "shrunk_vs_line": -0.1125,
    "z": -1.01,
    "K": {
     "matches": 3,
@@ -4587,7 +4629,7 @@
    "err_vs_line": -0.2758,
    "se_line": 0.1284,
    "err_vs_proj": -0.2642,
-   "shrunk_vs_line": -0.1248,
+   "shrunk_vs_line": -0.125,
    "z": -1.01,
    "K": {
     "matches": 2,
@@ -4629,7 +4671,7 @@
    "err_vs_line": 0.164,
    "se_line": 0.0882,
    "err_vs_proj": 0.1949,
-   "shrunk_vs_line": 0.1022,
+   "shrunk_vs_line": 0.1023,
    "z": 1.0,
    "K": {
     "matches": 4,
@@ -4642,27 +4684,6 @@
    "flag": null
   },
   {
-   "player": "Plopski",
-   "title": "CS2",
-   "matches": 18,
-   "legs": 18,
-   "over_rate": 0.611,
-   "err_vs_line": 0.098,
-   "se_line": 0.0899,
-   "err_vs_proj": 0.0699,
-   "shrunk_vs_line": 0.0772,
-   "z": 1.0,
-   "K": {
-    "matches": 9,
-    "err_vs_line": 0.1573
-   },
-   "HS": {
-    "matches": 9,
-    "err_vs_line": 0.0387
-   },
-   "flag": null
-  },
-  {
    "player": "Whitemon",
    "title": "DOTA",
    "matches": 11,
@@ -4671,7 +4692,7 @@
    "err_vs_line": 0.1334,
    "se_line": 0.1838,
    "err_vs_proj": -0.0088,
-   "shrunk_vs_line": 0.0926,
+   "shrunk_vs_line": 0.0927,
    "z": 1.0,
    "K": {
     "matches": 11,
@@ -4688,7 +4709,7 @@
    "err_vs_line": 0.2729,
    "se_line": 0.2005,
    "err_vs_proj": 0.2977,
-   "shrunk_vs_line": 0.1235,
+   "shrunk_vs_line": 0.1237,
    "z": 1.0,
    "K": {
     "matches": 2,
@@ -4730,7 +4751,7 @@
    "err_vs_line": 0.1497,
    "se_line": 0.1086,
    "err_vs_proj": 0.1424,
-   "shrunk_vs_line": 0.0974,
+   "shrunk_vs_line": 0.0975,
    "z": 0.99,
    "K": {
     "matches": 4,
@@ -4793,7 +4814,7 @@
    "err_vs_line": -0.1987,
    "se_line": 0.0357,
    "err_vs_proj": -0.2367,
-   "shrunk_vs_line": -0.11,
+   "shrunk_vs_line": -0.1101,
    "z": -0.99,
    "K": {
     "matches": 3,
@@ -4814,7 +4835,7 @@
    "err_vs_line": 0.4761,
    "se_line": 0.0848,
    "err_vs_proj": 0.3253,
-   "shrunk_vs_line": 0.1393,
+   "shrunk_vs_line": 0.1395,
    "z": 0.99,
    "K": {
     "matches": 1,
@@ -4835,7 +4856,7 @@
    "err_vs_line": -0.4722,
    "se_line": 0.3056,
    "err_vs_proj": -0.545,
-   "shrunk_vs_line": -0.1381,
+   "shrunk_vs_line": -0.1383,
    "z": -0.98,
    "K": {
     "matches": 2,
@@ -4852,7 +4873,7 @@
    "err_vs_line": 0.3363,
    "se_line": 0.1507,
    "err_vs_proj": 0.3772,
-   "shrunk_vs_line": 0.1287,
+   "shrunk_vs_line": 0.1289,
    "z": 0.98,
    "K": {
     "matches": 3,
@@ -4869,7 +4890,7 @@
    "err_vs_line": -0.3333,
    "se_line": 0.5303,
    "err_vs_proj": -0.2595,
-   "shrunk_vs_line": -0.1276,
+   "shrunk_vs_line": -0.1277,
    "z": -0.97,
    "K": {
     "matches": 3,
@@ -4886,7 +4907,7 @@
    "err_vs_line": -0.4667,
    "se_line": 0.1333,
    "err_vs_proj": -0.5457,
-   "shrunk_vs_line": -0.1365,
+   "shrunk_vs_line": -0.1367,
    "z": -0.97,
    "K": {
     "matches": 2,
@@ -4903,7 +4924,7 @@
    "err_vs_line": -0.4667,
    "se_line": 0.2667,
    "err_vs_proj": -0.6089,
-   "shrunk_vs_line": -0.1365,
+   "shrunk_vs_line": -0.1367,
    "z": -0.97,
    "K": {
     "matches": 2,
@@ -4920,7 +4941,7 @@
    "err_vs_line": -0.2654,
    "se_line": 0.1408,
    "err_vs_proj": -0.2564,
-   "shrunk_vs_line": -0.1201,
+   "shrunk_vs_line": -0.1202,
    "z": -0.97,
    "K": {
     "matches": 2,
@@ -4941,11 +4962,28 @@
    "err_vs_line": 0.196,
    "se_line": 0.4143,
    "err_vs_proj": 0.0743,
-   "shrunk_vs_line": 0.1085,
+   "shrunk_vs_line": 0.1086,
    "z": 0.97,
    "K": {
     "matches": 6,
     "err_vs_line": 0.196
+   },
+   "flag": null
+  },
+  {
+   "player": "swedenstrong",
+   "title": "DOTA",
+   "matches": 4,
+   "legs": 4,
+   "over_rate": 0.25,
+   "err_vs_line": -0.2606,
+   "se_line": 0.2008,
+   "err_vs_proj": -0.0992,
+   "shrunk_vs_line": -0.1181,
+   "z": -0.96,
+   "K": {
+    "matches": 4,
+    "err_vs_line": -0.2606
    },
    "flag": null
   },
@@ -4958,7 +4996,7 @@
    "err_vs_line": -0.1938,
    "se_line": 0.1386,
    "err_vs_proj": -0.0486,
-   "shrunk_vs_line": -0.1073,
+   "shrunk_vs_line": -0.1074,
    "z": -0.96,
    "K": {
     "matches": 6,
@@ -4975,7 +5013,7 @@
    "err_vs_line": 0.1732,
    "se_line": 0.0723,
    "err_vs_proj": 0.1017,
-   "shrunk_vs_line": 0.1024,
+   "shrunk_vs_line": 0.1025,
    "z": 0.96,
    "K": {
     "matches": 4,
@@ -4996,7 +5034,7 @@
    "err_vs_line": 0.4618,
    "se_line": 0.0136,
    "err_vs_proj": 0.4443,
-   "shrunk_vs_line": 0.1351,
+   "shrunk_vs_line": 0.1353,
    "z": 0.96,
    "K": {
     "matches": 1,
@@ -5030,23 +5068,6 @@
    "flag": null
   },
   {
-   "player": "swedenstrong",
-   "title": "DOTA",
-   "matches": 4,
-   "legs": 4,
-   "over_rate": 0.25,
-   "err_vs_line": -0.2606,
-   "se_line": 0.2008,
-   "err_vs_proj": -0.0992,
-   "shrunk_vs_line": -0.1179,
-   "z": -0.95,
-   "K": {
-    "matches": 4,
-    "err_vs_line": -0.2606
-   },
-   "flag": null
-  },
-  {
    "player": "Siwoo",
    "title": "LOL",
    "matches": 2,
@@ -5055,7 +5076,7 @@
    "err_vs_line": -0.4545,
    "se_line": 0.5455,
    "err_vs_proj": -0.4083,
-   "shrunk_vs_line": -0.1329,
+   "shrunk_vs_line": -0.1331,
    "z": -0.95,
    "K": {
     "matches": 2,
@@ -5072,7 +5093,7 @@
    "err_vs_line": -0.4564,
    "se_line": 0.3897,
    "err_vs_proj": -0.3533,
-   "shrunk_vs_line": -0.1335,
+   "shrunk_vs_line": -0.1337,
    "z": -0.95,
    "K": {
     "matches": 2,
@@ -5089,7 +5110,7 @@
    "err_vs_line": -0.1902,
    "se_line": 0.0482,
    "err_vs_proj": -0.1691,
-   "shrunk_vs_line": -0.1053,
+   "shrunk_vs_line": -0.1054,
    "z": -0.94,
    "K": {
     "matches": 3,
@@ -5131,7 +5152,7 @@
    "err_vs_line": 0.0984,
    "se_line": 0.066,
    "err_vs_proj": 0.1398,
-   "shrunk_vs_line": 0.0755,
+   "shrunk_vs_line": 0.0756,
    "z": 0.94,
    "K": {
     "matches": 8,
@@ -5186,6 +5207,27 @@
    "flag": null
   },
   {
+   "player": "Tatu",
+   "title": "CS2",
+   "matches": 9,
+   "legs": 9,
+   "over_rate": 0.222,
+   "err_vs_line": -0.1404,
+   "se_line": 0.0774,
+   "err_vs_proj": -0.1332,
+   "shrunk_vs_line": -0.0914,
+   "z": -0.93,
+   "K": {
+    "matches": 5,
+    "err_vs_line": -0.1726
+   },
+   "HS": {
+    "matches": 4,
+    "err_vs_line": -0.1002
+   },
+   "flag": null
+  },
+  {
    "player": "Jool",
    "title": "LOL",
    "matches": 1,
@@ -5194,7 +5236,7 @@
    "err_vs_line": 0.8261,
    "se_line": null,
    "err_vs_proj": 0.7617,
-   "shrunk_vs_line": 0.1415,
+   "shrunk_vs_line": 0.1417,
    "z": 0.93,
    "K": {
     "matches": 1,
@@ -5232,7 +5274,7 @@
    "err_vs_line": -0.4444,
    "se_line": 0.1111,
    "err_vs_proj": -0.3328,
-   "shrunk_vs_line": -0.13,
+   "shrunk_vs_line": -0.1302,
    "z": -0.93,
    "K": {
     "matches": 2,
@@ -5249,7 +5291,7 @@
    "err_vs_line": -0.4468,
    "se_line": 0.0314,
    "err_vs_proj": -0.4486,
-   "shrunk_vs_line": -0.1307,
+   "shrunk_vs_line": -0.1309,
    "z": -0.93,
    "K": {
     "matches": 1,
@@ -5270,7 +5312,7 @@
    "err_vs_line": 0.2547,
    "se_line": 0.1079,
    "err_vs_proj": 0.2821,
-   "shrunk_vs_line": 0.1153,
+   "shrunk_vs_line": 0.1154,
    "z": 0.93,
    "K": {
     "matches": 2,
@@ -5333,7 +5375,7 @@
    "err_vs_line": 0.1511,
    "se_line": 0.1397,
    "err_vs_proj": 0.1331,
-   "shrunk_vs_line": 0.0942,
+   "shrunk_vs_line": 0.0943,
    "z": 0.92,
    "K": {
     "matches": 5,
@@ -5367,27 +5409,6 @@
    "flag": null
   },
   {
-   "player": "Tatu",
-   "title": "CS2",
-   "matches": 9,
-   "legs": 9,
-   "over_rate": 0.222,
-   "err_vs_line": -0.1404,
-   "se_line": 0.0774,
-   "err_vs_proj": -0.1332,
-   "shrunk_vs_line": -0.0913,
-   "z": -0.92,
-   "K": {
-    "matches": 5,
-    "err_vs_line": -0.1726
-   },
-   "HS": {
-    "matches": 4,
-    "err_vs_line": -0.1002
-   },
-   "flag": null
-  },
-  {
    "player": "Kidaro",
    "title": "DOTA",
    "matches": 4,
@@ -5396,7 +5417,7 @@
    "err_vs_line": 0.25,
    "se_line": 0.3554,
    "err_vs_proj": 0.1422,
-   "shrunk_vs_line": 0.1131,
+   "shrunk_vs_line": 0.1133,
    "z": 0.92,
    "K": {
     "matches": 4,
@@ -5413,7 +5434,7 @@
    "err_vs_line": 0.1401,
    "se_line": 0.1861,
    "err_vs_proj": 0.1306,
-   "shrunk_vs_line": 0.0911,
+   "shrunk_vs_line": 0.0912,
    "z": 0.92,
    "K": {
     "matches": 9,
@@ -5430,7 +5451,7 @@
    "err_vs_line": -0.14,
    "se_line": 0.1614,
    "err_vs_proj": -0.1255,
-   "shrunk_vs_line": -0.091,
+   "shrunk_vs_line": -0.0911,
    "z": -0.92,
    "K": {
     "matches": 9,
@@ -5468,7 +5489,7 @@
    "err_vs_line": 0.3111,
    "se_line": 0.4043,
    "err_vs_proj": 0.3209,
-   "shrunk_vs_line": 0.1191,
+   "shrunk_vs_line": 0.1192,
    "z": 0.91,
    "K": {
     "matches": 3,
@@ -5485,7 +5506,7 @@
    "err_vs_line": -0.3122,
    "se_line": 0.326,
    "err_vs_proj": -0.1383,
-   "shrunk_vs_line": -0.1195,
+   "shrunk_vs_line": -0.1196,
    "z": -0.91,
    "K": {
     "matches": 3,
@@ -5502,7 +5523,7 @@
    "err_vs_line": 0.0955,
    "se_line": 0.0532,
    "err_vs_proj": 0.0393,
-   "shrunk_vs_line": 0.0733,
+   "shrunk_vs_line": 0.0734,
    "z": 0.91,
    "K": {
     "matches": 8,
@@ -5544,7 +5565,7 @@
    "err_vs_line": -0.1017,
    "se_line": 0.0437,
    "err_vs_proj": -0.0453,
-   "shrunk_vs_line": -0.0756,
+   "shrunk_vs_line": -0.0757,
    "z": -0.89,
    "K": {
     "matches": 8,
@@ -5565,7 +5586,7 @@
    "err_vs_line": 0.242,
    "se_line": 0.3391,
    "err_vs_proj": 0.7568,
-   "shrunk_vs_line": 0.1095,
+   "shrunk_vs_line": 0.1096,
    "z": 0.89,
    "K": {
     "matches": 4,
@@ -5582,7 +5603,7 @@
    "err_vs_line": 0.1795,
    "se_line": 0.1814,
    "err_vs_proj": 0.2347,
-   "shrunk_vs_line": 0.0994,
+   "shrunk_vs_line": 0.0995,
    "z": 0.89,
    "K": {
     "matches": 6,
@@ -5599,7 +5620,7 @@
    "err_vs_line": 0.4269,
    "se_line": 0.1731,
    "err_vs_proj": 0.3976,
-   "shrunk_vs_line": 0.1249,
+   "shrunk_vs_line": 0.125,
    "z": 0.89,
    "K": {
     "matches": 1,
@@ -5620,7 +5641,7 @@
    "err_vs_line": -0.4262,
    "se_line": 0.2538,
    "err_vs_proj": -0.2231,
-   "shrunk_vs_line": -0.1247,
+   "shrunk_vs_line": -0.1248,
    "z": -0.89,
    "K": {
     "matches": 2,
@@ -5637,7 +5658,7 @@
    "err_vs_line": -0.2021,
    "se_line": 0.19,
    "err_vs_proj": -0.1691,
-   "shrunk_vs_line": -0.1027,
+   "shrunk_vs_line": -0.1028,
    "z": -0.88,
    "K": {
     "matches": 5,
@@ -5654,7 +5675,7 @@
    "err_vs_line": 0.4211,
    "se_line": 0.1579,
    "err_vs_proj": 0.2853,
-   "shrunk_vs_line": 0.1232,
+   "shrunk_vs_line": 0.1233,
    "z": 0.88,
    "K": {
     "matches": 1,
@@ -5675,7 +5696,7 @@
    "err_vs_line": 0.4167,
    "se_line": 0.0833,
    "err_vs_proj": 0.3377,
-   "shrunk_vs_line": 0.1219,
+   "shrunk_vs_line": 0.122,
    "z": 0.87,
    "K": {
     "matches": 2,
@@ -5692,11 +5713,32 @@
    "err_vs_line": -0.4167,
    "se_line": 0.0833,
    "err_vs_proj": -0.4758,
-   "shrunk_vs_line": -0.1219,
+   "shrunk_vs_line": -0.122,
    "z": -0.87,
    "K": {
     "matches": 2,
     "err_vs_line": -0.4167
+   },
+   "flag": null
+  },
+  {
+   "player": "aimy",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 1.0,
+   "err_vs_line": 0.415,
+   "se_line": 0.1608,
+   "err_vs_proj": 0.368,
+   "shrunk_vs_line": 0.1216,
+   "z": 0.87,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.2542
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": 0.5758
    },
    "flag": null
   },
@@ -5722,23 +5764,23 @@
    "flag": null
   },
   {
-   "player": "aimy",
+   "player": "Bloody",
    "title": "CS2",
    "matches": 2,
    "legs": 2,
    "over_rate": 1.0,
-   "err_vs_line": 0.415,
-   "se_line": 0.1608,
-   "err_vs_proj": 0.368,
-   "shrunk_vs_line": 0.1214,
+   "err_vs_line": 0.4105,
+   "se_line": 0.0181,
+   "err_vs_proj": 0.2832,
+   "shrunk_vs_line": 0.1202,
    "z": 0.86,
    "K": {
     "matches": 1,
-    "err_vs_line": 0.2542
+    "err_vs_line": 0.3924
    },
    "HS": {
     "matches": 1,
-    "err_vs_line": 0.5758
+    "err_vs_line": 0.4286
    },
    "flag": null
   },
@@ -5751,7 +5793,7 @@
    "err_vs_line": -0.4061,
    "se_line": 0.0121,
    "err_vs_proj": -0.338,
-   "shrunk_vs_line": -0.1188,
+   "shrunk_vs_line": -0.1189,
    "z": -0.85,
    "K": {
     "matches": 1,
@@ -5764,27 +5806,6 @@
    "flag": null
   },
   {
-   "player": "Bloody",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 1.0,
-   "err_vs_line": 0.4105,
-   "se_line": 0.0181,
-   "err_vs_proj": 0.2832,
-   "shrunk_vs_line": 0.1201,
-   "z": 0.85,
-   "K": {
-    "matches": 1,
-    "err_vs_line": 0.3924
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": 0.4286
-   },
-   "flag": null
-  },
-  {
    "player": "flouzer",
    "title": "CS2",
    "matches": 10,
@@ -5793,7 +5814,7 @@
    "err_vs_line": 0.1184,
    "se_line": 0.0914,
    "err_vs_proj": 0.1402,
-   "shrunk_vs_line": 0.0798,
+   "shrunk_vs_line": 0.0799,
    "z": 0.84,
    "K": {
     "matches": 5,
@@ -5814,7 +5835,7 @@
    "err_vs_line": 0.1187,
    "se_line": 0.1436,
    "err_vs_proj": 0.1591,
-   "shrunk_vs_line": 0.08,
+   "shrunk_vs_line": 0.0801,
    "z": 0.84,
    "K": {
     "matches": 10,
@@ -5873,7 +5894,7 @@
    "err_vs_line": 0.4,
    "se_line": 0.6,
    "err_vs_proj": 0.0652,
-   "shrunk_vs_line": 0.117,
+   "shrunk_vs_line": 0.1172,
    "z": 0.83,
    "K": {
     "matches": 2,
@@ -5890,7 +5911,7 @@
    "err_vs_line": 0.2843,
    "se_line": 0.4267,
    "err_vs_proj": 0.1867,
-   "shrunk_vs_line": 0.1088,
+   "shrunk_vs_line": 0.109,
    "z": 0.83,
    "K": {
     "matches": 3,
@@ -5907,7 +5928,7 @@
    "err_vs_line": -0.1643,
    "se_line": 0.048,
    "err_vs_proj": -0.1906,
-   "shrunk_vs_line": -0.091,
+   "shrunk_vs_line": -0.0911,
    "z": -0.82,
    "K": {
     "matches": 3,
@@ -5928,7 +5949,7 @@
    "err_vs_line": -0.2817,
    "se_line": 0.3212,
    "err_vs_proj": -0.4186,
-   "shrunk_vs_line": -0.1078,
+   "shrunk_vs_line": -0.108,
    "z": -0.82,
    "K": {
     "matches": 3,
@@ -5945,7 +5966,7 @@
    "err_vs_line": 0.3923,
    "se_line": 0.0363,
    "err_vs_proj": 0.4209,
-   "shrunk_vs_line": 0.1147,
+   "shrunk_vs_line": 0.1149,
    "z": 0.82,
    "K": {
     "matches": 1,
@@ -5966,7 +5987,7 @@
    "err_vs_line": 0.166,
    "se_line": 0.2686,
    "err_vs_proj": 0.3161,
-   "shrunk_vs_line": 0.0919,
+   "shrunk_vs_line": 0.092,
    "z": 0.82,
    "K": {
     "matches": 6,
@@ -6004,7 +6025,7 @@
    "err_vs_line": 0.3907,
    "se_line": 0.1649,
    "err_vs_proj": 0.4533,
-   "shrunk_vs_line": 0.1143,
+   "shrunk_vs_line": 0.1144,
    "z": 0.81,
    "K": {
     "matches": 1,
@@ -6025,7 +6046,7 @@
    "err_vs_line": -0.3883,
    "se_line": 0.129,
    "err_vs_proj": -0.4612,
-   "shrunk_vs_line": -0.1136,
+   "shrunk_vs_line": -0.1137,
    "z": -0.81,
    "K": {
     "matches": 2,
@@ -6042,7 +6063,7 @@
    "err_vs_line": -0.121,
    "se_line": 0.1283,
    "err_vs_proj": -0.1725,
-   "shrunk_vs_line": -0.0787,
+   "shrunk_vs_line": -0.0788,
    "z": -0.8,
    "K": {
     "matches": 5,
@@ -6063,7 +6084,7 @@
    "err_vs_line": 0.0756,
    "se_line": 0.0865,
    "err_vs_proj": 0.0823,
-   "shrunk_vs_line": 0.0602,
+   "shrunk_vs_line": 0.0603,
    "z": 0.8,
    "K": {
     "matches": 9,
@@ -6084,7 +6105,7 @@
    "err_vs_line": -0.2193,
    "se_line": 0.0917,
    "err_vs_proj": -0.1835,
-   "shrunk_vs_line": -0.0992,
+   "shrunk_vs_line": -0.0994,
    "z": -0.8,
    "K": {
     "matches": 2,
@@ -6105,7 +6126,7 @@
    "err_vs_line": 0.219,
    "se_line": 0.3241,
    "err_vs_proj": 0.2936,
-   "shrunk_vs_line": 0.0991,
+   "shrunk_vs_line": 0.0992,
    "z": 0.8,
    "K": {
     "matches": 4,
@@ -6122,7 +6143,7 @@
    "err_vs_line": 0.3822,
    "se_line": 0.1035,
    "err_vs_proj": 0.2548,
-   "shrunk_vs_line": 0.1118,
+   "shrunk_vs_line": 0.112,
    "z": 0.8,
    "K": {
     "matches": 1,
@@ -6143,7 +6164,7 @@
    "err_vs_line": -0.381,
    "se_line": 0.0476,
    "err_vs_proj": -0.3628,
-   "shrunk_vs_line": -0.1114,
+   "shrunk_vs_line": -0.1116,
    "z": -0.79,
    "K": {
     "matches": 2,
@@ -6160,7 +6181,7 @@
    "err_vs_line": 0.1794,
    "se_line": 0.142,
    "err_vs_proj": 0.1046,
-   "shrunk_vs_line": 0.0912,
+   "shrunk_vs_line": 0.0913,
    "z": 0.78,
    "K": {
     "matches": 5,
@@ -6198,7 +6219,7 @@
    "err_vs_line": 0.2131,
    "se_line": 0.068,
    "err_vs_proj": 0.2022,
-   "shrunk_vs_line": 0.0964,
+   "shrunk_vs_line": 0.0965,
    "z": 0.78,
    "K": {
     "matches": 2,
@@ -6219,7 +6240,7 @@
    "err_vs_line": 0.1038,
    "se_line": 0.1333,
    "err_vs_proj": 0.0281,
-   "shrunk_vs_line": 0.0721,
+   "shrunk_vs_line": 0.0722,
    "z": 0.78,
    "K": {
     "matches": 11,
@@ -6257,7 +6278,7 @@
    "err_vs_line": 0.2619,
    "se_line": 0.6525,
    "err_vs_proj": 0.3583,
-   "shrunk_vs_line": 0.1002,
+   "shrunk_vs_line": 0.1004,
    "z": 0.76,
    "K": {
     "matches": 3,
@@ -6295,7 +6316,7 @@
    "err_vs_line": 0.1347,
    "se_line": 0.0893,
    "err_vs_proj": 0.1646,
-   "shrunk_vs_line": 0.0796,
+   "shrunk_vs_line": 0.0797,
    "z": 0.75,
    "K": {
     "matches": 4,
@@ -6308,6 +6329,27 @@
    "flag": null
   },
   {
+   "player": "susp",
+   "title": "CS2",
+   "matches": 28,
+   "legs": 32,
+   "over_rate": 0.469,
+   "err_vs_line": -0.0552,
+   "se_line": 0.0442,
+   "err_vs_proj": -0.0797,
+   "shrunk_vs_line": -0.0471,
+   "z": -0.74,
+   "K": {
+    "matches": 14,
+    "err_vs_line": -0.0177
+   },
+   "HS": {
+    "matches": 14,
+    "err_vs_line": -0.0927
+   },
+   "flag": null
+  },
+  {
    "player": "ottob",
    "title": "CS2",
    "matches": 5,
@@ -6316,7 +6358,7 @@
    "err_vs_line": -0.171,
    "se_line": 0.1702,
    "err_vs_proj": -0.2248,
-   "shrunk_vs_line": -0.0869,
+   "shrunk_vs_line": -0.087,
    "z": -0.74,
    "K": {
     "matches": 4,
@@ -6337,7 +6379,7 @@
    "err_vs_line": 0.15,
    "se_line": 0.0673,
    "err_vs_proj": 0.1354,
-   "shrunk_vs_line": 0.083,
+   "shrunk_vs_line": 0.0831,
    "z": 0.74,
    "K": {
     "matches": 3,
@@ -6358,7 +6400,7 @@
    "err_vs_line": 0.077,
    "se_line": 0.0765,
    "err_vs_proj": 0.0646,
-   "shrunk_vs_line": 0.0591,
+   "shrunk_vs_line": 0.0592,
    "z": 0.74,
    "K": {
     "matches": 8,
@@ -6379,7 +6421,7 @@
    "err_vs_line": -0.3571,
    "se_line": 0.3571,
    "err_vs_proj": -0.4061,
-   "shrunk_vs_line": -0.1045,
+   "shrunk_vs_line": -0.1046,
    "z": -0.74,
    "K": {
     "matches": 2,
@@ -6417,7 +6459,7 @@
    "err_vs_line": -0.3537,
    "se_line": 0.0656,
    "err_vs_proj": -0.3362,
-   "shrunk_vs_line": -0.1035,
+   "shrunk_vs_line": -0.1036,
    "z": -0.74,
    "K": {
     "matches": 1,
@@ -6430,23 +6472,23 @@
    "flag": null
   },
   {
-   "player": "susp",
+   "player": "FL1T",
    "title": "CS2",
-   "matches": 28,
-   "legs": 32,
-   "over_rate": 0.469,
-   "err_vs_line": -0.0552,
-   "se_line": 0.0442,
-   "err_vs_proj": -0.0797,
-   "shrunk_vs_line": -0.0471,
+   "matches": 25,
+   "legs": 25,
+   "over_rate": 0.52,
+   "err_vs_line": -0.0582,
+   "se_line": 0.0576,
+   "err_vs_proj": 0.0029,
+   "shrunk_vs_line": -0.0488,
    "z": -0.73,
    "K": {
-    "matches": 14,
-    "err_vs_line": -0.0177
+    "matches": 13,
+    "err_vs_line": -0.056
    },
    "HS": {
-    "matches": 14,
-    "err_vs_line": -0.0927
+    "matches": 12,
+    "err_vs_line": -0.0606
    },
    "flag": null
   },
@@ -6459,7 +6501,7 @@
    "err_vs_line": 0.0761,
    "se_line": 0.0927,
    "err_vs_proj": 0.0865,
-   "shrunk_vs_line": 0.0584,
+   "shrunk_vs_line": 0.0585,
    "z": 0.73,
    "K": {
     "matches": 8,
@@ -6480,7 +6522,7 @@
    "err_vs_line": -0.35,
    "se_line": 0.0293,
    "err_vs_proj": -0.3453,
-   "shrunk_vs_line": -0.1024,
+   "shrunk_vs_line": -0.1025,
    "z": -0.73,
    "K": {
     "matches": 1,
@@ -6501,7 +6543,7 @@
    "err_vs_line": -0.1466,
    "se_line": 0.143,
    "err_vs_proj": -0.2811,
-   "shrunk_vs_line": -0.0812,
+   "shrunk_vs_line": -0.0813,
    "z": -0.73,
    "K": {
     "matches": 3,
@@ -6522,7 +6564,7 @@
    "err_vs_line": -0.1442,
    "se_line": 0.0937,
    "err_vs_proj": -0.2163,
-   "shrunk_vs_line": -0.0798,
+   "shrunk_vs_line": -0.0799,
    "z": -0.72,
    "K": {
     "matches": 3,
@@ -6535,27 +6577,6 @@
    "flag": null
   },
   {
-   "player": "FL1T",
-   "title": "CS2",
-   "matches": 25,
-   "legs": 25,
-   "over_rate": 0.52,
-   "err_vs_line": -0.0582,
-   "se_line": 0.0576,
-   "err_vs_proj": 0.0029,
-   "shrunk_vs_line": -0.0487,
-   "z": -0.72,
-   "K": {
-    "matches": 13,
-    "err_vs_line": -0.056
-   },
-   "HS": {
-    "matches": 12,
-    "err_vs_line": -0.0606
-   },
-   "flag": null
-  },
-  {
    "player": "stefienson",
    "title": "CS2",
    "matches": 2,
@@ -6564,7 +6585,7 @@
    "err_vs_line": 0.3467,
    "se_line": 0.2829,
    "err_vs_proj": 0.1832,
-   "shrunk_vs_line": 0.1014,
+   "shrunk_vs_line": 0.1016,
    "z": 0.72,
    "K": {
     "matches": 1,
@@ -6606,7 +6627,7 @@
    "err_vs_line": -0.1447,
    "se_line": 0.1457,
    "err_vs_proj": -0.3088,
-   "shrunk_vs_line": -0.0801,
+   "shrunk_vs_line": -0.0802,
    "z": -0.72,
    "K": {
     "matches": 6,
@@ -6623,7 +6644,7 @@
    "err_vs_line": -0.1946,
    "se_line": 0.1402,
    "err_vs_proj": -0.1695,
-   "shrunk_vs_line": -0.0881,
+   "shrunk_vs_line": -0.0882,
    "z": -0.71,
    "K": {
     "matches": 2,
@@ -6644,7 +6665,7 @@
    "err_vs_line": 0.0889,
    "se_line": 0.0916,
    "err_vs_proj": 0.0584,
-   "shrunk_vs_line": 0.0633,
+   "shrunk_vs_line": 0.0634,
    "z": 0.71,
    "K": {
     "matches": 6,
@@ -6657,6 +6678,23 @@
    "flag": null
   },
   {
+   "player": "Ame",
+   "title": "DOTA",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.3386,
+   "se_line": 0.2476,
+   "err_vs_proj": -0.3032,
+   "shrunk_vs_line": -0.0992,
+   "z": -0.71,
+   "K": {
+    "matches": 2,
+    "err_vs_line": -0.3386
+   },
+   "flag": null
+  },
+  {
    "player": "Chika",
    "title": "LOL",
    "matches": 3,
@@ -6665,7 +6703,7 @@
    "err_vs_line": -0.2412,
    "se_line": 0.1836,
    "err_vs_proj": -0.3735,
-   "shrunk_vs_line": -0.0923,
+   "shrunk_vs_line": -0.0924,
    "z": -0.7,
    "K": {
     "matches": 3,
@@ -6737,6 +6775,27 @@
    "flag": null
   },
   {
+   "player": "b1elany",
+   "title": "CS2",
+   "matches": 4,
+   "legs": 4,
+   "over_rate": 0.25,
+   "err_vs_line": -0.1897,
+   "se_line": 0.1276,
+   "err_vs_proj": -0.1546,
+   "shrunk_vs_line": -0.086,
+   "z": -0.7,
+   "K": {
+    "matches": 2,
+    "err_vs_line": -0.075
+   },
+   "HS": {
+    "matches": 2,
+    "err_vs_line": -0.3044
+   },
+   "flag": null
+  },
+  {
    "player": "Grizz",
    "title": "CS2",
    "matches": 2,
@@ -6745,7 +6804,7 @@
    "err_vs_line": 0.338,
    "se_line": 0.0948,
    "err_vs_proj": 0.2888,
-   "shrunk_vs_line": 0.0989,
+   "shrunk_vs_line": 0.099,
    "z": 0.7,
    "K": {
     "matches": 1,
@@ -6758,19 +6817,23 @@
    "flag": null
   },
   {
-   "player": "Ame",
-   "title": "DOTA",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.3386,
-   "se_line": 0.2476,
-   "err_vs_proj": -0.3032,
-   "shrunk_vs_line": -0.099,
-   "z": -0.7,
+   "player": "Kye",
+   "title": "CS2",
+   "matches": 4,
+   "legs": 4,
+   "over_rate": 0.75,
+   "err_vs_line": 0.1869,
+   "se_line": 0.1371,
+   "err_vs_proj": 0.1893,
+   "shrunk_vs_line": 0.0847,
+   "z": 0.69,
    "K": {
     "matches": 2,
-    "err_vs_line": -0.3386
+    "err_vs_line": 0.1306
+   },
+   "HS": {
+    "matches": 2,
+    "err_vs_line": 0.2432
    },
    "flag": null
   },
@@ -6783,7 +6846,7 @@
    "err_vs_line": 0.3333,
    "se_line": 0.1333,
    "err_vs_proj": 0.3379,
-   "shrunk_vs_line": 0.0975,
+   "shrunk_vs_line": 0.0976,
    "z": 0.69,
    "K": {
     "matches": 1,
@@ -6792,27 +6855,6 @@
    "HS": {
     "matches": 1,
     "err_vs_line": 0.4667
-   },
-   "flag": null
-  },
-  {
-   "player": "b1elany",
-   "title": "CS2",
-   "matches": 4,
-   "legs": 4,
-   "over_rate": 0.25,
-   "err_vs_line": -0.1897,
-   "se_line": 0.1276,
-   "err_vs_proj": -0.1546,
-   "shrunk_vs_line": -0.0859,
-   "z": -0.69,
-   "K": {
-    "matches": 2,
-    "err_vs_line": -0.075
-   },
-   "HS": {
-    "matches": 2,
-    "err_vs_line": -0.3044
    },
    "flag": null
   },
@@ -6842,7 +6884,7 @@
    "err_vs_line": 0.3299,
    "se_line": 0.0156,
    "err_vs_proj": 0.3897,
-   "shrunk_vs_line": 0.0965,
+   "shrunk_vs_line": 0.0966,
    "z": 0.69,
    "K": {
     "matches": 1,
@@ -6863,7 +6905,7 @@
    "err_vs_line": -0.3275,
    "se_line": 0.0725,
    "err_vs_proj": -0.3958,
-   "shrunk_vs_line": -0.0958,
+   "shrunk_vs_line": -0.0959,
    "z": -0.68,
    "K": {
     "matches": 1,
@@ -6876,27 +6918,6 @@
    "flag": null
   },
   {
-   "player": "Kye",
-   "title": "CS2",
-   "matches": 4,
-   "legs": 4,
-   "over_rate": 0.75,
-   "err_vs_line": 0.1869,
-   "se_line": 0.1371,
-   "err_vs_proj": 0.1893,
-   "shrunk_vs_line": 0.0846,
-   "z": 0.68,
-   "K": {
-    "matches": 2,
-    "err_vs_line": 0.1306
-   },
-   "HS": {
-    "matches": 2,
-    "err_vs_line": 0.2432
-   },
-   "flag": null
-  },
-  {
    "player": "Jee",
    "title": "CS2",
    "matches": 7,
@@ -6905,7 +6926,7 @@
    "err_vs_line": -0.1231,
    "se_line": 0.0535,
    "err_vs_proj": -0.1684,
-   "shrunk_vs_line": -0.0728,
+   "shrunk_vs_line": -0.0729,
    "z": -0.68,
    "K": {
     "matches": 4,
@@ -6926,7 +6947,7 @@
    "err_vs_line": -0.3247,
    "se_line": 0.1926,
    "err_vs_proj": -0.3401,
-   "shrunk_vs_line": -0.095,
+   "shrunk_vs_line": -0.0951,
    "z": -0.68,
    "K": {
     "matches": 1,
@@ -6947,7 +6968,7 @@
    "err_vs_line": 0.1537,
    "se_line": 0.1787,
    "err_vs_proj": 0.2698,
-   "shrunk_vs_line": 0.0781,
+   "shrunk_vs_line": 0.0782,
    "z": 0.67,
    "K": {
     "matches": 5,
@@ -6985,7 +7006,7 @@
    "err_vs_line": 0.3207,
    "se_line": 0.094,
    "err_vs_proj": 0.1691,
-   "shrunk_vs_line": 0.0938,
+   "shrunk_vs_line": 0.0939,
    "z": 0.67,
    "K": {
     "matches": 1,
@@ -7006,7 +7027,7 @@
    "err_vs_line": -0.2261,
    "se_line": 0.3241,
    "err_vs_proj": -0.2254,
-   "shrunk_vs_line": -0.0865,
+   "shrunk_vs_line": -0.0867,
    "z": -0.66,
    "K": {
     "matches": 3,
@@ -7044,7 +7065,7 @@
    "err_vs_line": -0.0691,
    "se_line": 0.0537,
    "err_vs_proj": -0.0152,
-   "shrunk_vs_line": -0.053,
+   "shrunk_vs_line": -0.0531,
    "z": -0.66,
    "K": {
     "matches": 8,
@@ -7065,7 +7086,7 @@
    "err_vs_line": 0.5833,
    "se_line": null,
    "err_vs_proj": 0.5768,
-   "shrunk_vs_line": 0.0999,
+   "shrunk_vs_line": 0.1001,
    "z": 0.66,
    "K": {
     "matches": 1,
@@ -7124,7 +7145,7 @@
    "err_vs_line": 0.1196,
    "se_line": 0.216,
    "err_vs_proj": 0.1194,
-   "shrunk_vs_line": 0.0707,
+   "shrunk_vs_line": 0.0708,
    "z": 0.66,
    "K": {
     "matches": 7,
@@ -7162,7 +7183,7 @@
    "err_vs_line": -0.3181,
    "se_line": 0.0748,
    "err_vs_proj": -0.4223,
-   "shrunk_vs_line": -0.093,
+   "shrunk_vs_line": -0.0932,
    "z": -0.66,
    "K": {
     "matches": 1,
@@ -7183,7 +7204,7 @@
    "err_vs_line": -0.3119,
    "se_line": 0.2119,
    "err_vs_proj": 0.2681,
-   "shrunk_vs_line": -0.0912,
+   "shrunk_vs_line": -0.0914,
    "z": -0.65,
    "K": {
     "matches": 2,
@@ -7200,7 +7221,7 @@
    "err_vs_line": -0.3111,
    "se_line": 0.0889,
    "err_vs_proj": -0.3897,
-   "shrunk_vs_line": -0.091,
+   "shrunk_vs_line": -0.0911,
    "z": -0.65,
    "K": {
     "matches": 2,
@@ -7238,7 +7259,7 @@
    "err_vs_line": -0.3118,
    "se_line": 0.1282,
    "err_vs_proj": -0.2831,
-   "shrunk_vs_line": -0.0912,
+   "shrunk_vs_line": -0.0913,
    "z": -0.65,
    "K": {
     "matches": 1,
@@ -7259,7 +7280,7 @@
    "err_vs_line": -0.0864,
    "se_line": 0.1153,
    "err_vs_proj": -0.219,
-   "shrunk_vs_line": -0.06,
+   "shrunk_vs_line": -0.0601,
    "z": -0.65,
    "K": {
     "matches": 6,
@@ -7297,7 +7318,7 @@
    "err_vs_line": -0.5556,
    "se_line": null,
    "err_vs_proj": -0.4624,
-   "shrunk_vs_line": -0.0952,
+   "shrunk_vs_line": -0.0953,
    "z": -0.63,
    "K": {
     "matches": 1,
@@ -7314,7 +7335,7 @@
    "err_vs_line": -0.5556,
    "se_line": null,
    "err_vs_proj": -0.5146,
-   "shrunk_vs_line": -0.0952,
+   "shrunk_vs_line": -0.0953,
    "z": -0.63,
    "K": {
     "matches": 1,
@@ -7352,7 +7373,7 @@
    "err_vs_line": -0.2169,
    "se_line": 0.4974,
    "err_vs_proj": -0.1264,
-   "shrunk_vs_line": -0.083,
+   "shrunk_vs_line": -0.0831,
    "z": -0.63,
    "K": {
     "matches": 3,
@@ -7369,7 +7390,7 @@
    "err_vs_line": -0.0714,
    "se_line": 0.0688,
    "err_vs_proj": -0.0993,
-   "shrunk_vs_line": -0.053,
+   "shrunk_vs_line": -0.0531,
    "z": -0.63,
    "K": {
     "matches": 7,
@@ -7432,7 +7453,7 @@
    "err_vs_line": -0.1243,
    "se_line": 0.078,
    "err_vs_proj": -0.1249,
-   "shrunk_vs_line": -0.0688,
+   "shrunk_vs_line": -0.0689,
    "z": -0.62,
    "K": {
     "matches": 4,
@@ -7453,7 +7474,7 @@
    "err_vs_line": -0.2118,
    "se_line": 0.0312,
    "err_vs_proj": -0.2969,
-   "shrunk_vs_line": -0.0811,
+   "shrunk_vs_line": -0.0812,
    "z": -0.62,
    "K": {
     "matches": 3,
@@ -7491,7 +7512,7 @@
    "err_vs_line": -0.1702,
    "se_line": 0.1092,
    "err_vs_proj": -0.1782,
-   "shrunk_vs_line": -0.077,
+   "shrunk_vs_line": -0.0771,
    "z": -0.62,
    "K": {
     "matches": 3,
@@ -7542,6 +7563,27 @@
    "flag": null
   },
   {
+   "player": "qw1nk1",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.2904,
+   "se_line": 0.0551,
+   "err_vs_proj": -0.3587,
+   "shrunk_vs_line": -0.0851,
+   "z": -0.61,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.3455
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": -0.2353
+   },
+   "flag": null
+  },
+  {
    "player": "mrls",
    "title": "DOTA",
    "matches": 1,
@@ -7550,7 +7592,7 @@
    "err_vs_line": -0.5385,
    "se_line": null,
    "err_vs_proj": -0.5327,
-   "shrunk_vs_line": -0.0922,
+   "shrunk_vs_line": -0.0924,
    "z": -0.61,
    "K": {
     "matches": 1,
@@ -7567,7 +7609,7 @@
    "err_vs_line": 0.2934,
    "se_line": 0.052,
    "err_vs_proj": 0.0765,
-   "shrunk_vs_line": 0.0858,
+   "shrunk_vs_line": 0.0859,
    "z": 0.61,
    "K": {
     "matches": 1,
@@ -7609,7 +7651,7 @@
    "err_vs_line": -0.5333,
    "se_line": null,
    "err_vs_proj": -0.5703,
-   "shrunk_vs_line": -0.0914,
+   "shrunk_vs_line": -0.0915,
    "z": -0.6,
    "K": {
     "matches": 1,
@@ -7618,23 +7660,19 @@
    "flag": null
   },
   {
-   "player": "qw1nk1",
-   "title": "CS2",
+   "player": "Morgan",
+   "title": "LOL",
    "matches": 2,
    "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.2904,
-   "se_line": 0.0551,
-   "err_vs_proj": -0.3587,
-   "shrunk_vs_line": -0.0849,
-   "z": -0.6,
+   "over_rate": 0.5,
+   "err_vs_line": 0.2857,
+   "se_line": 1.2857,
+   "err_vs_proj": 0.0345,
+   "shrunk_vs_line": 0.0837,
+   "z": 0.6,
    "K": {
-    "matches": 1,
-    "err_vs_line": -0.3455
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": -0.2353
+    "matches": 2,
+    "err_vs_line": 0.2857
    },
    "flag": null
   },
@@ -7647,7 +7685,7 @@
    "err_vs_line": 0.2861,
    "se_line": 0.0932,
    "err_vs_proj": 0.1357,
-   "shrunk_vs_line": 0.0837,
+   "shrunk_vs_line": 0.0838,
    "z": 0.6,
    "K": {
     "matches": 1,
@@ -7668,7 +7706,7 @@
    "err_vs_line": -0.2889,
    "se_line": 0.4889,
    "err_vs_proj": -0.447,
-   "shrunk_vs_line": -0.0845,
+   "shrunk_vs_line": -0.0846,
    "z": -0.6,
    "K": {
     "matches": 2,
@@ -7685,7 +7723,7 @@
    "err_vs_line": -0.0987,
    "se_line": 0.0896,
    "err_vs_proj": -0.1491,
-   "shrunk_vs_line": -0.0615,
+   "shrunk_vs_line": -0.0616,
    "z": -0.6,
    "K": {
     "matches": 4,
@@ -7698,19 +7736,40 @@
    "flag": null
   },
   {
-   "player": "Morgan",
-   "title": "LOL",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.5,
-   "err_vs_line": 0.2857,
-   "se_line": 1.2857,
-   "err_vs_proj": 0.0345,
-   "shrunk_vs_line": 0.0836,
+   "player": "Yatoro",
+   "title": "DOTA",
+   "matches": 11,
+   "legs": 11,
+   "over_rate": 0.545,
+   "err_vs_line": 0.0777,
+   "se_line": 0.1216,
+   "err_vs_proj": 0.1561,
+   "shrunk_vs_line": 0.054,
    "z": 0.59,
    "K": {
+    "matches": 11,
+    "err_vs_line": 0.0777
+   },
+   "flag": null
+  },
+  {
+   "player": "cass1n",
+   "title": "CS2",
+   "matches": 4,
+   "legs": 4,
+   "over_rate": 0.5,
+   "err_vs_line": -0.1597,
+   "se_line": 0.1883,
+   "err_vs_proj": -0.1766,
+   "shrunk_vs_line": -0.0724,
+   "z": -0.59,
+   "K": {
     "matches": 2,
-    "err_vs_line": 0.2857
+    "err_vs_line": 0.1017
+   },
+   "HS": {
+    "matches": 2,
+    "err_vs_line": -0.4211
    },
    "flag": null
   },
@@ -7723,7 +7782,7 @@
    "err_vs_line": 0.084,
    "se_line": 0.0707,
    "err_vs_proj": 0.0752,
-   "shrunk_vs_line": 0.0566,
+   "shrunk_vs_line": 0.0567,
    "z": 0.59,
    "K": {
     "matches": 5,
@@ -7753,23 +7812,6 @@
    "flag": null
   },
   {
-   "player": "Yatoro",
-   "title": "DOTA",
-   "matches": 11,
-   "legs": 11,
-   "over_rate": 0.545,
-   "err_vs_line": 0.0777,
-   "se_line": 0.1216,
-   "err_vs_proj": 0.1561,
-   "shrunk_vs_line": 0.054,
-   "z": 0.58,
-   "K": {
-    "matches": 11,
-    "err_vs_line": 0.0777
-   },
-   "flag": null
-  },
-  {
    "player": "dumau",
    "title": "CS2",
    "matches": 12,
@@ -7778,7 +7820,7 @@
    "err_vs_line": 0.0727,
    "se_line": 0.074,
    "err_vs_proj": 0.1188,
-   "shrunk_vs_line": 0.0518,
+   "shrunk_vs_line": 0.0519,
    "z": 0.58,
    "K": {
     "matches": 6,
@@ -7791,27 +7833,6 @@
    "flag": null
   },
   {
-   "player": "cass1n",
-   "title": "CS2",
-   "matches": 4,
-   "legs": 4,
-   "over_rate": 0.5,
-   "err_vs_line": -0.1597,
-   "se_line": 0.1883,
-   "err_vs_proj": -0.1766,
-   "shrunk_vs_line": -0.0723,
-   "z": -0.58,
-   "K": {
-    "matches": 2,
-    "err_vs_line": 0.1017
-   },
-   "HS": {
-    "matches": 2,
-    "err_vs_line": -0.4211
-   },
-   "flag": null
-  },
-  {
    "player": "xeedo",
    "title": "CS2",
    "matches": 2,
@@ -7820,7 +7841,7 @@
    "err_vs_line": -0.2804,
    "se_line": 0.0077,
    "err_vs_proj": -0.2648,
-   "shrunk_vs_line": -0.082,
+   "shrunk_vs_line": -0.0821,
    "z": -0.58,
    "K": {
     "matches": 1,
@@ -7841,7 +7862,7 @@
    "err_vs_line": -0.0949,
    "se_line": 0.1065,
    "err_vs_proj": -0.1003,
-   "shrunk_vs_line": -0.0591,
+   "shrunk_vs_line": -0.0592,
    "z": -0.58,
    "K": {
     "matches": 4,
@@ -7862,7 +7883,7 @@
    "err_vs_line": 0.0525,
    "se_line": 0.0579,
    "err_vs_proj": 0.0771,
-   "shrunk_vs_line": 0.0422,
+   "shrunk_vs_line": 0.0423,
    "z": 0.57,
    "K": {
     "matches": 10,
@@ -7883,7 +7904,7 @@
    "err_vs_line": -0.2744,
    "se_line": 0.0381,
    "err_vs_proj": -0.2859,
-   "shrunk_vs_line": -0.0803,
+   "shrunk_vs_line": -0.0804,
    "z": -0.57,
    "K": {
     "matches": 1,
@@ -7904,7 +7925,7 @@
    "err_vs_line": -0.0939,
    "se_line": 0.0758,
    "err_vs_proj": -0.1589,
-   "shrunk_vs_line": -0.0585,
+   "shrunk_vs_line": -0.0586,
    "z": -0.57,
    "K": {
     "matches": 5,
@@ -7925,7 +7946,7 @@
    "err_vs_line": 0.2727,
    "se_line": 0.0727,
    "err_vs_proj": 0.2103,
-   "shrunk_vs_line": 0.0798,
+   "shrunk_vs_line": 0.0799,
    "z": 0.57,
    "K": {
     "matches": 1,
@@ -7946,7 +7967,7 @@
    "err_vs_line": -0.5,
    "se_line": null,
    "err_vs_proj": -0.456,
-   "shrunk_vs_line": -0.0856,
+   "shrunk_vs_line": -0.0858,
    "z": -0.56,
    "K": {
     "matches": 1,
@@ -7972,6 +7993,27 @@
    "HS": {
     "matches": 15,
     "err_vs_line": 0.0503
+   },
+   "flag": null
+  },
+  {
+   "player": "Leen",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.2663,
+   "se_line": 0.2488,
+   "err_vs_proj": -0.2477,
+   "shrunk_vs_line": -0.078,
+   "z": -0.56,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.0175
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": -0.5152
    },
    "flag": null
   },
@@ -8005,7 +8047,7 @@
    "err_vs_line": -0.1868,
    "se_line": 0.2488,
    "err_vs_proj": -0.2163,
-   "shrunk_vs_line": -0.0715,
+   "shrunk_vs_line": -0.0716,
    "z": -0.55,
    "K": {
     "matches": 2,
@@ -8026,32 +8068,11 @@
    "err_vs_line": 0.1507,
    "se_line": 0.1415,
    "err_vs_proj": 0.1798,
-   "shrunk_vs_line": 0.0682,
+   "shrunk_vs_line": 0.0683,
    "z": 0.55,
    "K": {
     "matches": 4,
     "err_vs_line": 0.1507
-   },
-   "flag": null
-  },
-  {
-   "player": "Leen",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.2663,
-   "se_line": 0.2488,
-   "err_vs_proj": -0.2477,
-   "shrunk_vs_line": -0.0779,
-   "z": -0.55,
-   "K": {
-    "matches": 1,
-    "err_vs_line": -0.0175
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": -0.5152
    },
    "flag": null
   },
@@ -8106,7 +8127,7 @@
    "err_vs_line": -0.1471,
    "se_line": 0.0546,
    "err_vs_proj": -0.1971,
-   "shrunk_vs_line": -0.0666,
+   "shrunk_vs_line": -0.0667,
    "z": -0.54,
    "K": {
     "matches": 2,
@@ -8127,7 +8148,7 @@
    "err_vs_line": -0.1852,
    "se_line": 0.4271,
    "err_vs_proj": -0.2599,
-   "shrunk_vs_line": -0.0709,
+   "shrunk_vs_line": -0.071,
    "z": -0.54,
    "K": {
     "matches": 3,
@@ -8144,7 +8165,7 @@
    "err_vs_line": -0.147,
    "se_line": 0.0989,
    "err_vs_proj": -0.0995,
-   "shrunk_vs_line": -0.0665,
+   "shrunk_vs_line": -0.0666,
    "z": -0.54,
    "K": {
     "matches": 2,
@@ -8203,7 +8224,7 @@
    "err_vs_line": 0.2584,
    "se_line": 0.1356,
    "err_vs_proj": 0.2912,
-   "shrunk_vs_line": 0.0756,
+   "shrunk_vs_line": 0.0757,
    "z": 0.54,
    "K": {
     "matches": 1,
@@ -8245,7 +8266,7 @@
    "err_vs_line": -0.1828,
    "se_line": 0.172,
    "err_vs_proj": -0.1776,
-   "shrunk_vs_line": -0.07,
+   "shrunk_vs_line": -0.0701,
    "z": -0.53,
    "K": {
     "matches": 3,
@@ -8300,11 +8321,32 @@
    "err_vs_line": 0.4694,
    "se_line": null,
    "err_vs_proj": 0.5025,
-   "shrunk_vs_line": 0.0804,
+   "shrunk_vs_line": 0.0805,
    "z": 0.53,
    "K": {
     "matches": 1,
     "err_vs_line": 0.4694
+   },
+   "flag": null
+  },
+  {
+   "player": "erkaSt",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.2521,
+   "se_line": 0.0021,
+   "err_vs_proj": -0.2634,
+   "shrunk_vs_line": -0.0738,
+   "z": -0.53,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.2542
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": -0.25
    },
    "flag": null
   },
@@ -8317,7 +8359,7 @@
    "err_vs_line": 0.2529,
    "se_line": 0.0805,
    "err_vs_proj": 0.2751,
-   "shrunk_vs_line": 0.074,
+   "shrunk_vs_line": 0.0741,
    "z": 0.53,
    "K": {
     "matches": 1,
@@ -8359,7 +8401,7 @@
    "err_vs_line": 0.2515,
    "se_line": 0.1033,
    "err_vs_proj": 0.248,
-   "shrunk_vs_line": 0.0736,
+   "shrunk_vs_line": 0.0737,
    "z": 0.52,
    "K": {
     "matches": 1,
@@ -8380,7 +8422,7 @@
    "err_vs_line": -0.25,
    "se_line": 0.125,
    "err_vs_proj": -0.245,
-   "shrunk_vs_line": -0.0731,
+   "shrunk_vs_line": -0.0732,
    "z": -0.52,
    "K": {
     "matches": 1,
@@ -8401,7 +8443,7 @@
    "err_vs_line": 0.0546,
    "se_line": 0.0945,
    "err_vs_proj": 0.0511,
-   "shrunk_vs_line": 0.0419,
+   "shrunk_vs_line": 0.042,
    "z": 0.52,
    "K": {
     "matches": 8,
@@ -8414,27 +8456,6 @@
    "flag": null
   },
   {
-   "player": "erkaSt",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.2521,
-   "se_line": 0.0021,
-   "err_vs_proj": -0.2634,
-   "shrunk_vs_line": -0.0737,
-   "z": -0.52,
-   "K": {
-    "matches": 1,
-    "err_vs_line": -0.2542
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": -0.25
-   },
-   "flag": null
-  },
-  {
    "player": "ponter",
    "title": "CS2",
    "matches": 2,
@@ -8443,7 +8464,7 @@
    "err_vs_line": 0.2481,
    "se_line": 0.0068,
    "err_vs_proj": 0.2563,
-   "shrunk_vs_line": 0.0726,
+   "shrunk_vs_line": 0.0727,
    "z": 0.52,
    "K": {
     "matches": 1,
@@ -8464,7 +8485,7 @@
    "err_vs_line": 0.1044,
    "se_line": 0.0532,
    "err_vs_proj": -0.0973,
-   "shrunk_vs_line": 0.0578,
+   "shrunk_vs_line": 0.0579,
    "z": 0.52,
    "K": {
     "matches": 3,
@@ -8527,11 +8548,32 @@
    "err_vs_line": -0.4483,
    "se_line": null,
    "err_vs_proj": -0.4702,
-   "shrunk_vs_line": -0.0768,
+   "shrunk_vs_line": -0.0769,
    "z": -0.51,
    "K": {
     "matches": 1,
     "err_vs_line": -0.4483
+   },
+   "flag": null
+  },
+  {
+   "player": "nbqq",
+   "title": "CS2",
+   "matches": 6,
+   "legs": 6,
+   "over_rate": 0.833,
+   "err_vs_line": 0.1017,
+   "se_line": 0.0537,
+   "err_vs_proj": 0.0885,
+   "shrunk_vs_line": 0.0564,
+   "z": 0.51,
+   "K": {
+    "matches": 3,
+    "err_vs_line": 0.0923
+   },
+   "HS": {
+    "matches": 3,
+    "err_vs_line": 0.1111
    },
    "flag": null
   },
@@ -8586,7 +8628,7 @@
    "err_vs_line": -0.0527,
    "se_line": 0.0717,
    "err_vs_proj": -0.0864,
-   "shrunk_vs_line": -0.0404,
+   "shrunk_vs_line": -0.0405,
    "z": -0.5,
    "K": {
     "matches": 8,
@@ -8607,7 +8649,7 @@
    "err_vs_line": 0.4444,
    "se_line": null,
    "err_vs_proj": 0.5081,
-   "shrunk_vs_line": 0.0761,
+   "shrunk_vs_line": 0.0763,
    "z": 0.5,
    "K": {
     "matches": 1,
@@ -8624,7 +8666,7 @@
    "err_vs_line": 0.4462,
    "se_line": null,
    "err_vs_proj": 0.3074,
-   "shrunk_vs_line": 0.0764,
+   "shrunk_vs_line": 0.0766,
    "z": 0.5,
    "K": {
     "matches": 1,
@@ -8675,27 +8717,6 @@
    "flag": null
   },
   {
-   "player": "nbqq",
-   "title": "CS2",
-   "matches": 6,
-   "legs": 6,
-   "over_rate": 0.833,
-   "err_vs_line": 0.1017,
-   "se_line": 0.0537,
-   "err_vs_proj": 0.0885,
-   "shrunk_vs_line": 0.0563,
-   "z": 0.5,
-   "K": {
-    "matches": 3,
-    "err_vs_line": 0.0923
-   },
-   "HS": {
-    "matches": 3,
-    "err_vs_line": 0.1111
-   },
-   "flag": null
-  },
-  {
    "player": "cool4st",
    "title": "CS2",
    "matches": 5,
@@ -8704,7 +8725,7 @@
    "err_vs_line": 0.1156,
    "se_line": 0.1051,
    "err_vs_proj": 0.0262,
-   "shrunk_vs_line": 0.0587,
+   "shrunk_vs_line": 0.0588,
    "z": 0.5,
    "K": {
     "matches": 3,
@@ -8725,7 +8746,7 @@
    "err_vs_line": -0.1667,
    "se_line": 0.2546,
    "err_vs_proj": -0.2506,
-   "shrunk_vs_line": -0.0638,
+   "shrunk_vs_line": -0.0639,
    "z": -0.49,
    "K": {
     "matches": 3,
@@ -8742,7 +8763,7 @@
    "err_vs_line": 0.0621,
    "se_line": 0.0823,
    "err_vs_proj": 0.0169,
-   "shrunk_vs_line": 0.0442,
+   "shrunk_vs_line": 0.0443,
    "z": 0.49,
    "K": {
     "matches": 6,
@@ -8763,7 +8784,7 @@
    "err_vs_line": 0.0611,
    "se_line": 0.1153,
    "err_vs_proj": -0.0283,
-   "shrunk_vs_line": 0.0435,
+   "shrunk_vs_line": 0.0436,
    "z": 0.49,
    "K": {
     "matches": 6,
@@ -8784,7 +8805,7 @@
    "err_vs_line": 0.4348,
    "se_line": null,
    "err_vs_proj": 0.3106,
-   "shrunk_vs_line": 0.0745,
+   "shrunk_vs_line": 0.0746,
    "z": 0.49,
    "K": {
     "matches": 1,
@@ -8801,7 +8822,7 @@
    "err_vs_line": -0.2364,
    "se_line": 0.0364,
    "err_vs_proj": -0.2382,
-   "shrunk_vs_line": -0.0691,
+   "shrunk_vs_line": -0.0692,
    "z": -0.49,
    "K": {
     "matches": 2,
@@ -8839,7 +8860,7 @@
    "err_vs_line": -0.4286,
    "se_line": null,
    "err_vs_proj": -0.4126,
-   "shrunk_vs_line": -0.0734,
+   "shrunk_vs_line": -0.0735,
    "z": -0.48,
    "K": {
     "matches": 1,
@@ -8856,7 +8877,7 @@
    "err_vs_line": 0.1322,
    "se_line": 0.1382,
    "err_vs_proj": 0.0527,
-   "shrunk_vs_line": 0.0598,
+   "shrunk_vs_line": 0.0599,
    "z": 0.48,
    "K": {
     "matches": 4,
@@ -8873,7 +8894,7 @@
    "err_vs_line": -0.4286,
    "se_line": null,
    "err_vs_proj": -0.4253,
-   "shrunk_vs_line": -0.0734,
+   "shrunk_vs_line": -0.0735,
    "z": -0.48,
    "K": {
     "matches": 1,
@@ -8911,7 +8932,7 @@
    "err_vs_line": 0.4286,
    "se_line": null,
    "err_vs_proj": 0.3149,
-   "shrunk_vs_line": 0.0734,
+   "shrunk_vs_line": 0.0735,
    "z": 0.48,
    "K": {
     "matches": 1,
@@ -8949,7 +8970,7 @@
    "err_vs_line": 0.2297,
    "se_line": 0.1262,
    "err_vs_proj": 0.2707,
-   "shrunk_vs_line": 0.0672,
+   "shrunk_vs_line": 0.0673,
    "z": 0.48,
    "K": {
     "matches": 1,
@@ -8970,7 +8991,7 @@
    "err_vs_line": -0.2316,
    "se_line": 0.0316,
    "err_vs_proj": -0.1486,
-   "shrunk_vs_line": -0.0677,
+   "shrunk_vs_line": -0.0678,
    "z": -0.48,
    "K": {
     "matches": 1,
@@ -9029,7 +9050,7 @@
    "err_vs_line": -0.2273,
    "se_line": 0.2273,
    "err_vs_proj": -0.2052,
-   "shrunk_vs_line": -0.0665,
+   "shrunk_vs_line": -0.0666,
    "z": -0.47,
    "K": {
     "matches": 2,
@@ -9063,7 +9084,7 @@
    "err_vs_line": 0.128,
    "se_line": 0.1075,
    "err_vs_proj": 0.0973,
-   "shrunk_vs_line": 0.0579,
+   "shrunk_vs_line": 0.058,
    "z": 0.47,
    "K": {
     "matches": 2,
@@ -9084,7 +9105,7 @@
    "err_vs_line": 0.4182,
    "se_line": null,
    "err_vs_proj": 0.4552,
-   "shrunk_vs_line": 0.0716,
+   "shrunk_vs_line": 0.0718,
    "z": 0.47,
    "K": {
     "matches": 1,
@@ -9122,7 +9143,7 @@
    "err_vs_line": -0.2225,
    "se_line": 0.0082,
    "err_vs_proj": -0.2157,
-   "shrunk_vs_line": -0.0651,
+   "shrunk_vs_line": -0.0652,
    "z": -0.46,
    "K": {
     "matches": 1,
@@ -9164,7 +9185,7 @@
    "err_vs_line": -0.2217,
    "se_line": 0.0414,
    "err_vs_proj": -0.3334,
-   "shrunk_vs_line": -0.0649,
+   "shrunk_vs_line": -0.065,
    "z": -0.46,
    "K": {
     "matches": 2,
@@ -9181,7 +9202,7 @@
    "err_vs_line": -0.0652,
    "se_line": 0.07,
    "err_vs_proj": -0.086,
-   "shrunk_vs_line": -0.0439,
+   "shrunk_vs_line": -0.044,
    "z": -0.46,
    "K": {
     "matches": 5,
@@ -9223,7 +9244,7 @@
    "err_vs_line": 0.0652,
    "se_line": 0.0783,
    "err_vs_proj": 0.0563,
-   "shrunk_vs_line": 0.0439,
+   "shrunk_vs_line": 0.044,
    "z": 0.46,
    "K": {
     "matches": 5,
@@ -9244,7 +9265,7 @@
    "err_vs_line": 0.2221,
    "se_line": 0.1186,
    "err_vs_proj": 0.0001,
-   "shrunk_vs_line": 0.0649,
+   "shrunk_vs_line": 0.065,
    "z": 0.46,
    "K": {
     "matches": 1,
@@ -9265,7 +9286,7 @@
    "err_vs_line": 0.2212,
    "se_line": 0.0288,
    "err_vs_proj": 0.16,
-   "shrunk_vs_line": 0.0647,
+   "shrunk_vs_line": 0.0648,
    "z": 0.46,
    "K": {
     "matches": 1,
@@ -9286,7 +9307,7 @@
    "err_vs_line": 0.0436,
    "se_line": 0.1063,
    "err_vs_proj": 0.0862,
-   "shrunk_vs_line": 0.0343,
+   "shrunk_vs_line": 0.0344,
    "z": 0.45,
    "K": {
     "matches": 9,
@@ -9429,7 +9450,7 @@
    "err_vs_line": 0.3898,
    "se_line": null,
    "err_vs_proj": 0.4909,
-   "shrunk_vs_line": 0.0668,
+   "shrunk_vs_line": 0.0669,
    "z": 0.44,
    "K": {
     "matches": 1,
@@ -9463,7 +9484,7 @@
    "err_vs_line": 0.2103,
    "se_line": 0.004,
    "err_vs_proj": 0.1096,
-   "shrunk_vs_line": 0.0615,
+   "shrunk_vs_line": 0.0616,
    "z": 0.44,
    "K": {
     "matches": 2,
@@ -9560,7 +9581,7 @@
    "err_vs_line": -0.0544,
    "se_line": 0.053,
    "err_vs_proj": -0.098,
-   "shrunk_vs_line": -0.0387,
+   "shrunk_vs_line": -0.0388,
    "z": -0.43,
    "K": {
     "matches": 6,
@@ -9615,6 +9636,23 @@
    "flag": null
   },
   {
+   "player": "332",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.377,
+   "se_line": null,
+   "err_vs_proj": 0.1864,
+   "shrunk_vs_line": 0.0647,
+   "z": 0.43,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.377
+   },
+   "flag": null
+  },
+  {
    "player": "tAk",
    "title": "CS2",
    "matches": 6,
@@ -9644,7 +9682,7 @@
    "err_vs_line": -0.3684,
    "se_line": null,
    "err_vs_proj": -0.4511,
-   "shrunk_vs_line": -0.0631,
+   "shrunk_vs_line": -0.0632,
    "z": -0.42,
    "K": {
     "matches": 1,
@@ -9661,7 +9699,7 @@
    "err_vs_line": -0.2,
    "se_line": 0.2,
    "err_vs_proj": -0.0346,
-   "shrunk_vs_line": -0.0585,
+   "shrunk_vs_line": -0.0586,
    "z": -0.42,
    "K": {
     "matches": 2,
@@ -9678,28 +9716,11 @@
    "err_vs_line": 0.3684,
    "se_line": null,
    "err_vs_proj": 0.3211,
-   "shrunk_vs_line": 0.0631,
+   "shrunk_vs_line": 0.0632,
    "z": 0.42,
    "K": {
     "matches": 1,
     "err_vs_line": 0.3684
-   },
-   "flag": null
-  },
-  {
-   "player": "332",
-   "title": "VAL",
-   "matches": 1,
-   "legs": 1,
-   "over_rate": 1.0,
-   "err_vs_line": 0.377,
-   "se_line": null,
-   "err_vs_proj": 0.1864,
-   "shrunk_vs_line": 0.0646,
-   "z": 0.42,
-   "K": {
-    "matches": 1,
-    "err_vs_line": 0.377
    },
    "flag": null
   },
@@ -9712,7 +9733,7 @@
    "err_vs_line": -0.3731,
    "se_line": null,
    "err_vs_proj": -0.409,
-   "shrunk_vs_line": -0.0639,
+   "shrunk_vs_line": -0.064,
    "z": -0.42,
    "K": {
     "matches": 1,
@@ -9729,7 +9750,7 @@
    "err_vs_line": 0.0478,
    "se_line": 0.0792,
    "err_vs_proj": -0.012,
-   "shrunk_vs_line": 0.0355,
+   "shrunk_vs_line": 0.0356,
    "z": 0.42,
    "K": {
     "matches": 7,
@@ -9750,7 +9771,7 @@
    "err_vs_line": -0.2002,
    "se_line": 0.0278,
    "err_vs_proj": -0.1046,
-   "shrunk_vs_line": -0.0586,
+   "shrunk_vs_line": -0.0587,
    "z": -0.42,
    "K": {
     "matches": 1,
@@ -9813,7 +9834,7 @@
    "err_vs_line": 0.2003,
    "se_line": 0.0775,
    "err_vs_proj": 0.2555,
-   "shrunk_vs_line": 0.0586,
+   "shrunk_vs_line": 0.0587,
    "z": 0.42,
    "K": {
     "matches": 1,
@@ -9897,7 +9918,7 @@
    "err_vs_line": 0.197,
    "se_line": 0.0444,
    "err_vs_proj": 0.2748,
-   "shrunk_vs_line": 0.0576,
+   "shrunk_vs_line": 0.0577,
    "z": 0.41,
    "K": {
     "matches": 1,
@@ -9939,7 +9960,7 @@
    "err_vs_line": 0.3559,
    "se_line": null,
    "err_vs_proj": 0.243,
-   "shrunk_vs_line": 0.061,
+   "shrunk_vs_line": 0.0611,
    "z": 0.4,
    "K": {
     "matches": 1,
@@ -9956,7 +9977,7 @@
    "err_vs_line": 0.3548,
    "se_line": null,
    "err_vs_proj": 0.354,
-   "shrunk_vs_line": 0.0608,
+   "shrunk_vs_line": 0.0609,
    "z": 0.4,
    "K": {
     "matches": 1,
@@ -10032,7 +10053,7 @@
    "err_vs_line": 0.1861,
    "se_line": 0.0282,
    "err_vs_proj": 0.1508,
-   "shrunk_vs_line": 0.0544,
+   "shrunk_vs_line": 0.0545,
    "z": 0.39,
    "K": {
     "matches": 2,
@@ -10070,7 +10091,7 @@
    "err_vs_line": 0.1324,
    "se_line": 0.1126,
    "err_vs_proj": 0.2004,
-   "shrunk_vs_line": 0.0507,
+   "shrunk_vs_line": 0.0508,
    "z": 0.39,
    "K": {
     "matches": 3,
@@ -10104,7 +10125,7 @@
    "err_vs_line": -0.1333,
    "se_line": 0.0667,
    "err_vs_proj": -0.1375,
-   "shrunk_vs_line": -0.051,
+   "shrunk_vs_line": -0.0511,
    "z": -0.39,
    "K": {
     "matches": 3,
@@ -10121,7 +10142,7 @@
    "err_vs_line": 0.3448,
    "se_line": null,
    "err_vs_proj": 0.1045,
-   "shrunk_vs_line": 0.0591,
+   "shrunk_vs_line": 0.0592,
    "z": 0.39,
    "K": {
     "matches": 1,
@@ -10138,7 +10159,7 @@
    "err_vs_line": 0.1892,
    "se_line": 0.0366,
    "err_vs_proj": 0.1213,
-   "shrunk_vs_line": 0.0553,
+   "shrunk_vs_line": 0.0554,
    "z": 0.39,
    "K": {
     "matches": 1,
@@ -10159,7 +10180,7 @@
    "err_vs_line": -0.1871,
    "se_line": 0.0588,
    "err_vs_proj": -0.0415,
-   "shrunk_vs_line": -0.0547,
+   "shrunk_vs_line": -0.0548,
    "z": -0.39,
    "K": {
     "matches": 1,
@@ -10180,7 +10201,7 @@
    "err_vs_line": -0.1893,
    "se_line": 0.056,
    "err_vs_proj": -0.2107,
-   "shrunk_vs_line": -0.0554,
+   "shrunk_vs_line": -0.0555,
    "z": -0.39,
    "K": {
     "matches": 1,
@@ -10201,7 +10222,7 @@
    "err_vs_line": 0.1885,
    "se_line": 0.0272,
    "err_vs_proj": 0.1856,
-   "shrunk_vs_line": 0.0551,
+   "shrunk_vs_line": 0.0552,
    "z": 0.39,
    "K": {
     "matches": 1,
@@ -10243,7 +10264,7 @@
    "err_vs_line": 0.0431,
    "se_line": 0.0682,
    "err_vs_proj": 0.0464,
-   "shrunk_vs_line": 0.032,
+   "shrunk_vs_line": 0.0321,
    "z": 0.38,
    "K": {
     "matches": 7,
@@ -10264,7 +10285,7 @@
    "err_vs_line": -0.3333,
    "se_line": null,
    "err_vs_proj": -0.1051,
-   "shrunk_vs_line": -0.0571,
+   "shrunk_vs_line": -0.0572,
    "z": -0.38,
    "K": {
     "matches": 1,
@@ -10302,7 +10323,7 @@
    "err_vs_line": -0.1841,
    "se_line": 0.0228,
    "err_vs_proj": -0.1777,
-   "shrunk_vs_line": -0.0538,
+   "shrunk_vs_line": -0.0539,
    "z": -0.38,
    "K": {
     "matches": 1,
@@ -10323,11 +10344,32 @@
    "err_vs_line": -0.0756,
    "se_line": 0.1589,
    "err_vs_proj": -0.1727,
-   "shrunk_vs_line": -0.0418,
+   "shrunk_vs_line": -0.0419,
    "z": -0.38,
    "K": {
     "matches": 6,
     "err_vs_line": -0.0756
+   },
+   "flag": null
+  },
+  {
+   "player": "dan4o",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.1801,
+   "se_line": 0.0892,
+   "err_vs_proj": -0.181,
+   "shrunk_vs_line": -0.0527,
+   "z": -0.38,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.2692
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": -0.0909
    },
    "flag": null
   },
@@ -10340,7 +10382,7 @@
    "err_vs_line": -0.1837,
    "se_line": 0.0408,
    "err_vs_proj": -0.2512,
-   "shrunk_vs_line": -0.0537,
+   "shrunk_vs_line": -0.0538,
    "z": -0.38,
    "K": {
     "matches": 1,
@@ -10361,11 +10403,28 @@
    "err_vs_line": -0.1846,
    "se_line": 0.4154,
    "err_vs_proj": -0.0997,
-   "shrunk_vs_line": -0.054,
+   "shrunk_vs_line": -0.0541,
    "z": -0.38,
    "K": {
     "matches": 2,
     "err_vs_line": -0.1846
+   },
+   "flag": null
+  },
+  {
+   "player": "moose",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.3333,
+   "se_line": null,
+   "err_vs_proj": 0.1916,
+   "shrunk_vs_line": 0.0572,
+   "z": 0.38,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.3333
    },
    "flag": null
   },
@@ -10437,7 +10496,7 @@
    "err_vs_line": 0.1257,
    "se_line": 0.2908,
    "err_vs_proj": 0.3034,
-   "shrunk_vs_line": 0.0481,
+   "shrunk_vs_line": 0.0482,
    "z": 0.37,
    "K": {
     "matches": 3,
@@ -10454,7 +10513,7 @@
    "err_vs_line": -0.1757,
    "se_line": 0.0178,
    "err_vs_proj": -0.0941,
-   "shrunk_vs_line": -0.0514,
+   "shrunk_vs_line": -0.0515,
    "z": -0.37,
    "K": {
     "matches": 1,
@@ -10467,27 +10526,6 @@
    "flag": null
   },
   {
-   "player": "dan4o",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.1801,
-   "se_line": 0.0892,
-   "err_vs_proj": -0.181,
-   "shrunk_vs_line": -0.0527,
-   "z": -0.37,
-   "K": {
-    "matches": 1,
-    "err_vs_line": -0.2692
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": -0.0909
-   },
-   "flag": null
-  },
-  {
    "player": "Junyme",
    "title": "CS2",
    "matches": 2,
@@ -10496,7 +10534,7 @@
    "err_vs_line": 0.1793,
    "se_line": 0.0488,
    "err_vs_proj": 0.0377,
-   "shrunk_vs_line": 0.0524,
+   "shrunk_vs_line": 0.0525,
    "z": 0.37,
    "K": {
     "matches": 1,
@@ -10509,6 +10547,27 @@
    "flag": null
   },
   {
+   "player": "poiii",
+   "title": "CS2",
+   "matches": 25,
+   "legs": 24,
+   "over_rate": 0.458,
+   "err_vs_line": -0.0285,
+   "se_line": 0.0688,
+   "err_vs_proj": -0.0743,
+   "shrunk_vs_line": -0.0239,
+   "z": -0.36,
+   "K": {
+    "matches": 13,
+    "err_vs_line": -0.0444
+   },
+   "HS": {
+    "matches": 12,
+    "err_vs_line": -0.0113
+   },
+   "flag": null
+  },
+  {
    "player": "Viper",
    "title": "LOL",
    "matches": 2,
@@ -10517,7 +10576,7 @@
    "err_vs_line": -0.1717,
    "se_line": 0.2828,
    "err_vs_proj": -0.2907,
-   "shrunk_vs_line": -0.0502,
+   "shrunk_vs_line": -0.0503,
    "z": -0.36,
    "K": {
     "matches": 2,
@@ -10547,6 +10606,23 @@
    "flag": null
   },
   {
+   "player": "Berserker",
+   "title": "LOL",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 1.0,
+   "err_vs_line": 0.1705,
+   "se_line": 0.0795,
+   "err_vs_proj": 0.0328,
+   "shrunk_vs_line": 0.0499,
+   "z": 0.36,
+   "K": {
+    "matches": 2,
+    "err_vs_line": 0.1705
+   },
+   "flag": null
+  },
+  {
    "player": "bb3px",
    "title": "DOTA",
    "matches": 3,
@@ -10555,7 +10631,7 @@
    "err_vs_line": 0.1236,
    "se_line": 0.2038,
    "err_vs_proj": -0.146,
-   "shrunk_vs_line": 0.0473,
+   "shrunk_vs_line": 0.0474,
    "z": 0.36,
    "K": {
     "matches": 3,
@@ -10564,23 +10640,19 @@
    "flag": null
   },
   {
-   "player": "poiii",
-   "title": "CS2",
-   "matches": 25,
-   "legs": 24,
-   "over_rate": 0.458,
-   "err_vs_line": -0.0285,
-   "se_line": 0.0688,
-   "err_vs_proj": -0.0743,
-   "shrunk_vs_line": -0.0239,
-   "z": -0.35,
+   "player": "GLYPH",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.322,
+   "se_line": null,
+   "err_vs_proj": 0.5087,
+   "shrunk_vs_line": 0.0553,
+   "z": 0.36,
    "K": {
-    "matches": 13,
-    "err_vs_line": -0.0444
-   },
-   "HS": {
-    "matches": 12,
-    "err_vs_line": -0.0113
+    "matches": 1,
+    "err_vs_line": 0.322
    },
    "flag": null
   },
@@ -10614,7 +10686,7 @@
    "err_vs_line": 0.1672,
    "se_line": 0.0287,
    "err_vs_proj": 0.0981,
-   "shrunk_vs_line": 0.0489,
+   "shrunk_vs_line": 0.049,
    "z": 0.35,
    "K": {
     "matches": 2,
@@ -10640,6 +10712,23 @@
    "flag": null
   },
   {
+   "player": "Yamzzi",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 0.0,
+   "err_vs_line": -0.3061,
+   "se_line": null,
+   "err_vs_proj": -0.3745,
+   "shrunk_vs_line": -0.0525,
+   "z": -0.35,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.3061
+   },
+   "flag": null
+  },
+  {
    "player": "Jelly",
    "title": "VAL",
    "matches": 2,
@@ -10648,28 +10737,11 @@
    "err_vs_line": -0.1665,
    "se_line": 0.0116,
    "err_vs_proj": -0.0693,
-   "shrunk_vs_line": -0.0487,
+   "shrunk_vs_line": -0.0488,
    "z": -0.35,
    "K": {
     "matches": 2,
     "err_vs_line": -0.1665
-   },
-   "flag": null
-  },
-  {
-   "player": "Berserker",
-   "title": "LOL",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 1.0,
-   "err_vs_line": 0.1705,
-   "se_line": 0.0795,
-   "err_vs_proj": 0.0328,
-   "shrunk_vs_line": 0.0499,
-   "z": 0.35,
-   "K": {
-    "matches": 2,
-    "err_vs_line": 0.1705
    },
    "flag": null
   },
@@ -10724,7 +10796,7 @@
    "err_vs_line": -0.1703,
    "se_line": 0.0555,
    "err_vs_proj": -0.2784,
-   "shrunk_vs_line": -0.0498,
+   "shrunk_vs_line": -0.0499,
    "z": -0.35,
    "K": {
     "matches": 1,
@@ -10745,7 +10817,7 @@
    "err_vs_line": -0.0929,
    "se_line": 0.115,
    "err_vs_proj": -0.1834,
-   "shrunk_vs_line": -0.042,
+   "shrunk_vs_line": -0.0421,
    "z": -0.34,
    "K": {
     "matches": 2,
@@ -10800,23 +10872,6 @@
    "flag": null
   },
   {
-   "player": "Yamzzi",
-   "title": "VAL",
-   "matches": 1,
-   "legs": 1,
-   "over_rate": 0.0,
-   "err_vs_line": -0.3061,
-   "se_line": null,
-   "err_vs_proj": -0.3745,
-   "shrunk_vs_line": -0.0524,
-   "z": -0.34,
-   "K": {
-    "matches": 1,
-    "err_vs_line": -0.3061
-   },
-   "flag": null
-  },
-  {
    "player": "rezq",
    "title": "VAL",
    "matches": 1,
@@ -10825,7 +10880,7 @@
    "err_vs_line": -0.3,
    "se_line": null,
    "err_vs_proj": -0.3486,
-   "shrunk_vs_line": -0.0514,
+   "shrunk_vs_line": -0.0515,
    "z": -0.34,
    "K": {
     "matches": 1,
@@ -10922,7 +10977,7 @@
    "err_vs_line": -0.1116,
    "se_line": 0.0337,
    "err_vs_proj": -0.1833,
-   "shrunk_vs_line": -0.0427,
+   "shrunk_vs_line": -0.0428,
    "z": -0.33,
    "K": {
     "matches": 3,
@@ -10939,7 +10994,7 @@
    "err_vs_line": 0.0892,
    "se_line": 0.1226,
    "err_vs_proj": 0.0438,
-   "shrunk_vs_line": 0.0403,
+   "shrunk_vs_line": 0.0404,
    "z": 0.33,
    "K": {
     "matches": 2,
@@ -10977,7 +11032,7 @@
    "err_vs_line": -0.041,
    "se_line": 0.1038,
    "err_vs_proj": 0.0344,
-   "shrunk_vs_line": -0.0292,
+   "shrunk_vs_line": -0.0293,
    "z": -0.33,
    "K": {
     "matches": 12,
@@ -11036,7 +11091,7 @@
    "err_vs_line": -0.2903,
    "se_line": null,
    "err_vs_proj": -0.2509,
-   "shrunk_vs_line": -0.0497,
+   "shrunk_vs_line": -0.0498,
    "z": -0.33,
    "K": {
     "matches": 1,
@@ -11053,7 +11108,7 @@
    "err_vs_line": 0.1579,
    "se_line": 0.1053,
    "err_vs_proj": 0.0963,
-   "shrunk_vs_line": 0.0462,
+   "shrunk_vs_line": 0.0463,
    "z": 0.33,
    "K": {
     "matches": 1,
@@ -11104,6 +11159,23 @@
    "flag": null
   },
   {
+   "player": "alym",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.2941,
+   "se_line": null,
+   "err_vs_proj": 0.512,
+   "shrunk_vs_line": 0.0505,
+   "z": 0.33,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.2941
+   },
+   "flag": null
+  },
+  {
    "player": "DaviH",
    "title": "VAL",
    "matches": 2,
@@ -11112,7 +11184,7 @@
    "err_vs_line": -0.1529,
    "se_line": 0.194,
    "err_vs_proj": -0.1586,
-   "shrunk_vs_line": -0.0447,
+   "shrunk_vs_line": -0.0448,
    "z": -0.32,
    "K": {
     "matches": 2,
@@ -11188,7 +11260,7 @@
    "err_vs_line": -0.1521,
    "se_line": 0.2632,
    "err_vs_proj": -0.1534,
-   "shrunk_vs_line": -0.0445,
+   "shrunk_vs_line": -0.0446,
    "z": -0.32,
    "K": {
     "matches": 2,
@@ -11205,7 +11277,7 @@
    "err_vs_line": -0.1516,
    "se_line": 0.1341,
    "err_vs_proj": -0.0991,
-   "shrunk_vs_line": -0.0443,
+   "shrunk_vs_line": -0.0444,
    "z": -0.32,
    "K": {
     "matches": 2,
@@ -11243,7 +11315,7 @@
    "err_vs_line": 0.2857,
    "se_line": null,
    "err_vs_proj": 0.5972,
-   "shrunk_vs_line": 0.0489,
+   "shrunk_vs_line": 0.049,
    "z": 0.32,
    "K": {
     "matches": 1,
@@ -11260,7 +11332,7 @@
    "err_vs_line": -0.1509,
    "se_line": 0.0176,
    "err_vs_proj": -0.2927,
-   "shrunk_vs_line": -0.0441,
+   "shrunk_vs_line": -0.0442,
    "z": -0.31,
    "K": {
     "matches": 2,
@@ -11340,7 +11412,7 @@
    "err_vs_line": 0.2632,
    "se_line": null,
    "err_vs_proj": 0.165,
-   "shrunk_vs_line": 0.0451,
+   "shrunk_vs_line": 0.0452,
    "z": 0.3,
    "K": {
     "matches": 1,
@@ -11357,7 +11429,7 @@
    "err_vs_line": 0.1426,
    "se_line": 0.1788,
    "err_vs_proj": 0.2603,
-   "shrunk_vs_line": 0.0417,
+   "shrunk_vs_line": 0.0418,
    "z": 0.3,
    "K": {
     "matches": 2,
@@ -11395,7 +11467,7 @@
    "err_vs_line": -0.0428,
    "se_line": 0.11,
    "err_vs_proj": -0.0083,
-   "shrunk_vs_line": -0.0288,
+   "shrunk_vs_line": -0.0289,
    "z": -0.3,
    "K": {
     "matches": 5,
@@ -11404,6 +11476,27 @@
    "HS": {
     "matches": 5,
     "err_vs_line": -0.0471
+   },
+   "flag": null
+  },
+  {
+   "player": "Jcobbb",
+   "title": "CS2",
+   "matches": 18,
+   "legs": 18,
+   "over_rate": 0.389,
+   "err_vs_line": -0.0287,
+   "se_line": 0.0414,
+   "err_vs_proj": -0.0448,
+   "shrunk_vs_line": -0.0227,
+   "z": -0.3,
+   "K": {
+    "matches": 9,
+    "err_vs_line": 0.0202
+   },
+   "HS": {
+    "matches": 9,
+    "err_vs_line": -0.0777
    },
    "flag": null
   },
@@ -11526,27 +11619,6 @@
    "flag": null
   },
   {
-   "player": "Jcobbb",
-   "title": "CS2",
-   "matches": 18,
-   "legs": 18,
-   "over_rate": 0.389,
-   "err_vs_line": -0.0287,
-   "se_line": 0.0414,
-   "err_vs_proj": -0.0448,
-   "shrunk_vs_line": -0.0227,
-   "z": -0.29,
-   "K": {
-    "matches": 9,
-    "err_vs_line": 0.0202
-   },
-   "HS": {
-    "matches": 9,
-    "err_vs_line": -0.0777
-   },
-   "flag": null
-  },
-  {
    "player": "Flex1n",
    "title": "VAL",
    "matches": 3,
@@ -11555,7 +11627,7 @@
    "err_vs_line": 0.0993,
    "se_line": 0.1732,
    "err_vs_proj": 0.1228,
-   "shrunk_vs_line": 0.038,
+   "shrunk_vs_line": 0.0381,
    "z": 0.29,
    "K": {
     "matches": 3,
@@ -11572,7 +11644,7 @@
    "err_vs_line": -0.2593,
    "se_line": null,
    "err_vs_proj": -0.343,
-   "shrunk_vs_line": -0.0444,
+   "shrunk_vs_line": -0.0445,
    "z": -0.29,
    "K": {
     "matches": 1,
@@ -11610,7 +11682,7 @@
    "err_vs_line": 0.078,
    "se_line": 0.0744,
    "err_vs_proj": 0.1746,
-   "shrunk_vs_line": 0.0353,
+   "shrunk_vs_line": 0.0354,
    "z": 0.29,
    "K": {
     "matches": 2,
@@ -11652,7 +11724,7 @@
    "err_vs_line": 0.1402,
    "se_line": 0.0856,
    "err_vs_proj": 0.1687,
-   "shrunk_vs_line": 0.041,
+   "shrunk_vs_line": 0.0411,
    "z": 0.29,
    "K": {
     "matches": 1,
@@ -11711,7 +11783,7 @@
    "err_vs_line": 0.2459,
    "se_line": null,
    "err_vs_proj": 0.3552,
-   "shrunk_vs_line": 0.0421,
+   "shrunk_vs_line": 0.0422,
    "z": 0.28,
    "K": {
     "matches": 1,
@@ -11741,6 +11813,27 @@
    "flag": null
   },
   {
+   "player": "next1me",
+   "title": "CS2",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.0,
+   "err_vs_line": -0.1319,
+   "se_line": 0.0884,
+   "err_vs_proj": -0.2103,
+   "shrunk_vs_line": -0.0386,
+   "z": -0.28,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.2203
+   },
+   "HS": {
+    "matches": 1,
+    "err_vs_line": -0.0435
+   },
+   "flag": null
+  },
+  {
    "player": "IceBerg",
    "title": "CS2",
    "matches": 1,
@@ -11749,11 +11842,28 @@
    "err_vs_line": -0.2453,
    "se_line": null,
    "err_vs_proj": -0.1263,
-   "shrunk_vs_line": -0.042,
+   "shrunk_vs_line": -0.0421,
    "z": -0.28,
    "K": {
     "matches": 1,
     "err_vs_line": -0.2453
+   },
+   "flag": null
+  },
+  {
+   "player": "nightz",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.2464,
+   "se_line": null,
+   "err_vs_proj": 0.3194,
+   "shrunk_vs_line": 0.0423,
+   "z": 0.28,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.2464
    },
    "flag": null
   },
@@ -11766,32 +11876,11 @@
    "err_vs_line": 0.2381,
    "se_line": null,
    "err_vs_proj": 0.3627,
-   "shrunk_vs_line": 0.0408,
+   "shrunk_vs_line": 0.0409,
    "z": 0.27,
    "K": {
     "matches": 1,
     "err_vs_line": 0.2381
-   },
-   "flag": null
-  },
-  {
-   "player": "next1me",
-   "title": "CS2",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.0,
-   "err_vs_line": -0.1319,
-   "se_line": 0.0884,
-   "err_vs_proj": -0.2103,
-   "shrunk_vs_line": -0.0386,
-   "z": -0.27,
-   "K": {
-    "matches": 1,
-    "err_vs_line": -0.2203
-   },
-   "HS": {
-    "matches": 1,
-    "err_vs_line": -0.0435
    },
    "flag": null
   },
@@ -11804,7 +11893,7 @@
    "err_vs_line": -0.1296,
    "se_line": 0.0185,
    "err_vs_proj": -0.1873,
-   "shrunk_vs_line": -0.0379,
+   "shrunk_vs_line": -0.038,
    "z": -0.27,
    "K": {
     "matches": 1,
@@ -11846,7 +11935,7 @@
    "err_vs_line": -0.0284,
    "se_line": 0.0665,
    "err_vs_proj": -0.0222,
-   "shrunk_vs_line": -0.0214,
+   "shrunk_vs_line": -0.0215,
    "z": -0.26,
    "K": {
     "matches": 7,
@@ -11888,7 +11977,7 @@
    "err_vs_line": 0.0391,
    "se_line": 0.206,
    "err_vs_proj": -0.1048,
-   "shrunk_vs_line": 0.0254,
+   "shrunk_vs_line": 0.0255,
    "z": 0.26,
    "K": {
     "matches": 9,
@@ -12040,7 +12129,7 @@
    "err_vs_line": 0.0868,
    "se_line": 0.5441,
    "err_vs_proj": 0.3377,
-   "shrunk_vs_line": 0.0332,
+   "shrunk_vs_line": 0.0333,
    "z": 0.25,
    "K": {
     "matches": 3,
@@ -12074,7 +12163,7 @@
    "err_vs_line": 0.1188,
    "se_line": 0.2658,
    "err_vs_proj": -0.0103,
-   "shrunk_vs_line": 0.0347,
+   "shrunk_vs_line": 0.0348,
    "z": 0.25,
    "K": {
     "matches": 2,
@@ -12091,7 +12180,7 @@
    "err_vs_line": -0.2203,
    "se_line": null,
    "err_vs_proj": -0.2819,
-   "shrunk_vs_line": -0.0377,
+   "shrunk_vs_line": -0.0378,
    "z": -0.25,
    "K": {
     "matches": 1,
@@ -12108,7 +12197,7 @@
    "err_vs_line": -0.1217,
    "se_line": 0.0308,
    "err_vs_proj": -0.1466,
-   "shrunk_vs_line": -0.0356,
+   "shrunk_vs_line": -0.0357,
    "z": -0.25,
    "K": {
     "matches": 1,
@@ -12117,6 +12206,23 @@
    "HS": {
     "matches": 1,
     "err_vs_line": -0.0909
+   },
+   "flag": null
+  },
+  {
+   "player": "nitzie",
+   "title": "CS2",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.2174,
+   "se_line": null,
+   "err_vs_proj": 0.1589,
+   "shrunk_vs_line": 0.0373,
+   "z": 0.25,
+   "HS": {
+    "matches": 1,
+    "err_vs_line": 0.2174
    },
    "flag": null
   },
@@ -12188,7 +12294,7 @@
    "err_vs_line": 0.0646,
    "se_line": 0.194,
    "err_vs_proj": 0.0622,
-   "shrunk_vs_line": 0.0292,
+   "shrunk_vs_line": 0.0293,
    "z": 0.24,
    "K": {
     "matches": 4,
@@ -12239,23 +12345,6 @@
    "flag": null
   },
   {
-   "player": "nitzie",
-   "title": "CS2",
-   "matches": 1,
-   "legs": 1,
-   "over_rate": 1.0,
-   "err_vs_line": 0.2174,
-   "se_line": null,
-   "err_vs_proj": 0.1589,
-   "shrunk_vs_line": 0.0372,
-   "z": 0.24,
-   "HS": {
-    "matches": 1,
-    "err_vs_line": 0.2174
-   },
-   "flag": null
-  },
-  {
    "player": "Kylar",
    "title": "CS2",
    "matches": 19,
@@ -12264,7 +12353,7 @@
    "err_vs_line": -0.0221,
    "se_line": 0.046,
    "err_vs_proj": -0.0047,
-   "shrunk_vs_line": -0.0176,
+   "shrunk_vs_line": -0.0177,
    "z": -0.23,
    "K": {
     "matches": 9,
@@ -12306,7 +12395,7 @@
    "err_vs_line": 0.1087,
    "se_line": 0.0341,
    "err_vs_proj": 0.0442,
-   "shrunk_vs_line": 0.0318,
+   "shrunk_vs_line": 0.0319,
    "z": 0.23,
    "K": {
     "matches": 2,
@@ -12365,7 +12454,7 @@
    "err_vs_line": 0.0617,
    "se_line": 0.0314,
    "err_vs_proj": -0.0114,
-   "shrunk_vs_line": 0.0279,
+   "shrunk_vs_line": 0.028,
    "z": 0.23,
    "K": {
     "matches": 2,
@@ -12441,7 +12530,7 @@
    "err_vs_line": 0.2063,
    "se_line": null,
    "err_vs_proj": 0.2106,
-   "shrunk_vs_line": 0.0353,
+   "shrunk_vs_line": 0.0354,
    "z": 0.23,
    "K": {
     "matches": 1,
@@ -12509,7 +12598,7 @@
    "err_vs_line": 0.0321,
    "se_line": 0.0724,
    "err_vs_proj": -0.0196,
-   "shrunk_vs_line": 0.0216,
+   "shrunk_vs_line": 0.0217,
    "z": 0.23,
    "K": {
     "matches": 5,
@@ -12530,7 +12619,7 @@
    "err_vs_line": -0.1109,
    "se_line": 0.1618,
    "err_vs_proj": -0.1399,
-   "shrunk_vs_line": -0.0324,
+   "shrunk_vs_line": -0.0325,
    "z": -0.23,
    "K": {
     "matches": 1,
@@ -12606,7 +12695,7 @@
    "err_vs_line": -0.1944,
    "se_line": null,
    "err_vs_proj": -0.2374,
-   "shrunk_vs_line": -0.0333,
+   "shrunk_vs_line": -0.0334,
    "z": -0.22,
    "K": {
     "matches": 1,
@@ -12699,7 +12788,7 @@
    "err_vs_line": 0.105,
    "se_line": 0.0425,
    "err_vs_proj": 0.1088,
-   "shrunk_vs_line": 0.0307,
+   "shrunk_vs_line": 0.0308,
    "z": 0.22,
    "K": {
     "matches": 1,
@@ -12796,7 +12885,7 @@
    "err_vs_line": 0.0293,
    "se_line": 0.2429,
    "err_vs_proj": 0.0707,
-   "shrunk_vs_line": 0.0197,
+   "shrunk_vs_line": 0.0198,
    "z": 0.21,
    "K": {
     "matches": 10,
@@ -12830,7 +12919,7 @@
    "err_vs_line": -0.1852,
    "se_line": null,
    "err_vs_proj": -0.0928,
-   "shrunk_vs_line": -0.0317,
+   "shrunk_vs_line": -0.0318,
    "z": -0.21,
    "K": {
     "matches": 1,
@@ -12927,7 +13016,7 @@
    "err_vs_line": 0.1852,
    "se_line": null,
    "err_vs_proj": 0.203,
-   "shrunk_vs_line": 0.0317,
+   "shrunk_vs_line": 0.0318,
    "z": 0.21,
    "K": {
     "matches": 1,
@@ -13024,7 +13113,7 @@
    "err_vs_line": 0.0973,
    "se_line": 0.0583,
    "err_vs_proj": -0.0801,
-   "shrunk_vs_line": 0.0284,
+   "shrunk_vs_line": 0.0285,
    "z": 0.2,
    "K": {
     "matches": 1,
@@ -13155,6 +13244,23 @@
    "flag": null
   },
   {
+   "player": "Samed",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.1642,
+   "se_line": null,
+   "err_vs_proj": 0.0583,
+   "shrunk_vs_line": 0.0282,
+   "z": 0.19,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.1642
+   },
+   "flag": null
+  },
+  {
    "player": "Swagzor",
    "title": "VAL",
    "matches": 2,
@@ -13163,7 +13269,7 @@
    "err_vs_line": -0.0918,
    "se_line": 0.0632,
    "err_vs_proj": -0.077,
-   "shrunk_vs_line": -0.0268,
+   "shrunk_vs_line": -0.0269,
    "z": -0.19,
    "K": {
     "matches": 2,
@@ -13239,7 +13345,7 @@
    "err_vs_line": -0.0382,
    "se_line": 0.0645,
    "err_vs_proj": -0.1226,
-   "shrunk_vs_line": -0.0211,
+   "shrunk_vs_line": -0.0212,
    "z": -0.19,
    "K": {
     "matches": 3,
@@ -13281,7 +13387,7 @@
    "err_vs_line": -0.0478,
    "se_line": 0.2034,
    "err_vs_proj": -0.0773,
-   "shrunk_vs_line": -0.0216,
+   "shrunk_vs_line": -0.0217,
    "z": -0.18,
    "K": {
     "matches": 2,
@@ -13302,7 +13408,7 @@
    "err_vs_line": 0.0495,
    "se_line": 0.2431,
    "err_vs_proj": 0.0498,
-   "shrunk_vs_line": 0.0224,
+   "shrunk_vs_line": 0.0225,
    "z": 0.18,
    "K": {
     "matches": 2,
@@ -13357,23 +13463,6 @@
    "flag": null
   },
   {
-   "player": "Samed",
-   "title": "VAL",
-   "matches": 1,
-   "legs": 1,
-   "over_rate": 1.0,
-   "err_vs_line": 0.1642,
-   "se_line": null,
-   "err_vs_proj": 0.0583,
-   "shrunk_vs_line": 0.0281,
-   "z": 0.18,
-   "K": {
-    "matches": 1,
-    "err_vs_line": 0.1642
-   },
-   "flag": null
-  },
-  {
    "player": "zock",
    "title": "CS2",
    "matches": 2,
@@ -13382,7 +13471,7 @@
    "err_vs_line": 0.0842,
    "se_line": 0.2706,
    "err_vs_proj": -0.0769,
-   "shrunk_vs_line": 0.0246,
+   "shrunk_vs_line": 0.0247,
    "z": 0.18,
    "K": {
     "matches": 1,
@@ -13420,7 +13509,7 @@
    "err_vs_line": 0.0628,
    "se_line": 0.5532,
    "err_vs_proj": 0.2844,
-   "shrunk_vs_line": 0.024,
+   "shrunk_vs_line": 0.0241,
    "z": 0.18,
    "K": {
     "matches": 3,
@@ -13446,6 +13535,23 @@
    "HS": {
     "matches": 3,
     "err_vs_line": 0.0933
+   },
+   "flag": null
+  },
+  {
+   "player": "toozy",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.1579,
+   "se_line": null,
+   "err_vs_proj": 0.0043,
+   "shrunk_vs_line": 0.0271,
+   "z": 0.18,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.1579
    },
    "flag": null
   },
@@ -13479,7 +13585,7 @@
    "err_vs_line": 0.1525,
    "se_line": null,
    "err_vs_proj": 0.0167,
-   "shrunk_vs_line": 0.0261,
+   "shrunk_vs_line": 0.0262,
    "z": 0.17,
    "K": {
     "matches": 1,
@@ -13682,7 +13788,7 @@
    "err_vs_line": 0.0186,
    "se_line": 0.131,
    "err_vs_proj": 0.1182,
-   "shrunk_vs_line": 0.0138,
+   "shrunk_vs_line": 0.0139,
    "z": 0.16,
    "K": {
     "matches": 10,
@@ -13703,7 +13809,7 @@
    "err_vs_line": 0.075,
    "se_line": 0.325,
    "err_vs_proj": 0.0283,
-   "shrunk_vs_line": 0.0219,
+   "shrunk_vs_line": 0.022,
    "z": 0.16,
    "K": {
     "matches": 2,
@@ -13720,7 +13826,7 @@
    "err_vs_line": 0.1379,
    "se_line": null,
    "err_vs_proj": 0.0816,
-   "shrunk_vs_line": 0.0236,
+   "shrunk_vs_line": 0.0237,
    "z": 0.16,
    "K": {
     "matches": 1,
@@ -13737,7 +13843,7 @@
    "err_vs_line": -0.1379,
    "se_line": null,
    "err_vs_proj": -0.1658,
-   "shrunk_vs_line": -0.0236,
+   "shrunk_vs_line": -0.0237,
    "z": -0.16,
    "K": {
     "matches": 1,
@@ -13754,7 +13860,7 @@
    "err_vs_line": 0.1379,
    "se_line": null,
    "err_vs_proj": 0.0676,
-   "shrunk_vs_line": 0.0236,
+   "shrunk_vs_line": 0.0237,
    "z": 0.16,
    "K": {
     "matches": 1,
@@ -13952,7 +14058,7 @@
    "err_vs_line": -0.0405,
    "se_line": 0.0646,
    "err_vs_proj": -0.0291,
-   "shrunk_vs_line": -0.0183,
+   "shrunk_vs_line": -0.0184,
    "z": -0.15,
    "K": {
     "matches": 4,
@@ -13969,7 +14075,7 @@
    "err_vs_line": 0.1333,
    "se_line": null,
    "err_vs_proj": 0.1137,
-   "shrunk_vs_line": 0.0228,
+   "shrunk_vs_line": 0.0229,
    "z": 0.15,
    "K": {
     "matches": 1,
@@ -14028,7 +14134,7 @@
    "err_vs_line": 0.0726,
    "se_line": 0.2155,
    "err_vs_proj": 0.08,
-   "shrunk_vs_line": 0.0212,
+   "shrunk_vs_line": 0.0213,
    "z": 0.15,
    "K": {
     "matches": 1,
@@ -14049,7 +14155,7 @@
    "err_vs_line": -0.1228,
    "se_line": null,
    "err_vs_proj": -0.2061,
-   "shrunk_vs_line": -0.021,
+   "shrunk_vs_line": -0.0211,
    "z": -0.14,
    "K": {
     "matches": 1,
@@ -14168,6 +14274,23 @@
    "flag": null
   },
   {
+   "player": "notexxd",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 0.0,
+   "err_vs_line": -0.125,
+   "se_line": null,
+   "err_vs_proj": -0.1345,
+   "shrunk_vs_line": -0.0214,
+   "z": -0.14,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.125
+   },
+   "flag": null
+  },
+  {
    "player": "luk xo",
    "title": "VAL",
    "matches": 2,
@@ -14193,7 +14316,7 @@
    "err_vs_line": -0.0448,
    "se_line": 0.0452,
    "err_vs_proj": -0.0826,
-   "shrunk_vs_line": -0.0171,
+   "shrunk_vs_line": -0.0172,
    "z": -0.13,
    "K": {
     "matches": 3,
@@ -14265,7 +14388,7 @@
    "err_vs_line": 0.1111,
    "se_line": null,
    "err_vs_proj": 0.1447,
-   "shrunk_vs_line": 0.019,
+   "shrunk_vs_line": 0.0191,
    "z": 0.13,
    "K": {
     "matches": 1,
@@ -14295,6 +14418,23 @@
    "flag": null
   },
   {
+   "player": "Derrek",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.1186,
+   "se_line": null,
+   "err_vs_proj": 0.082,
+   "shrunk_vs_line": 0.0204,
+   "z": 0.13,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.1186
+   },
+   "flag": null
+  },
+  {
    "player": "PROFEK",
    "title": "VAL",
    "matches": 3,
@@ -14308,6 +14448,23 @@
    "K": {
     "matches": 3,
     "err_vs_line": -0.0407
+   },
+   "flag": null
+  },
+  {
+   "player": "Caliste",
+   "title": "LOL",
+   "matches": 5,
+   "legs": 5,
+   "over_rate": 0.6,
+   "err_vs_line": 0.0265,
+   "se_line": 0.1231,
+   "err_vs_proj": 0.0938,
+   "shrunk_vs_line": 0.0135,
+   "z": 0.12,
+   "K": {
+    "matches": 5,
+    "err_vs_line": 0.0265
    },
    "flag": null
   },
@@ -14396,7 +14553,7 @@
    "err_vs_line": -0.1034,
    "se_line": null,
    "err_vs_proj": -0.0521,
-   "shrunk_vs_line": -0.0177,
+   "shrunk_vs_line": -0.0178,
    "z": -0.12,
    "K": {
     "matches": 1,
@@ -14418,23 +14575,6 @@
    "K": {
     "matches": 6,
     "err_vs_line": 0.0249
-   },
-   "flag": null
-  },
-  {
-   "player": "Caliste",
-   "title": "LOL",
-   "matches": 5,
-   "legs": 5,
-   "over_rate": 0.6,
-   "err_vs_line": 0.0265,
-   "se_line": 0.1231,
-   "err_vs_proj": 0.0938,
-   "shrunk_vs_line": 0.0135,
-   "z": 0.11,
-   "K": {
-    "matches": 5,
-    "err_vs_line": 0.0265
    },
    "flag": null
   },
@@ -14485,7 +14625,7 @@
    "err_vs_line": 0.0142,
    "se_line": 0.0899,
    "err_vs_proj": 0.0839,
-   "shrunk_vs_line": 0.0101,
+   "shrunk_vs_line": 0.0102,
    "z": 0.11,
    "K": {
     "matches": 6,
@@ -14548,7 +14688,7 @@
    "err_vs_line": -0.0531,
    "se_line": 0.1643,
    "err_vs_proj": -0.1705,
-   "shrunk_vs_line": -0.0155,
+   "shrunk_vs_line": -0.0156,
    "z": -0.11,
    "K": {
     "matches": 1,
@@ -14557,6 +14697,23 @@
    "HS": {
     "matches": 1,
     "err_vs_line": -0.2174
+   },
+   "flag": null
+  },
+  {
+   "player": "flyuh",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 1.0,
+   "err_vs_line": 0.098,
+   "se_line": null,
+   "err_vs_proj": 0.0483,
+   "shrunk_vs_line": 0.0168,
+   "z": 0.11,
+   "K": {
+    "matches": 1,
+    "err_vs_line": 0.098
    },
    "flag": null
   },
@@ -14645,7 +14802,7 @@
    "err_vs_line": -0.0359,
    "se_line": 0.5026,
    "err_vs_proj": -0.1439,
-   "shrunk_vs_line": -0.0137,
+   "shrunk_vs_line": -0.0138,
    "z": -0.1,
    "K": {
     "matches": 3,
@@ -14772,7 +14929,7 @@
    "err_vs_line": -0.0436,
    "se_line": 0.0091,
    "err_vs_proj": -0.03,
-   "shrunk_vs_line": -0.0127,
+   "shrunk_vs_line": -0.0128,
    "z": -0.09,
    "K": {
     "matches": 1,
@@ -14814,11 +14971,28 @@
    "err_vs_line": 0.0113,
    "se_line": 0.0737,
    "err_vs_proj": -0.0761,
-   "shrunk_vs_line": 0.0082,
+   "shrunk_vs_line": 0.0083,
    "z": 0.09,
    "K": {
     "matches": 13,
     "err_vs_line": 0.0113
+   },
+   "flag": null
+  },
+  {
+   "player": "isaa",
+   "title": "VAL",
+   "matches": 2,
+   "legs": 2,
+   "over_rate": 0.5,
+   "err_vs_line": -0.0408,
+   "se_line": 0.2245,
+   "err_vs_proj": -0.0381,
+   "shrunk_vs_line": -0.012,
+   "z": -0.09,
+   "K": {
+    "matches": 2,
+    "err_vs_line": -0.0408
    },
    "flag": null
   },
@@ -14852,7 +15026,7 @@
    "err_vs_line": -0.082,
    "se_line": null,
    "err_vs_proj": -0.1456,
-   "shrunk_vs_line": -0.014,
+   "shrunk_vs_line": -0.0141,
    "z": -0.09,
    "K": {
     "matches": 1,
@@ -14886,7 +15060,7 @@
    "err_vs_line": -0.0453,
    "se_line": 0.0775,
    "err_vs_proj": -0.07,
-   "shrunk_vs_line": -0.0132,
+   "shrunk_vs_line": -0.0133,
    "z": -0.09,
    "K": {
     "matches": 1,
@@ -14996,23 +15170,6 @@
    "flag": null
   },
   {
-   "player": "isaa",
-   "title": "VAL",
-   "matches": 2,
-   "legs": 2,
-   "over_rate": 0.5,
-   "err_vs_line": -0.0408,
-   "se_line": 0.2245,
-   "err_vs_proj": -0.0381,
-   "shrunk_vs_line": -0.0119,
-   "z": -0.08,
-   "K": {
-    "matches": 2,
-    "err_vs_line": -0.0408
-   },
-   "flag": null
-  },
-  {
    "player": "Krabeni",
    "title": "CS2",
    "matches": 12,
@@ -15084,7 +15241,7 @@
    "err_vs_line": -0.0714,
    "se_line": null,
    "err_vs_proj": -0.0248,
-   "shrunk_vs_line": -0.0122,
+   "shrunk_vs_line": -0.0123,
    "z": -0.08,
    "K": {
     "matches": 1,
@@ -15236,7 +15393,7 @@
    "err_vs_line": -0.0357,
    "se_line": 0.0357,
    "err_vs_proj": 0.0395,
-   "shrunk_vs_line": -0.0104,
+   "shrunk_vs_line": -0.0105,
    "z": -0.07,
    "K": {
     "matches": 1,
@@ -15341,7 +15498,7 @@
    "err_vs_line": 0.0289,
    "se_line": 0.2092,
    "err_vs_proj": 0.0134,
-   "shrunk_vs_line": 0.0084,
+   "shrunk_vs_line": 0.0085,
    "z": 0.06,
    "K": {
     "matches": 1,
@@ -15539,7 +15696,7 @@
    "err_vs_line": -0.0224,
    "se_line": 0.0685,
    "err_vs_proj": -0.0471,
-   "shrunk_vs_line": -0.0065,
+   "shrunk_vs_line": -0.0066,
    "z": -0.05,
    "K": {
     "matches": 1,
@@ -16037,6 +16194,23 @@
    "err_vs_line": -0.0149,
    "se_line": null,
    "err_vs_proj": -0.0894,
+   "shrunk_vs_line": -0.0026,
+   "z": -0.02,
+   "K": {
+    "matches": 1,
+    "err_vs_line": -0.0149
+   },
+   "flag": null
+  },
+  {
+   "player": "Jerrwin",
+   "title": "VAL",
+   "matches": 1,
+   "legs": 1,
+   "over_rate": 0.0,
+   "err_vs_line": -0.0149,
+   "se_line": null,
+   "err_vs_proj": 0.0711,
    "shrunk_vs_line": -0.0026,
    "z": -0.02,
    "K": {
