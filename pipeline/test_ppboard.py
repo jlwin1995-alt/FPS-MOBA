@@ -50,6 +50,8 @@ class Snapshot(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p = B.snapshot("2026-12-01", FEED, "CS2", raw=t)
             self.assertTrue(os.path.exists(p))
+            for extra in ("moves.json", "l10.json", "99990101T000000Z.raw.json"):      # later-sorting files that are not snapshots
+                open(os.path.join(t, "2026-12-01", extra), "w").write("{}")
             self.assertEqual(B.latest("2026-12-01", raw=t), p)
             self.assertEqual(json.load(open(p))["counts"], {"CS2": 5})
             rawf = json.load(open(p[:-5] + ".raw.json"))

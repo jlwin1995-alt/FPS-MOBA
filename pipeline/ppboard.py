@@ -6,7 +6,7 @@
 
 Read-only with respect to the model: nothing here changes a frozen Log, a play or a rule. A failure (blocked, timeout, changed shape) prints one line and writes nothing.
 """
-import argparse, glob, json, os, sys
+import argparse, glob, json, os, re, sys
 from datetime import datetime, timezone
 from .names import norm, same_player
 from .sources import prizepicks as PP
@@ -72,7 +72,7 @@ def compare(log_legs, snap):
 
 
 def latest(slate, raw=RAW):
-    fs = sorted(f for f in glob.glob(f"{raw}/{slate}/*.json") if not f.endswith(("moves.json", ".raw.json")))
+    fs = sorted(f for f in glob.glob(f"{raw}/{slate}/*.json") if re.fullmatch(r"\d{8}T\d{6}Z\.json", os.path.basename(f)))      # snapshots only, not moves.json, l10.json or the .raw.json copies
     return fs[-1] if fs else None
 
 
