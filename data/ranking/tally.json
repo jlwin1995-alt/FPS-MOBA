@@ -3407,10 +3407,81 @@
      "rate": null
     }
    }
+  },
+  "2026-12-03b": {
+   "legs": 274,
+   "graded": 0,
+   "open": 274,
+   "all": {
+    "hits": 0,
+    "n": 0,
+    "rate": null
+   },
+   "top": {
+    "10": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "20": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "30": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "bucket": {
+    "0-10": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "10-15": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "15-20": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "20-25": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "25+": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "h8_def": {
+    "all": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "over": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    },
+    "under": {
+     "hits": 0,
+     "n": 0,
+     "rate": null
+    }
+   }
   }
  },
  "cumulative": {
-  "slates": 48,
+  "slates": 49,
   "all": {
    "hits": 2994,
    "n": 5824,
