@@ -35,11 +35,13 @@ def same_team(board_name, *source_names):
 def same_player(a, b):
     """Exact on the normalised handle, else one contains the other (dictionary: 'MartinezSa' and 'Martinez')."""
     x, y = norm(a), norm(b)
+    if ALIASES.get(x) == y or ALIASES.get(y) == x:
+        return True
     return bool(x and y and (x == y or (min(len(x), len(y)) >= 4 and (x in y or y in x))))
 
 
 # PrizePicks / bo3.gg spellings that do not normalise to the same handle (PrizePicks name -> bo3 nickname), both through norm()
-ALIASES = {"techno": "techno4k"}
+ALIASES = {"techno": "techno4k", "jresy": "weirdaimm", "1ndra": "indra"}      # board handle -> the handle bo3.gg / vlr.gg use
 
 
 def handle_keys(name):
