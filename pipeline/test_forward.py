@@ -1,0 +1,65 @@
+import json, os, tempfile, unittest
+from datetime import datetime, timezone
+from pipeline import forward as F
+
+
+def log_row(match, player, mk, line, po, pa, res):
+    return {"Match": match, "Player": player, "Market": mk, "Line": line, "P(over)": po, "P(over) adj": pa, "Result": res}
+
+
+def write(root, slate, rows, rules, results=True):
+    os.makedirs(f"{root}/log", exist_ok=True); os.makedirs(f"{root}/plays", exist_ok=True)
+    json.dump({"fps": rows, "moba": []}, open(f"{root}/log/{slate}.json", "w"))
+    json.dump({"rules": rules, "moba_rules": {}}, open(f"{root}/plays/{slate}.json", "w"))
+
+
+def leg(match, player, mk, line, side):
+    return {"match": match, "player": player, "market": mk, "line": line, "side": side}
+
+
+class Forward(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.mkdtemp()
+        m = "VAL · A vs B"
+        # slate 1 (settled): two H8 overs, one wins
+        write(self.t, "2026-12-01", [log_row(m, "p1", "Maps 1-2 Kills", 20, .8, .8, "OVER"), log_row(m, "p2", "Maps 1-2 Kills", 20, .8, .8, "UNDER")],
+              {"agree10": {"legs": [leg(m, "p1", "Maps 1-2 Kills", 20, "OVER"), leg(m, "p2", "Maps 1-2 Kills", 20, "OVER")]}})
+        # slate 2: strong leg (all 4 signals except last-10 which is CS2 only), weak legs
+        rows = [log_row(m, "q1", "Maps 1-2 Kills", 20, .9, .9, None), log_row(m, "q2", "Maps 1-2 Kills", 20, .52, .45, None), log_row(m, "q3", "Maps 1-2 Kills", 20, .2, .22, None)]
+        rules = {r: {"legs": [leg(m, "q1", "Maps 1-2 Kills", 20, "OVER")]} for r in ("agree10", "agree20", "under_core")}
+        rules["all_under"] = {"legs": [leg(m, "q2", "Maps 1-2 Kills", 20, "UNDER")]}
+        write(self.t, "2026-12-02", rows, rules)
+
+    def kw(self):
+        return dict(log=f"{self.t}/log", plays=f"{self.t}/plays")
+
+    def test_cells_use_only_earlier_slates(self):
+        c = F.cells_before("2026-12-02", **self.kw())
+        self.assertEqual(c[("agree10", "OVER", "Kills")], [1, 2])
+        self.assertEqual(F.cells_before("2026-12-01", **self.kw()), {})
+
+    def test_scoring_signals_and_h10_not_counted(self):
+        cand, _ = F.candidates("2026-12-02", {}, **self.kw())
+        by = {c["player"]: c for c in cand}
+        self.assertEqual((by["q1"]["A"], by["q1"]["B"], by["q1"]["C"], by["q1"]["D"]), (1, 1, 1, 0))
+        self.assertEqual(by["q1"]["score"], 3)
+        self.assertEqual(by["q2"]["A"], 0)                       # base over, adjusted under
+        self.assertEqual(by["q2"]["C"], 0)                       # only H10 flags it, and H10 does not count
+        self.assertEqual(by["q1"]["cell"], .5)                    # (1 + 10) / (2 + 20): one hit in two plays on the earlier slate, shrunk toward 50%
+
+    def test_freeze_never_rewrites_and_score_marks_results(self):
+        fwd = f"{self.t}/fwd"
+        now = datetime(2026, 12, 2, tzinfo=timezone.utc)
+        rec = F.freeze("2026-12-02", {}, fwd=fwd, now=now, **self.kw())
+        self.assertEqual(rec["picks"][0]["player"], "q1")
+        with self.assertRaises(SystemExit):
+            F.freeze("2026-12-02", {}, fwd=fwd, now=now, **self.kw())
+        self.assertEqual(F.outcome("OVER", "OVER"), 1)
+        self.assertEqual(F.outcome("PUSH", "OVER"), "push")
+        self.assertIsNone(F.outcome(None, "OVER"))
+        self.assertEqual(F.wilson(0, 0), None)
+        self.assertEqual(len(F.wilson(31, 49)), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
