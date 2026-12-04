@@ -1,0 +1,54 @@
+{
+ "spec": 1,
+ "breakeven": 0.5425,
+ "pending": 4,
+ "slates": [
+  {
+   "slate": "2026-12-04",
+   "counted": false,
+   "frozen_utc": "2026-12-04T05:32:07+00:00",
+   "picks": [
+    4,
+    4
+   ],
+   "lean6": [
+    3,
+    6
+   ],
+   "h18": [
+    6,
+    10
+   ],
+   "all_legs": [
+    74,
+    145
+   ]
+  }
+ ],
+ "total": {
+  "picks": {
+   "hits": 0,
+   "n": 0,
+   "rate": null,
+   "ci95": null
+  },
+  "lean6": {
+   "hits": 0,
+   "n": 0,
+   "rate": null,
+   "ci95": null
+  },
+  "h18": {
+   "hits": 0,
+   "n": 0,
+   "rate": null,
+   "ci95": null
+  },
+  "all_legs": {
+   "hits": 0,
+   "n": 0,
+   "rate": null,
+   "ci95": null
+  }
+ }
+}

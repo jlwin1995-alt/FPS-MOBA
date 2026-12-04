@@ -359,5 +359,281 @@
    "side": "UNDER"
   }
  ],
- "all_legs": 196
+ "all_legs": 196,
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 FUT vs TS",
+     "Dem0N",
+     "Maps 1-2 HS",
+     18.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ENVY vs SAW",
+     "Lucky",
+     "Maps 1-2 HS",
+     14.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 AUR vs 100T",
+     "XANTARES",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 B8 vs APG",
+     "Ex1st",
+     "Maps 1-2 HS",
+     15.5
+    ],
+    "side": "OVER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NAVI vs VIT",
+     "makazze",
+     "Maps 1-2 HS",
+     14
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Rb",
+     "Maps 1-2 Kills",
+     24.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Rb",
+     "Maps 1-2 Kills",
+     24.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 AUR vs 100T",
+     "XANTARES",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NAVI vs VIT",
+     "flameZ",
+     "Maps 1-2 HS",
+     16.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NAVI vs VIT",
+     "iM",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MOUZ vs NEMI",
+     "Spinx",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 AUR vs 100T",
+     "Wicadia",
+     "Maps 1-2 HS",
+     16.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "CS2 \u00b7 FUT vs TS",
+     "Dem0N",
+     "Maps 1-2 HS",
+     18.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 AUR vs 100T",
+     "XANTARES",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 YFP vs NV",
+     "Xeppaa",
+     "Maps 1-2 Kills",
+     29.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Rb",
+     "Maps 1-2 Kills",
+     24.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NAVI vs VIT",
+     "flameZ",
+     "Maps 1-2 HS",
+     16.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BIG vs NXS",
+     "tabseN",
+     "Maps 1-2 Kills",
+     27.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BIG vs NXS",
+     "JDC",
+     "Maps 1-2 HS",
+     15.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 G2 vs LGC",
+     "MATYS",
+     "Maps 1-2 Kills",
+     29
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MOUZ vs NEMI",
+     "Spinx",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 AUR vs 100T",
+     "Wicadia",
+     "Maps 1-2 HS",
+     16.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 FUT vs TS",
+     "sh1ro",
+     "Maps 1-2 Kills",
+     31
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ENVY vs SAW",
+     "Lucky",
+     "Maps 1-2 HS",
+     14.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   }
+  ],
+  "all_legs": {
+   "hits": 74,
+   "n": 145
+  }
+ }
 }
