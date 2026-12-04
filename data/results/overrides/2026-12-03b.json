@@ -1,0 +1,42 @@
+[
+ {
+  "match": "CS2 \u00b7 MGC vs SAW.Y",
+  "player": "AW",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV map-stats",
+  "reason": "John chose HLTV for MGC v SAW Youngsters, where HLTV and bo3.gg disagree on the map-1 score (13-5 vs 13-4); builder's 12-03 settlement",
+  "was": 26,
+  "line": 28.5
+ },
+ {
+  "match": "CS2 \u00b7 MGC vs SAW.Y",
+  "player": "lattykk",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats",
+  "reason": "same",
+  "was": 12,
+  "line": 12.5
+ },
+ {
+  "match": "CS2 \u00b7 MGC vs SAW.Y",
+  "player": "tENZY",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "same",
+  "was": 19,
+  "line": 19.5
+ },
+ {
+  "match": "CS2 \u00b7 MGC vs SAW.Y",
+  "player": "tENZY",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats",
+  "reason": "same",
+  "was": 30,
+  "line": 31.5
+ }
+]

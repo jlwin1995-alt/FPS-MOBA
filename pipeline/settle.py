@@ -40,12 +40,49 @@ def apply(log, legs, title_of):
     return n
 
 
+def override(log, items, now=None):
+    """Deliberate, audited replacement of an Actual that is already settled. items: [{match, player, market, actual, source, reason}].
+    Only the settlement columns change (Actual, Result, Source, Note); the old value is kept in Note and in the audit file the caller writes."""
+    idx = {(r.get("Match"), r.get("Player"), r.get("Market")): r for r in log}
+    done = []
+    for it in items:
+        r = idx.get((it["match"], it["player"], it["market"]))
+        if r is None or r.get("Actual") is None:
+            continue
+        old, oldsrc, line = r["Actual"], r.get("Source"), r.get("Line")
+        new = it["actual"]
+        r["Actual"] = new
+        r["Result"] = "PUSH" if new == line else ("OVER" if new > line else "UNDER")
+        r["Source"] = it["source"]
+        r["Note"] = f"overridden from {old} ({oldsrc}) to {new} ({it['source']}): {it['reason']}"
+        done.append(dict(it, was=old, line=line))
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slate", required=True)
     ap.add_argument("--site", default="site")
     ap.add_argument("--results", default="data/results")
+    ap.add_argument("--override", help="JSON file of audited overrides ([{match, player, market, actual, source, reason}]) applied to already-settled legs")
     a = ap.parse_args()
+    if a.override:
+        import os
+        path = f"{a.site}/data/log/{a.slate}.json"
+        log = json.load(open(path))
+        items = json.load(open(a.override))
+        done = override(log["fps"] + log["moba"], items)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(log, f, separators=(",", ":"), ensure_ascii=False)
+            f.write("\n")
+        os.makedirs(f"{a.results}/overrides", exist_ok=True)
+        ap_ = f"{a.results}/overrides/{a.slate}.json"
+        prev = json.load(open(ap_)) if os.path.exists(ap_) else []
+        json.dump(prev + done, open(ap_, "w"), indent=1)
+        print(f"overrides applied: {len(done)} of {len(items)} -> {ap_}")
+        for d in done:
+            print("  ", d["match"], d["player"], d["market"], d["line"], "was", d["was"], "now", d["actual"])
+        return
     res = json.load(open(f"{a.results}/{a.slate}.json"))
     path = f"{a.site}/data/log/{a.slate}.json"
     log = json.load(open(path))
