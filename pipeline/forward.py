@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 from . import l10 as L10
 
 LOG, PLAYS, FWD = "site/data/log", "data/plays", "data/forward"
-SPEC = "1.1"
+SPEC = "1.2"
 SKIP_RULES = {"all_under"}
 
 
@@ -100,6 +100,19 @@ def candidates(s, hist, log=LOG, plays=PLAYS, skip_matches=()):
     return out, P
 
 
+def one_per_player(ranked, n=6):
+    """A slip takes one leg per player: walk the ranking and keep a player's best-ranked leg only."""
+    seen, out = set(), []
+    for c in ranked:
+        if c["player"] in seen:
+            continue
+        seen.add(c["player"])
+        out.append(c)
+        if len(out) == n:
+            break
+    return out
+
+
 def key(c):
     return (c["match"], c["player"], c["market"], c["line"])
 
@@ -116,8 +129,8 @@ def freeze(s, hist=None, log=LOG, plays=PLAYS, fwd=FWD, now=None, dry=False):
     except (OSError, KeyError, ValueError):
         late = []
     cand, P = candidates(s, hist, log, plays, skip_matches=set(late))
-    picks = sorted(cand, key=lambda c: (-c["score"], -c["cell"], -c["lean"]))[:6]
-    lean6 = sorted(cand, key=lambda c: -c["lean"])[:6]
+    picks = one_per_player(sorted(cand, key=lambda c: (-c["score"], -c["cell"], -c["lean"])))
+    lean6 = one_per_player(sorted(cand, key=lambda c: -c["lean"]))
     h18 = [dict(match=l["match"], player=l["player"], market=l["market"], line=l["line"], side=l["side"]) for l in P["rules"].get("top12", {}).get("legs", [])
            if "[NO MARKET]" not in l["match"] and l["match"] not in late]
     counted = not dry                                       # --dry: a trial, never counted

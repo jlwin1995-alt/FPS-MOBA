@@ -47,6 +47,11 @@ class Forward(unittest.TestCase):
         self.assertEqual(by["q2"]["C"], 0)                       # only H10 flags it, and H10 does not count
         self.assertEqual(by["q1"]["cell"], .5)                    # (1 + 10) / (2 + 20): one hit in two plays on the earlier slate, shrunk toward 50%
 
+    def test_one_leg_per_player(self):
+        ranked = [dict(player="a", market="K"), dict(player="a", market="HS"), dict(player="b", market="K")]
+        out = F.one_per_player(ranked)
+        self.assertEqual([(c["player"], c["market"]) for c in out], [("a", "K"), ("b", "K")])
+
     def test_freeze_never_rewrites_and_score_marks_results(self):
         fwd = f"{self.t}/fwd"
         now = datetime(2026, 12, 2, tzinfo=timezone.utc)

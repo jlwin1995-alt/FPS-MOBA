@@ -1,7 +1,7 @@
 {
  "slate": "2026-12-05",
- "spec": "1.1",
- "frozen_utc": "2026-12-05T03:37:37+00:00",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-05T03:51:03+00:00",
  "counted": true,
  "late_matches": [
   "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
@@ -74,27 +74,6 @@
    "cell": 0.539
   },
   {
-   "match": "CS2 \u00b7 SAW vs B8",
-   "player": "alex666",
-   "market": "Maps 1-2 Kills",
-   "line": 25,
-   "side": "UNDER",
-   "p_over": 0.2333,
-   "p_adj": 0.2627,
-   "lean": 26.7,
-   "rules": [
-    "agree10",
-    "agree20",
-    "top12"
-   ],
-   "A": 1,
-   "B": 1,
-   "C": 1,
-   "D": 1,
-   "score": 4,
-   "cell": 0.5253
-  },
-  {
    "match": "CS2 \u00b7 NIP vs VIT",
    "player": "apEX",
    "market": "Maps 1-2 Kills",
@@ -124,6 +103,27 @@
    "p_over": 0.5995,
    "p_adj": 0.5062,
    "lean": 10.0,
+   "rules": [
+    "hs_side",
+    "l10_hs_over",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 1,
+   "score": 3,
+   "cell": 0.6042
+  },
+  {
+   "match": "CS2 \u00b7 NIP vs VIT",
+   "player": "Krimbo",
+   "market": "Maps 1-2 HS",
+   "line": 12.5,
+   "side": "OVER",
+   "p_over": 0.5917,
+   "p_adj": 0.5063,
+   "lean": 9.2,
    "rules": [
     "hs_side",
     "l10_hs_over",
