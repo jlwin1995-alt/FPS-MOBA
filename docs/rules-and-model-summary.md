@@ -65,7 +65,7 @@ Per leg, on the base model's side: one point each for (A) adj model on the same 
 ## 7. Capture and freeze conventions
 
 * **Freeze before the first start** of the matches in the file, and say so: plays are frozen the minute the slate is imported, and any match already started is recorded as late. 12-05's file arrived 35 minutes after three no-market matches began.
-* **Lines move before the freeze:** PrizePicks timestamps lines minutes to hours ahead of PickFinder's board (12-01 to 12-05: between 2% and 13% of legs moved between capture and freeze). The Log keeps the frozen line; `python -m pipeline.ppboard --snapshot --compare` records what moved.
+* **Lines move before the freeze:** PrizePicks timestamps lines minutes to hours ahead of PickFinder's board (12-01 to 12-05: between 2% and 25% of legs moved between capture and freeze). The Log keeps the frozen line; `python -m pipeline.ppboard --snapshot --compare` records what moved.
 * **Partial days:** a day delivered in parts is imported as `<date>`, `<date>b`, `<date>c`; the workbook date does not change. Matches are never repeated across parts.
 * **PrizePicks feed:** `docs/prizepicks-feed.md` (public, no key; `description` is the opponent, standard odds_type only, pre-game only, `display_name` can be empty).
 
