@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 from . import l10 as L10
 
 LOG, PLAYS, FWD = "site/data/log", "data/plays", "data/forward"
-SPEC = 1
+SPEC = "1.1"
 SKIP_RULES = {"all_under"}
 
 
@@ -59,7 +59,7 @@ def cells_before(s, log=LOG, plays=PLAYS):
     return c
 
 
-def candidates(s, hist, log=LOG, plays=PLAYS):
+def candidates(s, hist, log=LOG, plays=PLAYS, skip_matches=()):
     L, P = load(s, log, plays)
     cells = cells_before(s, log, plays)
     flag = defaultdict(dict)
@@ -72,8 +72,8 @@ def candidates(s, hist, log=LOG, plays=PLAYS):
     out = []
     for x in L:
         po = x.get("P(over)")
-        if po is None:
-            continue
+        if po is None or "[NO MARKET]" in x["Match"] or x["Match"] in skip_matches:
+            continue                                         # no PrizePicks line to play, or the match had already started when this was frozen
         pa = x.get("P(over) adj")
         pa = po if pa is None else pa
         side = "OVER" if po >= .5 else "UNDER"
@@ -109,17 +109,18 @@ def freeze(s, hist=None, log=LOG, plays=PLAYS, fwd=FWD, now=None, dry=False):
     if os.path.exists(path):
         raise SystemExit(f"forward: {path} is already frozen; it is never rewritten")
     hist = hist if hist is not None else L10.load_history()
-    cand, P = candidates(s, hist, log, plays)
-    picks = sorted(cand, key=lambda c: (-c["score"], -c["cell"], -c["lean"]))[:6]
-    lean6 = sorted(cand, key=lambda c: -c["lean"])[:6]
-    h18 = [dict(match=l["match"], player=l["player"], market=l["market"], line=l["line"], side=l["side"]) for l in P["rules"].get("top12", {}).get("legs", [])]
     now = now or datetime.now(timezone.utc)
     try:                                                    # matches already started when this is frozen (read from the live board, so freeze right after the import)
         from .plays import late_matches
         late = sorted(m["match"] for m in late_matches(s, now.isoformat()))
     except (OSError, KeyError, ValueError):
         late = []
-    counted = (not dry) and not any(c["match"] in late for c in picks)    # --dry: a trial, never counted. One pick in a started match and the whole night is a dry run, not part of the tally
+    cand, P = candidates(s, hist, log, plays, skip_matches=set(late))
+    picks = sorted(cand, key=lambda c: (-c["score"], -c["cell"], -c["lean"]))[:6]
+    lean6 = sorted(cand, key=lambda c: -c["lean"])[:6]
+    h18 = [dict(match=l["match"], player=l["player"], market=l["market"], line=l["line"], side=l["side"]) for l in P["rules"].get("top12", {}).get("legs", [])
+           if "[NO MARKET]" not in l["match"] and l["match"] not in late]
+    counted = not dry                                       # --dry: a trial, never counted
     rec = dict(slate=s, spec=SPEC, frozen_utc=now.isoformat(timespec="seconds"), counted=counted, late_matches=late,
                picks=picks, lean6=lean6, h18=h18, all_legs=len(cand))
     os.makedirs(fwd, exist_ok=True)
@@ -193,7 +194,7 @@ def main():
     a = ap.parse_args()
     if a.freeze:
         r = freeze(a.slate, dry=a.dry)
-        print(f"forward: {a.slate} frozen at {r['frozen_utc']}; " + ("COUNTED" if r["counted"] else ("DRY RUN, not counted" if a.dry else f"NOT COUNTED (picks in matches already started: {r['late_matches']})")))
+        print(f"forward: {a.slate} frozen at {r['frozen_utc']}; " + ("COUNTED" if r["counted"] else "DRY RUN, not counted"))
         for c in r["picks"]:
             print(f"  {c['score']} {c['match'][6:]:14}|{c['player']:11}|{c['market'].replace('Maps 1-2 ', 'M12 '):9}|{c['line']:5}|{c['side'][0]}|{c['p_over']*100:.0f}/{c['p_adj']*100:.0f}|{','.join(c['rules'])}")
     if a.score:

@@ -1,0 +1,4394 @@
+{
+ "slate": "2026-12-05",
+ "frozen_utc": "2026-12-05T03:35:20+00:00",
+ "rules": {
+  "agree10": {
+   "name": "Both models agree, both lean >= 10 pts",
+   "n": 70,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "OVER",
+     "p_over": 0.7338,
+     "p_over_adj": 0.7338
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "MarKE",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.657,
+     "p_over_adj": 0.657
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "OVER",
+     "p_over": 0.6474,
+     "p_over_adj": 0.6474
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "dare",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "OVER",
+     "p_over": 0.6424,
+     "p_over_adj": 0.6424
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.7139,
+     "p_over_adj": 0.7139
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.701,
+     "p_over_adj": 0.701
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "SLIGHT",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "OVER",
+     "p_over": 0.6786,
+     "p_over_adj": 0.6786
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3311,
+     "p_over_adj": 0.3311
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Zucar",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "OVER",
+     "p_over": 0.6422,
+     "p_over_adj": 0.6422
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.6402,
+     "p_over_adj": 0.6402
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3784,
+     "p_over_adj": 0.3784
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "OVER",
+     "p_over": 0.7062,
+     "p_over_adj": 0.7062
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "nicx",
+     "market": "Maps 1-2 HS",
+     "line": 18.5,
+     "side": "OVER",
+     "p_over": 0.6875,
+     "p_over_adj": 0.6875
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "nicx",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "OVER",
+     "p_over": 0.6475,
+     "p_over_adj": 0.6475
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.6457,
+     "p_over_adj": 0.6457
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.2679,
+     "p_over_adj": 0.2258
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.2924,
+     "p_over_adj": 0.2532
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3775,
+     "p_over_adj": 0.3395
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "kyxsan",
+     "market": "Maps 1-2 Kills",
+     "line": 23,
+     "side": "UNDER",
+     "p_over": 0.3905,
+     "p_over_adj": 0.3419
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "gr1ks",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "OVER",
+     "p_over": 0.6894,
+     "p_over_adj": 0.6942
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "fear",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3577,
+     "p_over_adj": 0.3064
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "blameF",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3724,
+     "p_over_adj": 0.3794
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3057,
+     "p_over_adj": 0.3208
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "HeCkBNk",
+     "market": "Maps 1-2 HS",
+     "line": 20,
+     "side": "UNDER",
+     "p_over": 0.3512,
+     "p_over_adj": 0.3723
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.3517,
+     "p_over_adj": 0.3771
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "NertZ",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "OVER",
+     "p_over": 0.7158,
+     "p_over_adj": 0.6595
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2854,
+     "p_over_adj": 0.3431
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.3524,
+     "p_over_adj": 0.2768
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "huNter-",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3582,
+     "p_over_adj": 0.2974
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3762,
+     "p_over_adj": 0.3114
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2945,
+     "p_over_adj": 0.3103
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.7054,
+     "p_over_adj": 0.7255
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "OVER",
+     "p_over": 0.6778,
+     "p_over_adj": 0.7043
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "d1Ledez",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.344,
+     "p_over_adj": 0.2996
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.2766,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2872,
+     "p_over_adj": 0.3133
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "try",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.3251,
+     "p_over_adj": 0.3423
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Ksloks",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "OVER",
+     "p_over": 0.612,
+     "p_over_adj": 0.6438
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Xant3r",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.3887,
+     "p_over_adj": 0.33
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "khaN",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "UNDER",
+     "p_over": 0.3921,
+     "p_over_adj": 0.3504
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "syph0",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3931,
+     "p_over_adj": 0.3305
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.2654,
+     "p_over_adj": 0.2706
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "xKacpersky",
+     "market": "Maps 1-2 Kills",
+     "line": 25.5,
+     "side": "OVER",
+     "p_over": 0.7324,
+     "p_over_adj": 0.6284
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2708,
+     "p_over_adj": 0.2765
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.2826,
+     "p_over_adj": 0.2893
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ropz",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.3025,
+     "p_over_adj": 0.3098
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "stavn",
+     "market": "Maps 1-2 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.3642,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.3737,
+     "p_over_adj": 0.3792
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "ArtFr0st",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.6744,
+     "p_over_adj": 0.607
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xertioN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.3569,
+     "p_over_adj": 0.3519
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.375,
+     "p_over_adj": 0.3677
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.3796,
+     "p_over_adj": 0.375
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Spinx",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.3809,
+     "p_over_adj": 0.3742
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3909,
+     "p_over_adj": 0.3827
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xelex",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.3917,
+     "p_over_adj": 0.3841
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3919,
+     "p_over_adj": 0.3869
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.2333,
+     "p_over_adj": 0.2627
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "krazy",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.7469,
+     "p_over_adj": 0.6874
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.2714,
+     "p_over_adj": 0.3073
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.2856,
+     "p_over_adj": 0.3089
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "kensizor",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2953,
+     "p_over_adj": 0.3335
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 HS",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3225,
+     "p_over_adj": 0.3461
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "npl",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.3509,
+     "p_over_adj": 0.39
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "shinnok",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "OVER",
+     "p_over": 0.7326,
+     "p_over_adj": 0.7326
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Samed",
+     "market": "Maps 1-3 Kills",
+     "line": 50.5,
+     "side": "OVER",
+     "p_over": 0.6983,
+     "p_over_adj": 0.6983
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Wolfen",
+     "market": "Maps 1-3 Kills",
+     "line": 42.5,
+     "side": "OVER",
+     "p_over": 0.6858,
+     "p_over_adj": 0.6858
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Kicks",
+     "market": "Maps 1-3 Kills",
+     "line": 40.5,
+     "side": "OVER",
+     "p_over": 0.6748,
+     "p_over_adj": 0.6748
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Vince",
+     "market": "Maps 1-3 Kills",
+     "line": 37.5,
+     "side": "UNDER",
+     "p_over": 0.3411,
+     "p_over_adj": 0.3411
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Serial",
+     "market": "Maps 1-3 Kills",
+     "line": 45.5,
+     "side": "OVER",
+     "p_over": 0.6087,
+     "p_over_adj": 0.6087
+    }
+   ]
+  },
+  "all_under": {
+   "name": "Every leg, under",
+   "n": 214,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.7338,
+     "p_over_adj": 0.7338
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "MarKE",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.657,
+     "p_over_adj": 0.657
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.6474,
+     "p_over_adj": 0.6474
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "dare",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.6424,
+     "p_over_adj": 0.6424
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "dare",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.5658,
+     "p_over_adj": 0.5658
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "junior",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.5526,
+     "p_over_adj": 0.5526
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "junior",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.521,
+     "p_over_adj": 0.521
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "snav",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.519,
+     "p_over_adj": 0.519
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "MarKE",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4919,
+     "p_over_adj": 0.4919
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "snav",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4945,
+     "p_over_adj": 0.4945
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.7139,
+     "p_over_adj": 0.7139
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.701,
+     "p_over_adj": 0.701
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "SLIGHT",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.6786,
+     "p_over_adj": 0.6786
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3311,
+     "p_over_adj": 0.3311
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Zucar",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.6422,
+     "p_over_adj": 0.6422
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.6402,
+     "p_over_adj": 0.6402
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3784,
+     "p_over_adj": 0.3784
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Cryptic",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.5918,
+     "p_over_adj": 0.5918
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Sandman",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.4141,
+     "p_over_adj": 0.4141
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "djay",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.4142,
+     "p_over_adj": 0.4142
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "djay",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4321,
+     "p_over_adj": 0.4321
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Sandman",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.4529,
+     "p_over_adj": 0.4529
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Zucar",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5444,
+     "p_over_adj": 0.5444
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "SLIGHT",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.5357,
+     "p_over_adj": 0.5357
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "sasha",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.5337,
+     "p_over_adj": 0.5337
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Cryptic",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.516,
+     "p_over_adj": 0.516
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "sasha",
+     "market": "Maps 1-2 Kills",
+     "line": 23,
+     "side": "UNDER",
+     "p_over": 0.4959,
+     "p_over_adj": 0.4959
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.7062,
+     "p_over_adj": 0.7062
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "nicx",
+     "market": "Maps 1-2 HS",
+     "line": 18.5,
+     "side": "UNDER",
+     "p_over": 0.6875,
+     "p_over_adj": 0.6875
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "nicx",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.6475,
+     "p_over_adj": 0.6475
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "UNDER",
+     "p_over": 0.6457,
+     "p_over_adj": 0.6457
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "freshie",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.5936,
+     "p_over_adj": 0.5936
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "ogwizard",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.5759,
+     "p_over_adj": 0.5759
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "freshie",
+     "market": "Maps 1-2 Kills",
+     "line": 29,
+     "side": "UNDER",
+     "p_over": 0.5608,
+     "p_over_adj": 0.5608
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "ogwizard",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.5315,
+     "p_over_adj": 0.5315
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.2679,
+     "p_over_adj": 0.2258
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.2924,
+     "p_over_adj": 0.2532
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3775,
+     "p_over_adj": 0.3395
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "TeSeS",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.3828,
+     "p_over_adj": 0.4123
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "kyxsan",
+     "market": "Maps 1-2 Kills",
+     "line": 23,
+     "side": "UNDER",
+     "p_over": 0.3905,
+     "p_over_adj": 0.3419
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Kyousuke",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.3949,
+     "p_over_adj": 0.4269
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "karrigan",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "UNDER",
+     "p_over": 0.3994,
+     "p_over_adj": 0.4203
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "NiKo",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.4066,
+     "p_over_adj": 0.4393
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "m0NESY",
+     "market": "Maps 1-2 Kills",
+     "line": 34.5,
+     "side": "UNDER",
+     "p_over": 0.4067,
+     "p_over_adj": 0.4416
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "woxic",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "UNDER",
+     "p_over": 0.5911,
+     "p_over_adj": 0.5558
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "m0NESY",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.5691,
+     "p_over_adj": 0.5955
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "karrigan",
+     "market": "Maps 1-2 Kills",
+     "line": 22.5,
+     "side": "UNDER",
+     "p_over": 0.436,
+     "p_over_adj": 0.4632
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Kyousuke",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "UNDER",
+     "p_over": 0.5388,
+     "p_over_adj": 0.5657
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Jimpphat",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.4655,
+     "p_over_adj": 0.4108
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "TeSeS",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.4702,
+     "p_over_adj": 0.4943
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Jimpphat",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.5252,
+     "p_over_adj": 0.4816
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "NiKo",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4894,
+     "p_over_adj": 0.5172
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.4896,
+     "p_over_adj": 0.4326
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "kyxsan",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5038,
+     "p_over_adj": 0.4618
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "woxic",
+     "market": "Maps 1-2 Kills",
+     "line": 29,
+     "side": "UNDER",
+     "p_over": 0.5016,
+     "p_over_adj": 0.4456
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "gr1ks",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.6894,
+     "p_over_adj": 0.6942
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "fear",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3577,
+     "p_over_adj": 0.3064
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "cairne",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.6327,
+     "p_over_adj": 0.5671
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "Jambo",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.6281,
+     "p_over_adj": 0.5429
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "blameF",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3724,
+     "p_over_adj": 0.3794
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "cairne",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.6193,
+     "p_over_adj": 0.5349
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "Jambo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "UNDER",
+     "p_over": 0.613,
+     "p_over_adj": 0.5545
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "tabseN",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.3959,
+     "p_over_adj": 0.4058
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "faveN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.5836,
+     "p_over_adj": 0.5918
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "tabseN",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4225,
+     "p_over_adj": 0.4289
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "jackasmo",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.4369,
+     "p_over_adj": 0.3542
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "JDC",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5588,
+     "p_over_adj": 0.5693
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "faveN",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.5576,
+     "p_over_adj": 0.5682
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "fear",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.4508,
+     "p_over_adj": 0.3757
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "mazay",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5473,
+     "p_over_adj": 0.4629
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "jackasmo",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4654,
+     "p_over_adj": 0.3958
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "blameF",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.4672,
+     "p_over_adj": 0.4779
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "mazay",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4755,
+     "p_over_adj": 0.4065
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "JDC",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5197,
+     "p_over_adj": 0.5286
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "gr1ks",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5149,
+     "p_over_adj": 0.5244
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3057,
+     "p_over_adj": 0.3208
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "HeCkBNk",
+     "market": "Maps 1-2 HS",
+     "line": 20,
+     "side": "UNDER",
+     "p_over": 0.3512,
+     "p_over_adj": 0.3723
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.3517,
+     "p_over_adj": 0.3771
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "HeCkBNk",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.3921,
+     "p_over_adj": 0.4178
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "Lack1",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4114,
+     "p_over_adj": 0.4364
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "finW",
+     "market": "Maps 1-2 Kills",
+     "line": 29,
+     "side": "UNDER",
+     "p_over": 0.4246,
+     "p_over_adj": 0.45
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "KusMe",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5631,
+     "p_over_adj": 0.5825
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "KusMe",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.5526,
+     "p_over_adj": 0.577
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "Lack1",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.468,
+     "p_over_adj": 0.488
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "finW",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5022,
+     "p_over_adj": 0.522
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "NertZ",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.7158,
+     "p_over_adj": 0.6595
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2854,
+     "p_over_adj": 0.3431
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.3524,
+     "p_over_adj": 0.2768
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "huNter-",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3582,
+     "p_over_adj": 0.2974
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3762,
+     "p_over_adj": 0.3114
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "r1nkle",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.6153,
+     "p_over_adj": 0.5376
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "zont1x",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3958,
+     "p_over_adj": 0.4358
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "donk",
+     "market": "Maps 1-2 Kills",
+     "line": 37,
+     "side": "UNDER",
+     "p_over": 0.4046,
+     "p_over_adj": 0.4735
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "zont1x",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.4119,
+     "p_over_adj": 0.471
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "tN1R",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4218,
+     "p_over_adj": 0.4705
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.5762,
+     "p_over_adj": 0.5102
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "r1nkle",
+     "market": "Maps 1-2 HS",
+     "line": 9,
+     "side": "UNDER",
+     "p_over": 0.5633,
+     "p_over_adj": 0.5106
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "magixx",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.4383,
+     "p_over_adj": 0.4968
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "tN1R",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.5607,
+     "p_over_adj": 0.6173
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "NertZ",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.5577,
+     "p_over_adj": 0.4739
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.4613,
+     "p_over_adj": 0.3799
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "huNter-",
+     "market": "Maps 1-2 Kills",
+     "line": 24.5,
+     "side": "UNDER",
+     "p_over": 0.4624,
+     "p_over_adj": 0.3843
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "magixx",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4661,
+     "p_over_adj": 0.51
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.4974,
+     "p_over_adj": 0.5398
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "donk",
+     "market": "Maps 1-2 HS",
+     "line": 22.5,
+     "side": "UNDER",
+     "p_over": 0.5022,
+     "p_over_adj": 0.559
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2945,
+     "p_over_adj": 0.3103
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "UNDER",
+     "p_over": 0.7054,
+     "p_over_adj": 0.7255
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.6778,
+     "p_over_adj": 0.7043
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "d1Ledez",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.344,
+     "p_over_adj": 0.2996
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "s1ren",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.588,
+     "p_over_adj": 0.5263
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 Kills",
+     "line": 22.5,
+     "side": "UNDER",
+     "p_over": 0.5791,
+     "p_over_adj": 0.6037
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Boombl4",
+     "market": "Maps 1-2 Kills",
+     "line": 24.5,
+     "side": "UNDER",
+     "p_over": 0.4257,
+     "p_over_adj": 0.3684
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Magnojez",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.4357,
+     "p_over_adj": 0.3862
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "d1Ledez",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.4367,
+     "p_over_adj": 0.3783
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Magnojez",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.4406,
+     "p_over_adj": 0.3769
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "zorte",
+     "market": "Maps 1-2 Kills",
+     "line": 29,
+     "side": "UNDER",
+     "p_over": 0.5426,
+     "p_over_adj": 0.4785
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "w0nderful",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.5412,
+     "p_over_adj": 0.5717
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "iM",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4751,
+     "p_over_adj": 0.5061
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "iM",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.4777,
+     "p_over_adj": 0.502
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "makazze",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.4778,
+     "p_over_adj": 0.5001
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Boombl4",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.482,
+     "p_over_adj": 0.4394
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "s1ren",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.5147,
+     "p_over_adj": 0.465
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "zorte",
+     "market": "Maps 1-2 HS",
+     "line": 9,
+     "side": "UNDER",
+     "p_over": 0.5095,
+     "p_over_adj": 0.4695
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "makazze",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.5059,
+     "p_over_adj": 0.5354
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "w0nderful",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "UNDER",
+     "p_over": 0.5004,
+     "p_over_adj": 0.521
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.2766,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2872,
+     "p_over_adj": 0.3133
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "try",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.3251,
+     "p_over_adj": 0.3423
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "KaiR0N",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "UNDER",
+     "p_over": 0.6328,
+     "p_over_adj": 0.5806
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Ksloks",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.612,
+     "p_over_adj": 0.6438
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Xant3r",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.3887,
+     "p_over_adj": 0.33
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "khaN",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "UNDER",
+     "p_over": 0.3921,
+     "p_over_adj": 0.3504
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "syph0",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3931,
+     "p_over_adj": 0.3305
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "KaiR0N",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.6008,
+     "p_over_adj": 0.537
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "khaN",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.4231,
+     "p_over_adj": 0.3607
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "syph0",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.4318,
+     "p_over_adj": 0.3804
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Xant3r",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5681,
+     "p_over_adj": 0.5199
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "dumau",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5499,
+     "p_over_adj": 0.5729
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "robo",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.4609,
+     "p_over_adj": 0.399
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Ksloks",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4632,
+     "p_over_adj": 0.4892
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "latto",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.4648,
+     "p_over_adj": 0.4992
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "try",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5231,
+     "p_over_adj": 0.5548
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "robo",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.5221,
+     "p_over_adj": 0.4731
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "dumau",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.4829,
+     "p_over_adj": 0.5156
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "latto",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.4977,
+     "p_over_adj": 0.5234
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.2654,
+     "p_over_adj": 0.2706
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "xKacpersky",
+     "market": "Maps 1-2 Kills",
+     "line": 25.5,
+     "side": "UNDER",
+     "p_over": 0.7324,
+     "p_over_adj": 0.6284
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2708,
+     "p_over_adj": 0.2765
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.2826,
+     "p_over_adj": 0.2893
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ropz",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.3025,
+     "p_over_adj": 0.3098
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.6771,
+     "p_over_adj": 0.5663
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "xKacpersky",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.6636,
+     "p_over_adj": 0.5744
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "stavn",
+     "market": "Maps 1-2 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.3642,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "stavn",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.6293,
+     "p_over_adj": 0.5093
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.3737,
+     "p_over_adj": 0.3792
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.5995,
+     "p_over_adj": 0.5062
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Adamb",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.5967,
+     "p_over_adj": 0.4999
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Krimbo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "UNDER",
+     "p_over": 0.5917,
+     "p_over_adj": 0.5063
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Adamb",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.5845,
+     "p_over_adj": 0.4654
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ropz",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.4189,
+     "p_over_adj": 0.4281
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Krimbo",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.5759,
+     "p_over_adj": 0.4651
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "flameZ",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4285,
+     "p_over_adj": 0.4325
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ZywOo",
+     "market": "Maps 1-2 Kills",
+     "line": 35.5,
+     "side": "UNDER",
+     "p_over": 0.4308,
+     "p_over_adj": 0.4386
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "flameZ",
+     "market": "Maps 1-2 Kills",
+     "line": 30.5,
+     "side": "UNDER",
+     "p_over": 0.485,
+     "p_over_adj": 0.4919
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ZywOo",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.493,
+     "p_over_adj": 0.4967
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "ArtFr0st",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.6744,
+     "p_over_adj": 0.607
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Ax1Le",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.6525,
+     "p_over_adj": 0.5833
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xertioN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.3569,
+     "p_over_adj": 0.3519
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.375,
+     "p_over_adj": 0.3677
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.3796,
+     "p_over_adj": 0.375
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Spinx",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.3809,
+     "p_over_adj": 0.3742
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3909,
+     "p_over_adj": 0.3827
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xelex",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.3917,
+     "p_over_adj": 0.3841
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3919,
+     "p_over_adj": 0.3869
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "nafany",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.5988,
+     "p_over_adj": 0.546
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xertioN",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.57,
+     "p_over_adj": 0.5621
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Ax1Le",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "UNDER",
+     "p_over": 0.5676,
+     "p_over_adj": 0.5137
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Spinx",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.4514,
+     "p_over_adj": 0.4464
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "ArtFr0st",
+     "market": "Maps 1-2 HS",
+     "line": 7.5,
+     "side": "UNDER",
+     "p_over": 0.5412,
+     "p_over_adj": 0.4977
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "nafany",
+     "market": "Maps 1-2 Kills",
+     "line": 23,
+     "side": "UNDER",
+     "p_over": 0.529,
+     "p_over_adj": 0.462
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "BELCHONOKK",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.5131,
+     "p_over_adj": 0.4438
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xelex",
+     "market": "Maps 1-2 HS",
+     "line": 19,
+     "side": "UNDER",
+     "p_over": 0.4895,
+     "p_over_adj": 0.4823
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "BELCHONOKK",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5018,
+     "p_over_adj": 0.4482
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.2333,
+     "p_over_adj": 0.2627
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "krazy",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.7469,
+     "p_over_adj": 0.6874
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.2714,
+     "p_over_adj": 0.3073
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.2856,
+     "p_over_adj": 0.3089
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "kensizor",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2953,
+     "p_over_adj": 0.3335
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 HS",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3225,
+     "p_over_adj": 0.3461
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "npl",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.3509,
+     "p_over_adj": 0.39
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "Jayy2s",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.6464,
+     "p_over_adj": 0.58
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "krazy",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.6159,
+     "p_over_adj": 0.5259
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "story",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5986,
+     "p_over_adj": 0.5079
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "ewjerkz",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.4222,
+     "p_over_adj": 0.3573
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "MUTiRiS",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.5732,
+     "p_over_adj": 0.4947
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "Jayy2s",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.5672,
+     "p_over_adj": 0.4849
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "kensizor",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "UNDER",
+     "p_over": 0.4337,
+     "p_over_adj": 0.4688
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "ewjerkz",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4386,
+     "p_over_adj": 0.3527
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "esenthial",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "UNDER",
+     "p_over": 0.5357,
+     "p_over_adj": 0.5675
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "MUTiRiS",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "UNDER",
+     "p_over": 0.5317,
+     "p_over_adj": 0.4682
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "esenthial",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.4719,
+     "p_over_adj": 0.5103
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "npl",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "UNDER",
+     "p_over": 0.4753,
+     "p_over_adj": 0.51
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "story",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.4801,
+     "p_over_adj": 0.4193
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "shinnok",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "UNDER",
+     "p_over": 0.7326,
+     "p_over_adj": 0.7326
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Samed",
+     "market": "Maps 1-3 Kills",
+     "line": 50.5,
+     "side": "UNDER",
+     "p_over": 0.6983,
+     "p_over_adj": 0.6983
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Wolfen",
+     "market": "Maps 1-3 Kills",
+     "line": 42.5,
+     "side": "UNDER",
+     "p_over": 0.6858,
+     "p_over_adj": 0.6858
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Kicks",
+     "market": "Maps 1-3 Kills",
+     "line": 40.5,
+     "side": "UNDER",
+     "p_over": 0.6748,
+     "p_over_adj": 0.6748
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Vince",
+     "market": "Maps 1-3 Kills",
+     "line": 37.5,
+     "side": "UNDER",
+     "p_over": 0.3411,
+     "p_over_adj": 0.3411
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Serial",
+     "market": "Maps 1-3 Kills",
+     "line": 45.5,
+     "side": "UNDER",
+     "p_over": 0.6087,
+     "p_over_adj": 0.6087
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "MiniBoo",
+     "market": "Maps 1-3 Kills",
+     "line": 48.5,
+     "side": "UNDER",
+     "p_over": 0.5796,
+     "p_over_adj": 0.5796
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Veqaj",
+     "market": "Maps 1-3 Kills",
+     "line": 43.5,
+     "side": "UNDER",
+     "p_over": 0.5675,
+     "p_over_adj": 0.5675
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "starxo",
+     "market": "Maps 1-3 Kills",
+     "line": 40.5,
+     "side": "UNDER",
+     "p_over": 0.5363,
+     "p_over_adj": 0.5363
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "runneR",
+     "market": "Maps 1-3 Kills",
+     "line": 41.5,
+     "side": "UNDER",
+     "p_over": 0.5018,
+     "p_over_adj": 0.5018
+    }
+   ]
+  },
+  "under_core": {
+   "name": "Under shortlist (both models under, P(over) < 40%, line outside 20-25, PF L10 0.3-0.7, no Maps 1-3 kills)",
+   "n": 36,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3311,
+     "p_over_adj": 0.3311
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3784,
+     "p_over_adj": 0.3784
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.2679,
+     "p_over_adj": 0.2258
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.2924,
+     "p_over_adj": 0.2532
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3775,
+     "p_over_adj": 0.3395
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "TeSeS",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.3828,
+     "p_over_adj": 0.4123
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Kyousuke",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.3949,
+     "p_over_adj": 0.4269
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "fear",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3577,
+     "p_over_adj": 0.3064
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "blameF",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3724,
+     "p_over_adj": 0.3794
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "tabseN",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.3959,
+     "p_over_adj": 0.4058
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3057,
+     "p_over_adj": 0.3208
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.3517,
+     "p_over_adj": 0.3771
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2854,
+     "p_over_adj": 0.3431
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "UNDER",
+     "p_over": 0.3524,
+     "p_over_adj": 0.2768
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "huNter-",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3582,
+     "p_over_adj": 0.2974
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "zont1x",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3958,
+     "p_over_adj": 0.4358
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2945,
+     "p_over_adj": 0.3103
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "d1Ledez",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.344,
+     "p_over_adj": 0.2996
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.2766,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "try",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.3251,
+     "p_over_adj": 0.3423
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Xant3r",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.3887,
+     "p_over_adj": 0.33
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "syph0",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3931,
+     "p_over_adj": 0.3305
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.2654,
+     "p_over_adj": 0.2706
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.2826,
+     "p_over_adj": 0.2893
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ropz",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.3025,
+     "p_over_adj": 0.3098
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "stavn",
+     "market": "Maps 1-2 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.3642,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.3737,
+     "p_over_adj": 0.3792
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xertioN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.3569,
+     "p_over_adj": 0.3519
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.3796,
+     "p_over_adj": 0.375
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Spinx",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.3809,
+     "p_over_adj": 0.3742
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 Kills",
+     "line": 30,
+     "side": "UNDER",
+     "p_over": 0.3909,
+     "p_over_adj": 0.3827
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xelex",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.3917,
+     "p_over_adj": 0.3841
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.2856,
+     "p_over_adj": 0.3089
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "kensizor",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2953,
+     "p_over_adj": 0.3335
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 HS",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3225,
+     "p_over_adj": 0.3461
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "npl",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.3509,
+     "p_over_adj": 0.39
+    }
+   ]
+  },
+  "agree20": {
+   "name": "Both models agree, both lean >= 20 pts",
+   "n": 14,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "OVER",
+     "p_over": 0.7338,
+     "p_over_adj": 0.7338
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.7139,
+     "p_over_adj": 0.7139
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.701,
+     "p_over_adj": 0.701
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "OVER",
+     "p_over": 0.7062,
+     "p_over_adj": 0.7062
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.2679,
+     "p_over_adj": 0.2258
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.2924,
+     "p_over_adj": 0.2532
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.7054,
+     "p_over_adj": 0.7255
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.2766,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.2654,
+     "p_over_adj": 0.2706
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2708,
+     "p_over_adj": 0.2765
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.2826,
+     "p_over_adj": 0.2893
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.2333,
+     "p_over_adj": 0.2627
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "shinnok",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "OVER",
+     "p_over": 0.7326,
+     "p_over_adj": 0.7326
+    }
+   ]
+  },
+  "hs_side": {
+   "name": "Headshot legs, the model's side",
+   "n": 102,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "OVER",
+     "p_over": 0.7338,
+     "p_over_adj": 0.7338
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "dare",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.5658,
+     "p_over_adj": 0.5658
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "junior",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "OVER",
+     "p_over": 0.5526,
+     "p_over_adj": 0.5526
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "MarKE",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4919,
+     "p_over_adj": 0.4919
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "snav",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4945,
+     "p_over_adj": 0.4945
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "SLIGHT",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "OVER",
+     "p_over": 0.6786,
+     "p_over_adj": 0.6786
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.6402,
+     "p_over_adj": 0.6402
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Bwills",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3784,
+     "p_over_adj": 0.3784
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Sandman",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.4141,
+     "p_over_adj": 0.4141
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "djay",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.4142,
+     "p_over_adj": 0.4142
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Zucar",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5444,
+     "p_over_adj": 0.5444
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "sasha",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "OVER",
+     "p_over": 0.5337,
+     "p_over_adj": 0.5337
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "Cryptic",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.516,
+     "p_over_adj": 0.516
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "nicx",
+     "market": "Maps 1-2 HS",
+     "line": 18.5,
+     "side": "OVER",
+     "p_over": 0.6875,
+     "p_over_adj": 0.6875
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "Grizz",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.6457,
+     "p_over_adj": 0.6457
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "freshie",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.5936,
+     "p_over_adj": 0.5936
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+     "player": "ogwizard",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "OVER",
+     "p_over": 0.5315,
+     "p_over_adj": 0.5315
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Wicadia",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.2924,
+     "p_over_adj": 0.2532
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3775,
+     "p_over_adj": 0.3395
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "karrigan",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "UNDER",
+     "p_over": 0.3994,
+     "p_over_adj": 0.4203
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "woxic",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "OVER",
+     "p_over": 0.5911,
+     "p_over_adj": 0.5558
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "m0NESY",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.5691,
+     "p_over_adj": 0.5955
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Kyousuke",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "OVER",
+     "p_over": 0.5388,
+     "p_over_adj": 0.5657
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "TeSeS",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.4702,
+     "p_over_adj": 0.4943
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "Jimpphat",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.5252,
+     "p_over_adj": 0.4816
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "NiKo",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4894,
+     "p_over_adj": 0.5172
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "kyxsan",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "OVER",
+     "p_over": 0.5038,
+     "p_over_adj": 0.4618
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "gr1ks",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "OVER",
+     "p_over": 0.6894,
+     "p_over_adj": 0.6942
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "fear",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3577,
+     "p_over_adj": 0.3064
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "cairne",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.6327,
+     "p_over_adj": 0.5671
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "blameF",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.3724,
+     "p_over_adj": 0.3794
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "Jambo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.613,
+     "p_over_adj": 0.5545
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "faveN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.5836,
+     "p_over_adj": 0.5918
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "tabseN",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4225,
+     "p_over_adj": 0.4289
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "jackasmo",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4654,
+     "p_over_adj": 0.3958
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "mazay",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4755,
+     "p_over_adj": 0.4065
+    },
+    {
+     "match": "CS2 \u00b7 FNC vs BIG",
+     "player": "JDC",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5197,
+     "p_over_adj": 0.5286
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3057,
+     "p_over_adj": 0.3208
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "HeCkBNk",
+     "market": "Maps 1-2 HS",
+     "line": 20,
+     "side": "UNDER",
+     "p_over": 0.3512,
+     "p_over_adj": 0.3723
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "KusMe",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5631,
+     "p_over_adj": 0.5825
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "Lack1",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.468,
+     "p_over_adj": 0.488
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "finW",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5022,
+     "p_over_adj": 0.522
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "NertZ",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "OVER",
+     "p_over": 0.7158,
+     "p_over_adj": 0.6595
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "huNter-",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3582,
+     "p_over_adj": 0.2974
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "MATYS",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.3762,
+     "p_over_adj": 0.3114
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "zont1x",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3958,
+     "p_over_adj": 0.4358
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "tN1R",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.4218,
+     "p_over_adj": 0.4705
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.5762,
+     "p_over_adj": 0.5102
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "r1nkle",
+     "market": "Maps 1-2 HS",
+     "line": 9,
+     "side": "OVER",
+     "p_over": 0.5633,
+     "p_over_adj": 0.5106
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "magixx",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4661,
+     "p_over_adj": 0.51
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.4974,
+     "p_over_adj": 0.5398
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "donk",
+     "market": "Maps 1-2 HS",
+     "line": 22.5,
+     "side": "OVER",
+     "p_over": 0.5022,
+     "p_over_adj": 0.559
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2945,
+     "p_over_adj": 0.3103
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.7054,
+     "p_over_adj": 0.7255
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "d1Ledez",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.344,
+     "p_over_adj": 0.2996
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Magnojez",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.4357,
+     "p_over_adj": 0.3862
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "iM",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.4777,
+     "p_over_adj": 0.502
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "makazze",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.4778,
+     "p_over_adj": 0.5001
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Boombl4",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.482,
+     "p_over_adj": 0.4394
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "s1ren",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.5147,
+     "p_over_adj": 0.465
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "zorte",
+     "market": "Maps 1-2 HS",
+     "line": 9,
+     "side": "OVER",
+     "p_over": 0.5095,
+     "p_over_adj": 0.4695
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "w0nderful",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.5004,
+     "p_over_adj": 0.521
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 HS",
+     "line": 11,
+     "side": "UNDER",
+     "p_over": 0.2766,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "try",
+     "market": "Maps 1-2 HS",
+     "line": 9.5,
+     "side": "UNDER",
+     "p_over": 0.3251,
+     "p_over_adj": 0.3423
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "KaiR0N",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "OVER",
+     "p_over": 0.6328,
+     "p_over_adj": 0.5806
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "khaN",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "UNDER",
+     "p_over": 0.3921,
+     "p_over_adj": 0.3504
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "syph0",
+     "market": "Maps 1-2 HS",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.4318,
+     "p_over_adj": 0.3804
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Xant3r",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5681,
+     "p_over_adj": 0.5199
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "dumau",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "OVER",
+     "p_over": 0.5499,
+     "p_over_adj": 0.5729
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "Ksloks",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.4632,
+     "p_over_adj": 0.4892
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "robo",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "OVER",
+     "p_over": 0.5221,
+     "p_over_adj": 0.4731
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "latto",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.4977,
+     "p_over_adj": 0.5234
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.2654,
+     "p_over_adj": 0.2706
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ropz",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.3025,
+     "p_over_adj": 0.3098
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "xKacpersky",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.6636,
+     "p_over_adj": 0.5744
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "stavn",
+     "market": "Maps 1-2 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.3642,
+     "p_over_adj": 0.2955
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.3737,
+     "p_over_adj": 0.3792
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.5995,
+     "p_over_adj": 0.5062
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Adamb",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.5967,
+     "p_over_adj": 0.4999
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Krimbo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.5917,
+     "p_over_adj": 0.5063
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "flameZ",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4285,
+     "p_over_adj": 0.4325
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "ZywOo",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.493,
+     "p_over_adj": 0.4967
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xertioN",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.3569,
+     "p_over_adj": 0.3519
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "PR",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.3796,
+     "p_over_adj": 0.375
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "torzsi",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3919,
+     "p_over_adj": 0.3869
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "nafany",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "OVER",
+     "p_over": 0.5988,
+     "p_over_adj": 0.546
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Ax1Le",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "OVER",
+     "p_over": 0.5676,
+     "p_over_adj": 0.5137
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Spinx",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "UNDER",
+     "p_over": 0.4514,
+     "p_over_adj": 0.4464
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "ArtFr0st",
+     "market": "Maps 1-2 HS",
+     "line": 7.5,
+     "side": "OVER",
+     "p_over": 0.5412,
+     "p_over_adj": 0.4977
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "xelex",
+     "market": "Maps 1-2 HS",
+     "line": 19,
+     "side": "UNDER",
+     "p_over": 0.4895,
+     "p_over_adj": 0.4823
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "BELCHONOKK",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "OVER",
+     "p_over": 0.5018,
+     "p_over_adj": 0.4482
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "krazy",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.7469,
+     "p_over_adj": 0.6874
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.2856,
+     "p_over_adj": 0.3089
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 HS",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3225,
+     "p_over_adj": 0.3461
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "Jayy2s",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.6464,
+     "p_over_adj": 0.58
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "ewjerkz",
+     "market": "Maps 1-2 HS",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.4222,
+     "p_over_adj": 0.3573
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "kensizor",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "UNDER",
+     "p_over": 0.4337,
+     "p_over_adj": 0.4688
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "esenthial",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "OVER",
+     "p_over": 0.5357,
+     "p_over_adj": 0.5675
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "MUTiRiS",
+     "market": "Maps 1-2 HS",
+     "line": 12,
+     "side": "OVER",
+     "p_over": 0.5317,
+     "p_over_adj": 0.4682
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "npl",
+     "market": "Maps 1-2 HS",
+     "line": 19.5,
+     "side": "UNDER",
+     "p_over": 0.4753,
+     "p_over_adj": 0.51
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "story",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.4801,
+     "p_over_adj": 0.4193
+    }
+   ]
+  },
+  "l10_over": {
+   "name": "Over where the last-10 hit rate is 0.8+",
+   "n": 15,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.7139,
+     "p_over_adj": 0.7139
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "z0mb1e",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.701,
+     "p_over_adj": 0.701
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.5762,
+     "p_over_adj": 0.5102
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "OVER",
+     "p_over": 0.4613,
+     "p_over_adj": 0.3799
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "makazze",
+     "market": "Maps 1-2 HS",
+     "line": 15,
+     "side": "OVER",
+     "p_over": 0.4778,
+     "p_over_adj": 0.5001
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "khaN",
+     "market": "Maps 1-2 HS",
+     "line": 10,
+     "side": "OVER",
+     "p_over": 0.3921,
+     "p_over_adj": 0.3504
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "OVER",
+     "p_over": 0.6771,
+     "p_over_adj": 0.5663
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.5995,
+     "p_over_adj": 0.5062
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Krimbo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.5917,
+     "p_over_adj": 0.5063
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "ArtFr0st",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.6744,
+     "p_over_adj": 0.607
+    },
+    {
+     "match": "CS2 \u00b7 ONE vs MOUZ",
+     "player": "Ax1Le",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.6525,
+     "p_over_adj": 0.5833
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Samed",
+     "market": "Maps 1-3 Kills",
+     "line": 50.5,
+     "side": "OVER",
+     "p_over": 0.6983,
+     "p_over_adj": 0.6983
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "MiniBoo",
+     "market": "Maps 1-3 Kills",
+     "line": 48.5,
+     "side": "OVER",
+     "p_over": 0.5796,
+     "p_over_adj": 0.5796
+    },
+    {
+     "match": "VAL \u00b7 MDR vs CGN",
+     "player": "Veqaj",
+     "market": "Maps 1-3 Kills",
+     "line": 43.5,
+     "side": "OVER",
+     "p_over": 0.5675,
+     "p_over_adj": 0.5675
+    }
+   ]
+  },
+  "l10_hs_over": {
+   "name": "Headshot over where the model leans over and the last-10 hit rate is 0.8+",
+   "n": 4,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "HeavyGod",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.5762,
+     "p_over_adj": 0.5102
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "sjuush",
+     "market": "Maps 1-2 HS",
+     "line": 14,
+     "side": "OVER",
+     "p_over": 0.5995,
+     "p_over_adj": 0.5062
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "Krimbo",
+     "market": "Maps 1-2 HS",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.5917,
+     "p_over_adj": 0.5063
+    }
+   ]
+  },
+  "lean25_l10_over": {
+   "name": "Over where the model leans over 25+ pts, both models agree and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "top12": {
+   "name": "Daily top-12 shortlist (H8/H16 legs, all rules agree, lean 15+, scored on frozen cell rates, 2 per match)",
+   "n": 12,
+   "legs": [
+    {
+     "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+     "player": "fuzenko",
+     "market": "Maps 1-2 HS",
+     "line": 16.5,
+     "side": "OVER",
+     "p_over": 0.7015,
+     "p_over_adj": 0.7015,
+     "lean": 20.15,
+     "score": 90.77,
+     "rules": [
+      "agree10",
+      "agree20",
+      "hs_side",
+      "l10_hs_over",
+      "l10_over"
+     ]
+    },
+    {
+     "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+     "player": "Infinite",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "OVER",
+     "p_over": 0.7338,
+     "p_over_adj": 0.7338,
+     "lean": 23.38,
+     "score": 57.88,
+     "rules": [
+      "agree10",
+      "agree20",
+      "hs_side"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "b1t",
+     "market": "Maps 1-2 HS",
+     "line": 17.5,
+     "side": "OVER",
+     "p_over": 0.7054,
+     "p_over_adj": 0.7255,
+     "lean": 20.54,
+     "score": 55.04,
+     "rules": [
+      "agree10",
+      "agree20",
+      "hs_side"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "alex666",
+     "market": "Maps 1-2 Kills",
+     "line": 25,
+     "side": "UNDER",
+     "p_over": 0.2333,
+     "p_over_adj": 0.2627,
+     "lean": 26.67,
+     "score": 35.23,
+     "rules": [
+      "agree10",
+      "agree20"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 AUR vs FAL",
+     "player": "XANTARES",
+     "market": "Maps 1-2 Kills",
+     "line": 27,
+     "side": "UNDER",
+     "p_over": 0.2679,
+     "p_over_adj": 0.2258,
+     "lean": 23.21,
+     "score": 34.2,
+     "rules": [
+      "agree10",
+      "agree20",
+      "under_core"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "mezii",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.2826,
+     "p_over_adj": 0.2893,
+     "lean": 21.74,
+     "score": 32.73,
+     "rules": [
+      "agree10",
+      "agree20",
+      "under_core"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 NIP vs VIT",
+     "player": "apEX",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2708,
+     "p_over_adj": 0.2765,
+     "lean": 22.92,
+     "score": 31.48,
+     "rules": [
+      "agree10",
+      "agree20"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 G2 vs TS",
+     "player": "sh1ro",
+     "market": "Maps 1-2 Kills",
+     "line": 31,
+     "side": "UNDER",
+     "p_over": 0.2854,
+     "p_over_adj": 0.3431,
+     "lean": 21.46,
+     "score": 28.06,
+     "rules": [
+      "agree10",
+      "under_core"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 SAW vs B8",
+     "player": "s1zzi",
+     "market": "Maps 1-2 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.2856,
+     "p_over_adj": 0.3089,
+     "lean": 21.44,
+     "score": 27.42,
+     "rules": [
+      "agree10",
+      "hs_side",
+      "under_core"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 NAVI vs BB",
+     "player": "Aleksib",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2945,
+     "p_over_adj": 0.3103,
+     "lean": 20.55,
+     "score": 26.53,
+     "rules": [
+      "agree10",
+      "hs_side",
+      "under_core"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 NEMI vs LGC",
+     "player": "arT",
+     "market": "Maps 1-2 Kills",
+     "line": 24,
+     "side": "UNDER",
+     "p_over": 0.2872,
+     "p_over_adj": 0.3133,
+     "lean": 21.28,
+     "score": 25.45,
+     "rules": [
+      "agree10"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 FORZE.R vs DNT",
+     "player": "YumsaN",
+     "market": "Maps 1-2 HS",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.3057,
+     "p_over_adj": 0.3208,
+     "lean": 19.43,
+     "score": 25.41,
+     "rules": [
+      "agree10",
+      "hs_side",
+      "under_core"
+     ]
+    }
+   ]
+  }
+ },
+ "moba_rules": {
+  "moba_lean20": {
+   "name": "MOBA: model leans >= 20 pts, model's side",
+   "n": 3,
+   "legs": [
+    {
+     "match": "DOTA \u00b7 PARI vs 1W",
+     "player": "Noticed",
+     "market": "Maps 1-2 Kills",
+     "line": 10.5,
+     "side": "UNDER",
+     "p_over": 0.2807
+    },
+    {
+     "match": "DOTA \u00b7 PLAY vs Xtreme",
+     "player": "Xm",
+     "market": "Maps 1-2 Kills",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.2724
+    },
+    {
+     "match": "DOTA \u00b7 RISE vs HULIGANI",
+     "player": "Mirage`",
+     "market": "Maps 1-2 Kills",
+     "line": 12.5,
+     "side": "OVER",
+     "p_over": 0.7119
+    }
+   ]
+  }
+ },
+ "moba_frozen_utc": "2026-12-05T03:35:20+00:00",
+ "comparison": "every leg on the board (the base model's side)",
+ "late_matches": [
+  {
+   "match": "CS2 [NO MARKET] \u00b7 DTN vs VOCA",
+   "start_utc": "2026-12-05T03:00",
+   "minutes_before_freeze": 35
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 LAG vs REGAIN",
+   "start_utc": "2026-12-05T03:00",
+   "minutes_before_freeze": 35
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MARS vs OT",
+   "start_utc": "2026-12-05T03:00",
+   "minutes_before_freeze": 35
+  }
+ ]
+}
