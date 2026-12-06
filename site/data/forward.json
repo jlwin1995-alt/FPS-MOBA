@@ -1,54 +1,87 @@
 {
- "spec": 1,
+ "spec": "1.2",
  "breakeven": 0.5425,
- "pending": 4,
+ "pending": 1,
  "slates": [
   {
    "slate": "2026-12-04",
    "counted": false,
    "frozen_utc": "2026-12-04T05:32:07+00:00",
    "picks": [
-    4,
-    4
+    5,
+    6
    ],
    "lean6": [
     3,
     6
    ],
    "h18": [
-    6,
-    10
+    8,
+    12
    ],
    "all_legs": [
-    74,
-    145
+    97,
+    191
+   ]
+  },
+  {
+   "slate": "2026-12-05",
+   "counted": true,
+   "frozen_utc": "2026-12-05T03:51:03+00:00",
+   "picks": [
+    4,
+    6
+   ],
+   "lean6": [
+    3,
+    6
+   ],
+   "h18": [
+    5,
+    9
+   ],
+   "all_legs": [
+    152,
+    285
    ]
   }
  ],
  "total": {
   "picks": {
-   "hits": 0,
-   "n": 0,
-   "rate": null,
-   "ci95": null
+   "hits": 4,
+   "n": 6,
+   "rate": 0.667,
+   "ci95": [
+    0.3,
+    0.903
+   ]
   },
   "lean6": {
-   "hits": 0,
-   "n": 0,
-   "rate": null,
-   "ci95": null
+   "hits": 3,
+   "n": 6,
+   "rate": 0.5,
+   "ci95": [
+    0.188,
+    0.812
+   ]
   },
   "h18": {
-   "hits": 0,
-   "n": 0,
-   "rate": null,
-   "ci95": null
+   "hits": 5,
+   "n": 9,
+   "rate": 0.556,
+   "ci95": [
+    0.267,
+    0.811
+   ]
   },
   "all_legs": {
-   "hits": 0,
-   "n": 0,
-   "rate": null,
-   "ci95": null
+   "hits": 152,
+   "n": 285,
+   "rate": 0.533,
+   "ci95": [
+    0.475,
+    0.59
+   ]
   }
  }
 }

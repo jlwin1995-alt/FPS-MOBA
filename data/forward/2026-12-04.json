@@ -381,8 +381,8 @@
      14.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 1
    },
    {
     "key": [
@@ -403,8 +403,8 @@
      15.5
     ],
     "side": "OVER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 0
    },
    {
     "key": [
@@ -528,8 +528,8 @@
      29.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 1
    },
    {
     "key": [
@@ -627,13 +627,13 @@
      14.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 1
    }
   ],
   "all_legs": {
-   "hits": 74,
-   "n": 145
+   "hits": 97,
+   "n": 191
   }
  }
 }
