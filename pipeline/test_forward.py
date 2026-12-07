@@ -52,6 +52,13 @@ class Forward(unittest.TestCase):
         out = F.one_per_player(ranked)
         self.assertEqual([(c["player"], c["market"]) for c in out], [("a", "K"), ("b", "K")])
 
+    def test_slip_payouts(self):
+        self.assertEqual(F.slip([1, 1, 1, 0, 1, 0], 5, F.PAY[5]), (4, 5, 2))
+        self.assertEqual(F.slip([1, 1, 1, 1, 1, 0], 5, F.PAY[5]), (5, 5, 10))
+        self.assertEqual(F.slip([1, 1, 1, 0, 1, 0], 6, F.PAY[6]), (4, 6, 0.4))
+        self.assertEqual(F.slip([1, 1, None, 1, 1, 1], 5, F.PAY[5])[2], None)       # a pending leg leaves the payout open
+        self.assertEqual(F.slip([1, 1, "push", 1, 1], 5, F.PAY[5])[2], None)
+
     def test_freeze_never_rewrites_and_score_marks_results(self):
         fwd = f"{self.t}/fwd"
         now = datetime(2026, 12, 2, tzinfo=timezone.utc)

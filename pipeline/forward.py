@@ -169,9 +169,24 @@ def wilson(h, n, z=1.96):
     return [round(c - w, 3), round(c + w, 3)]
 
 
+V2_FROM = "2026-12-07"          # the 5-pick version (docs/forward-test-5pick.md) counts nights frozen and still unscored when it was declared: this one and later
+
+
+def slip(outcomes, k, pay):
+    """first k picks of a night -> (hits, graded, payout or None); the payout needs all k graded (a push or a pending leg leaves it open)"""
+    o = outcomes[:k]
+    g = [x for x in o if x in (0, 1)]
+    h = sum(g)
+    return h, len(g), (pay.get(h, 0) if len(g) == k and not any(x == "push" for x in o) else None)
+
+
+PAY = {5: {5: 10, 4: 2, 3: 0.4}, 6: {6: 25, 5: 2, 4: 0.4}}
+
+
 def tally(fwd=FWD):
     rows = []
     agg = {k: [0, 0] for k in ("picks", "lean6", "h18", "all_legs")}
+    agg5, pay5, pay6 = [0, 0], [], []
     pending = 0
     for f in sorted(glob.glob(f"{fwd}/20*.json")):
         r = json.load(open(f))
@@ -185,13 +200,26 @@ def tally(fwd=FWD):
             pending += sum(m["outcome"] is None for m in r["results"][k])
             if counted:
                 agg[k][0] += sum(g); agg[k][1] += len(g)
+        oc = [m["outcome"] for m in r["results"]["picks"]]
+        row["slip6"] = slip(oc, 6, PAY[6])
+        row["slip5"] = slip(oc, 5, PAY[5])
+        row["v2"] = counted and r["slate"] >= V2_FROM
+        if row["v2"]:
+            agg5[0] += row["slip5"][0]; agg5[1] += row["slip5"][1]
+            if row["slip5"][2] is not None:
+                pay5.append(row["slip5"][2])
+        if counted and row["slip6"][2] is not None:
+            pay6.append(row["slip6"][2])
         a = r["results"]["all_legs"]
         row["all_legs"] = [a["hits"], a["n"]]
         if counted:
             agg["all_legs"][0] += a["hits"]; agg["all_legs"][1] += a["n"]
         rows.append(row)
     out = dict(spec=SPEC, breakeven=0.5425, pending=pending, slates=rows,
-               total={k: dict(hits=v[0], n=v[1], rate=(round(v[0] / v[1], 3) if v[1] else None), ci95=wilson(*v)) for k, v in agg.items()})
+               total={k: dict(hits=v[0], n=v[1], rate=(round(v[0] / v[1], 3) if v[1] else None), ci95=wilson(*v)) for k, v in agg.items()},
+               v2_five_pick=dict(from_slate=V2_FROM, hits=agg5[0], n=agg5[1], rate=(round(agg5[0] / agg5[1], 3) if agg5[1] else None), ci95=wilson(*agg5),
+                                 slips=len(pay5), mean_payout=(round(sum(pay5) / len(pay5), 3) if pay5 else None)),
+               six_pick_slips=dict(slips=len(pay6), mean_payout=(round(sum(pay6) / len(pay6), 3) if pay6 else None)))
     os.makedirs("site/data", exist_ok=True)
     json.dump(out, open("site/data/forward.json", "w"), indent=1)
     return out
@@ -218,6 +246,8 @@ def main():
         for k, v in t["total"].items():
             print(f"  {k:9} {v['hits']}/{v['n']}" + (f" {100*v['rate']:.1f}% CI {v['ci95']}" if v["n"] else ""))
         print(f"  pending pick legs: {t['pending']}")
+        v = t["v2_five_pick"]
+        print(f"  5-pick version (from {v['from_slate']}): {v['hits']}/{v['n']}, {v['slips']} full slips, mean payout {v['mean_payout']}; 6-pick slips so far {t['six_pick_slips']['slips']}, mean payout {t['six_pick_slips']['mean_payout']}")
     if not (a.freeze or a.score or a.tally):
         ap.error("give --freeze, --score or --tally")
 
