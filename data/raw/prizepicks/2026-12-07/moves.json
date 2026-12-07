@@ -1,9 +1,9 @@
 {
- "captured_utc": "2026-12-07T05:33:31+00:00",
+ "captured_utc": "2026-12-07T06:33:05+00:00",
  "counts": {
-  "same": 138,
-  "moved": 38,
-  "off_board": 2,
+  "same": 134,
+  "moved": 41,
+  "off_board": 3,
   "ambiguous": 0
  },
  "legs": [
@@ -217,8 +217,8 @@
    "player": "MaSvAl",
    "market": "Maps 1-2 Kills",
    "frozen": 27.5,
-   "board": 27.5,
-   "status": "same",
+   "board": 28.0,
+   "status": "moved",
    "start": "2026-12-07T14:00:00+00:00"
   },
   {
@@ -541,8 +541,8 @@
    "player": "b1st",
    "market": "Maps 1-2 Kills",
    "frozen": 32,
-   "board": 32.0,
-   "status": "same",
+   "board": 32.5,
+   "status": "moved",
    "start": "2026-12-07T14:00:00+00:00"
   },
   {
@@ -1468,8 +1468,8 @@
    "player": "Pure",
    "market": "Maps 1-2 Kills",
    "frozen": 15.5,
-   "board": 15.5,
-   "status": "same",
+   "board": 15.0,
+   "status": "moved",
    "start": "2026-12-07T11:00:00+00:00"
   },
   {
@@ -1477,9 +1477,8 @@
    "player": "Whitemon",
    "market": "Maps 1-2 Kills",
    "frozen": 7,
-   "board": 7.0,
-   "status": "same",
-   "start": "2026-12-07T11:00:00+00:00"
+   "board": null,
+   "status": "off board"
   },
   {
    "match": "DOTA \u00b7 TY vs 1W",
