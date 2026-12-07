@@ -59,13 +59,46 @@ def override(log, items, now=None):
     return done
 
 
+def fill(log, items):
+    """Audited fill of legs this project could not settle itself (no stats at its source, a failed identity check) from the builder's settled file.
+    Only rows with no Actual are touched; a settled row is never changed here (that is `override`). items: [{match, player, market, actual, source, reason}]."""
+    idx = {(r.get("Match"), r.get("Player"), r.get("Market")): r for r in log}
+    done = []
+    for it in items:
+        r = idx.get((it["match"], it["player"], it["market"]))
+        if r is None or r.get("Actual") is not None:
+            continue
+        line, new = r.get("Line"), it["actual"]
+        r["Actual"] = new
+        r["Result"] = "PUSH" if new == line else ("OVER" if new > line else "UNDER")
+        r["Source"] = it["source"]
+        r["Note"] = f"filled from the builder's settled file: {it['reason']}"
+        done.append(dict(it, line=line))
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slate", required=True)
     ap.add_argument("--site", default="site")
     ap.add_argument("--results", default="data/results")
+    ap.add_argument("--fill", help="JSON file of audited fills ([{match, player, market, actual, source, reason}]) applied only to legs that have no result yet")
     ap.add_argument("--override", help="JSON file of audited overrides ([{match, player, market, actual, source, reason}]) applied to already-settled legs")
     a = ap.parse_args()
+    if a.fill:
+        import os
+        path = f"{a.site}/data/log/{a.slate}.json"
+        log = json.load(open(path))
+        done = fill(log["fps"] + log["moba"], json.load(open(a.fill)))
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(log, f, separators=(",", ":"), ensure_ascii=False)
+            f.write("\n")
+        os.makedirs(f"{a.results}/fills", exist_ok=True)
+        fp = f"{a.results}/fills/{a.slate}.json"
+        prev = json.load(open(fp)) if os.path.exists(fp) else []
+        json.dump(prev + done, open(fp, "w"), indent=1, ensure_ascii=False)
+        print(f"fills applied: {len(done)} of {len(json.load(open(a.fill)))} -> {fp}")
+        return
     if a.override:
         import os
         path = f"{a.site}/data/log/{a.slate}.json"

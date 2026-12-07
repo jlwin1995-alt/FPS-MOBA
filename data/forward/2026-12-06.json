@@ -342,5 +342,259 @@
    "side": "UNDER"
   }
  ],
- "all_legs": 230
+ "all_legs": 230,
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 MOUZ vs TS",
+     "donk",
+     "Maps 1-2 HS",
+     22
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 GS vs EF",
+     "Slaughter",
+     "Maps 1-3 Kills",
+     35.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Raxcal",
+     "Maps 1-3 Kills",
+     38.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "alvinboy",
+     "Maps 1-3 Kills",
+     41.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "marteen",
+     "Maps 1-3 Kills",
+     51.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NIP vs LGC",
+     "stavn",
+     "Maps 1-2 HS",
+     9
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "VAL \u00b7 GS vs EF",
+     "Slaughter",
+     "Maps 1-3 Kills",
+     35.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Raxcal",
+     "Maps 1-3 Kills",
+     38.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 GL vs ICxI",
+     "Yuma",
+     "Maps 1-2 Kills",
+     18.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "alvinboy",
+     "Maps 1-3 Kills",
+     41.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "marteen",
+     "Maps 1-3 Kills",
+     51.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 TR vs Froglings",
+     "zzq",
+     "Maps 1-2 Kills",
+     6
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "VAL \u00b7 GS vs EF",
+     "Slaughter",
+     "Maps 1-3 Kills",
+     35.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NS vs VARREL",
+     "Raxcal",
+     "Maps 1-3 Kills",
+     38.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "alvinboy",
+     "Maps 1-3 Kills",
+     41.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 GS vs EF",
+     "sociablee",
+     "Maps 1-3 Kills",
+     41.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NAVI vs AUR",
+     "Aleksib",
+     "Maps 1-2 HS",
+     10
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NIP vs LGC",
+     "stavn",
+     "Maps 1-2 HS",
+     9
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NIP vs LGC",
+     "try",
+     "Maps 1-2 HS",
+     9
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FNC vs BLG",
+     "marteen",
+     "Maps 1-3 Kills",
+     51.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 DEN vs SHIN",
+     "Gafolo",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MOUZ vs TS",
+     "donk",
+     "Maps 1-2 HS",
+     22
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ],
+  "all_legs": {
+   "hits": 122,
+   "n": 250
+  }
+ }
 }

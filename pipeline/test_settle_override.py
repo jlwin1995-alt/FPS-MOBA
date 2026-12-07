@@ -16,5 +16,17 @@ class Override(unittest.TestCase):
         self.assertEqual(done[0]["was"], 26)
 
 
+class Fill(unittest.TestCase):
+    def test_fills_only_unsettled_rows(self):
+        log = [dict(Match="CS2 · A vs B", Player="p", Market="Maps 1-2 Kills", Line=28.5, Actual=26, Result="UNDER", Source="bo3.gg", Note=None),
+               dict(Match="CS2 · A vs B", Player="q", Market="Maps 1-2 Kills", Line=20, Actual=None, Result=None, Source=None, Note="no stats")]
+        items = [dict(match="CS2 · A vs B", player="p", market="Maps 1-2 Kills", actual=29, source="HLTV", reason="r"),
+                 dict(match="CS2 · A vs B", player="q", market="Maps 1-2 Kills", actual=25, source="HLTV", reason="r")]
+        done = S.fill(log, items)
+        self.assertEqual([d["player"] for d in done], ["q"])
+        self.assertEqual((log[0]["Actual"], log[0]["Result"]), (26, "UNDER"))          # a settled leg is not touched
+        self.assertEqual((log[1]["Actual"], log[1]["Result"], log[1]["Source"]), (25, "OVER", "HLTV"))
+
+
 if __name__ == "__main__":
     unittest.main()

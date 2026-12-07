@@ -1,0 +1,209 @@
+[
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "HeCkBNk",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 20
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "HeCkBNk",
+  "market": "Maps 1-2 Kills",
+  "actual": 41,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 31.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "KusMe",
+  "market": "Maps 1-2 HS",
+  "actual": 34,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "KusMe",
+  "market": "Maps 1-2 Kills",
+  "actual": 56,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "Lack1",
+  "market": "Maps 1-2 HS",
+  "actual": 33,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "Lack1",
+  "market": "Maps 1-2 Kills",
+  "actual": 59,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "YumsaN",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "YumsaN",
+  "market": "Maps 1-2 Kills",
+  "actual": 43,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 32.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "finW",
+  "market": "Maps 1-2 HS",
+  "actual": 18,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · FORZE.R vs DNT",
+  "player": "finW",
+  "market": "Maps 1-2 Kills",
+  "actual": 39,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 29
+ },
+ {
+  "match": "DOTA · PLAY vs Xtreme",
+  "player": "Parker",
+  "market": "Maps 1-2 Kills",
+  "actual": 6,
+  "source": "OpenDota games 9120812418,9120942401",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 14.5
+ },
+ {
+  "match": "DOTA · TY vs Na`Vi",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 12,
+  "source": "OpenDota games 9121322976,9121486681",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 14.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "33",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 10.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Ari",
+  "market": "Maps 1-2 Kills",
+  "actual": 9,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 7
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Pure",
+  "market": "Maps 1-2 Kills",
+  "actual": 11,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Whitemon",
+  "market": "Maps 1-2 Kills",
+  "actual": 8,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 6.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "bzm",
+  "market": "Maps 1-2 Kills",
+  "actual": 9,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 13.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "9Class",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 8.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Dukalis",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 6.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "No[o]ne",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Noticed",
+  "market": "Maps 1-2 Kills",
+  "actual": 5,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 10.5
+ },
+ {
+  "match": "DOTA · PARI vs 1W",
+  "player": "Satanic",
+  "market": "Maps 1-2 Kills",
+  "actual": 19,
+  "source": "OpenDota games 9121895344,9122066577",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 20.5
+ },
+ {
+  "match": "DOTA · YeS vs CH",
+  "player": "Vazya",
+  "market": "Maps 1-2 Kills",
+  "actual": 8,
+  "source": "OpenDota games 9121896770,9122056021",
+  "reason": "builder's settled_2026-12-05_v2.psv (HLTV / OpenDota); this project's sources could not settle the leg",
+  "line": 11
+ }
+]

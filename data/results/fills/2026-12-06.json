@@ -1,0 +1,416 @@
+[
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "Gafolo",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 12
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "Gafolo",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "abizz",
+  "market": "Maps 1-2 HS",
+  "actual": 7,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "abizz",
+  "market": "Maps 1-2 Kills",
+  "actual": 17,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "doc",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 17
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "doc",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 32.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "ivz",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "ivz",
+  "market": "Maps 1-2 Kills",
+  "actual": 15,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "koala",
+  "market": "Maps 1-2 HS",
+  "actual": 9,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "koala",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 31
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "maxxkor",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "naz",
+  "market": "Maps 1-2 HS",
+  "actual": 19,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 16
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "naz",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 25
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "rdnzao",
+  "market": "Maps 1-2 HS",
+  "actual": 23,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "rdnzao",
+  "market": "Maps 1-2 Kills",
+  "actual": 33,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 28
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · DEN vs SHIN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 Kills",
+  "actual": 21,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "Omichella",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "Omichella",
+  "market": "Maps 1-2 Kills",
+  "actual": 22,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 27
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "SkulL",
+  "market": "Maps 1-2 HS",
+  "actual": 7,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "SkulL",
+  "market": "Maps 1-2 Kills",
+  "actual": 19,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "Sliimey",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 19.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "Sliimey",
+  "market": "Maps 1-2 Kills",
+  "actual": 40,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 35.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "apocdud",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "chelleos",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 11.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "chelleos",
+  "market": "Maps 1-2 Kills",
+  "actual": 16,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 31.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "foggers",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "foggers",
+  "market": "Maps 1-2 Kills",
+  "actual": 28,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "rekonz",
+  "market": "Maps 1-2 HS",
+  "actual": 16,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "rekonz",
+  "market": "Maps 1-2 Kills",
+  "actual": 31,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "tucks",
+  "market": "Maps 1-2 HS",
+  "actual": 14,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "tucks",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "vvision",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · RSTR vs GZ",
+  "player": "vvision",
+  "market": "Maps 1-2 Kills",
+  "actual": 33,
+  "source": "HLTV map-stats",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 28.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "Cloud",
+  "market": "Maps 1-3 Kills",
+  "actual": 33,
+  "source": "vlr.gg maps 10+11+12 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 40.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "Knight",
+  "market": "Maps 1-3 Kills",
+  "actual": 43,
+  "source": "vlr.gg maps 6+12+25 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 42.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "Minny",
+  "market": "Maps 1-3 Kills",
+  "actual": 42,
+  "source": "vlr.gg maps 7+18+17 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 45.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "Smoggy",
+  "market": "Maps 1-3 Kills",
+  "actual": 49,
+  "source": "vlr.gg maps 15+17+17 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 41.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "alvinboy",
+  "market": "Maps 1-3 Kills",
+  "actual": 56,
+  "source": "vlr.gg maps 18+11+27 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 41.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "kajak",
+  "market": "Maps 1-3 Kills",
+  "actual": 43,
+  "source": "vlr.gg maps 9+17+17 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 47.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "marteen",
+  "market": "Maps 1-3 Kills",
+  "actual": 46,
+  "source": "vlr.gg maps 9+22+15 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 51.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "nephh",
+  "market": "Maps 1-3 Kills",
+  "actual": 46,
+  "source": "vlr.gg maps 17+18+11 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 40.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "valyn",
+  "market": "Maps 1-3 Kills",
+  "actual": 39,
+  "source": "vlr.gg maps 9+20+10 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 42.5
+ },
+ {
+  "match": "VAL · FNC vs BLG",
+  "player": "whz",
+  "market": "Maps 1-3 Kills",
+  "actual": 55,
+  "source": "vlr.gg maps 22+11+22 (kills-only page; all-tab and K~D identities)",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 50.5
+ },
+ {
+  "match": "DOTA · Liquid vs TY",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "OpenDota games 9123503686,9123697088",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 13.5
+ },
+ {
+  "match": "DOTA · PLAY vs Nem",
+  "player": "Parker",
+  "market": "Maps 1-2 Kills",
+  "actual": 26,
+  "source": "OpenDota games 9123503590,9123640154",
+  "reason": "builder's settled_2026-12-06.psv (HLTV / vlr.gg / OpenDota); this project's sources could not settle the leg",
+  "line": 15.5
+ }
+]

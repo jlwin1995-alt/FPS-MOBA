@@ -581,13 +581,13 @@
      10.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "OVER",
+    "outcome": 0
    }
   ],
   "all_legs": {
-   "hits": 152,
-   "n": 285
+   "hits": 161,
+   "n": 307
   }
  }
 }

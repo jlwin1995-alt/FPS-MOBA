@@ -41,7 +41,7 @@ def same_player(a, b):
 
 
 # PrizePicks / bo3.gg spellings that do not normalise to the same handle (PrizePicks name -> bo3 nickname), both through norm()
-ALIASES = {"techno": "techno4k", "jresy": "weirdaimm", "1ndra": "indra"}      # board handle -> the handle bo3.gg / vlr.gg use
+ALIASES = {"techno": "techno4k", "jresy": "weirdaimm", "1ndra": "indra", "alvinboy": "alvin", "kajak": "kaajak", "whz": "whzy"}      # board handle -> the handle bo3.gg / vlr.gg use
 
 
 def handle_keys(name):
