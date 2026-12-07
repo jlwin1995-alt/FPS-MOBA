@@ -1,0 +1,1231 @@
+slate|hltv_match_id|mapstatsid|map_number|map|team|opponent|player|rounds|first_kills|first_deaths|fk_matrix|awp_kills|kills|matches_stored_capture
+2026-12-02|2400756|245393|1|Cache|Falcons|100 Thieves|NiKo|17|1|1|1|0|22|yes
+2026-12-02|2400756|245393|1|Cache|Falcons|100 Thieves|m0NESY|17|5|0|5|11|22|yes
+2026-12-02|2400756|245393|1|Cache|Falcons|100 Thieves|kyousuke|17|0|1|0|0|10|yes
+2026-12-02|2400756|245393|1|Cache|Falcons|100 Thieves|TeSeS|17|1|3|1|0|7|yes
+2026-12-02|2400756|245393|1|Cache|Falcons|100 Thieves|karrigan|17|1|4|1|0|12|yes
+2026-12-02|2400756|245393|1|Cache|100 Thieves|Falcons|rain|17|3|2|3|0|10|yes
+2026-12-02|2400756|245393|1|Cache|100 Thieves|Falcons|poiii|17|3|3|3|0|10|yes
+2026-12-02|2400756|245393|1|Cache|100 Thieves|Falcons|sirah|17|2|0|2|0|12|yes
+2026-12-02|2400756|245393|1|Cache|100 Thieves|Falcons|device|17|1|0|1|3|8|yes
+2026-12-02|2400756|245393|1|Cache|100 Thieves|Falcons|Gizmy|17|0|3|0|0|5|yes
+2026-12-02|2400756|245397|2|Mirage|Falcons|100 Thieves|m0NESY|24|2|0|2|6|19|yes
+2026-12-02|2400756|245397|2|Mirage|Falcons|100 Thieves|kyousuke|24|3|2|3|1|21|yes
+2026-12-02|2400756|245397|2|Mirage|Falcons|100 Thieves|NiKo|24|4|4|4|0|19|yes
+2026-12-02|2400756|245397|2|Mirage|Falcons|100 Thieves|TeSeS|24|1|3|1|0|11|yes
+2026-12-02|2400756|245397|2|Mirage|Falcons|100 Thieves|karrigan|24|1|4|1|0|10|yes
+2026-12-02|2400756|245397|2|Mirage|100 Thieves|Falcons|rain|24|4|2|4|0|16|yes
+2026-12-02|2400756|245397|2|Mirage|100 Thieves|Falcons|poiii|24|0|0|0|0|22|yes
+2026-12-02|2400756|245397|2|Mirage|100 Thieves|Falcons|device|24|2|2|2|6|15|yes
+2026-12-02|2400756|245397|2|Mirage|100 Thieves|Falcons|Gizmy|24|3|5|3|0|17|yes
+2026-12-02|2400756|245397|2|Mirage|100 Thieves|Falcons|sirah|24|4|2|4|0|15|yes
+2026-12-02|2400756|245404|3|Nuke|Falcons|100 Thieves|kyousuke|19|3|0|3|0|22|
+2026-12-02|2400756|245404|3|Nuke|Falcons|100 Thieves|m0NESY|19|5|1|5|10|17|
+2026-12-02|2400756|245404|3|Nuke|Falcons|100 Thieves|TeSeS|19|1|1|1|0|12|
+2026-12-02|2400756|245404|3|Nuke|Falcons|100 Thieves|NiKo|19|2|1|2|0|10|
+2026-12-02|2400756|245404|3|Nuke|Falcons|100 Thieves|karrigan|19|2|3|2|0|12|
+2026-12-02|2400756|245404|3|Nuke|100 Thieves|Falcons|poiii|19|1|1|1|0|13|
+2026-12-02|2400756|245404|3|Nuke|100 Thieves|Falcons|sirah|19|2|1|2|0|12|
+2026-12-02|2400756|245404|3|Nuke|100 Thieves|Falcons|Gizmy|19|0|2|0|2|9|
+2026-12-02|2400756|245404|3|Nuke|100 Thieves|Falcons|device|19|2|8|2|2|5|
+2026-12-02|2400756|245404|3|Nuke|100 Thieves|Falcons|rain|19|1|1|1|0|7|
+2026-12-02|2400757|245394|1|Inferno|BETBOOM|Nemiga|zorte|19|2|1|2|6|20|yes
+2026-12-02|2400757|245394|1|Inferno|BETBOOM|Nemiga|S1ren|19|1|1|1|0|12|yes
+2026-12-02|2400757|245394|1|Inferno|BETBOOM|Nemiga|Boombl4|19|1|5|1|0|12|yes
+2026-12-02|2400757|245394|1|Inferno|BETBOOM|Nemiga|Magnojez|19|4|2|4|0|15|yes
+2026-12-02|2400757|245394|1|Inferno|BETBOOM|Nemiga|d1Ledez|19|2|0|2|0|8|yes
+2026-12-02|2400757|245394|1|Inferno|Nemiga|BETBOOM|robo|19|2|2|2|1|18|yes
+2026-12-02|2400757|245394|1|Inferno|Nemiga|BETBOOM|Xant3r|19|4|1|4|0|15|yes
+2026-12-02|2400757|245394|1|Inferno|Nemiga|BETBOOM|syph0|19|1|1|1|0|13|yes
+2026-12-02|2400757|245394|1|Inferno|Nemiga|BETBOOM|khaN|19|0|2|0|3|9|yes
+2026-12-02|2400757|245394|1|Inferno|Nemiga|BETBOOM|KaiR0N-|19|2|4|2|0|8|yes
+2026-12-02|2400757|245398|2|Nuke|BETBOOM|Nemiga|zorte|18|2|1|2|1|9|yes
+2026-12-02|2400757|245398|2|Nuke|BETBOOM|Nemiga|Magnojez|18|3|5|3|0|10|yes
+2026-12-02|2400757|245398|2|Nuke|BETBOOM|Nemiga|S1ren|18|1|1|1|0|7|yes
+2026-12-02|2400757|245398|2|Nuke|BETBOOM|Nemiga|Boombl4|18|1|2|1|0|10|yes
+2026-12-02|2400757|245398|2|Nuke|BETBOOM|Nemiga|d1Ledez|18|1|1|1|0|7|yes
+2026-12-02|2400757|245398|2|Nuke|Nemiga|BETBOOM|syph0|18|3|0|3|0|19|yes
+2026-12-02|2400757|245398|2|Nuke|Nemiga|BETBOOM|khaN|18|4|1|4|7|16|yes
+2026-12-02|2400757|245398|2|Nuke|Nemiga|BETBOOM|robo|18|1|1|1|0|13|yes
+2026-12-02|2400757|245398|2|Nuke|Nemiga|BETBOOM|KaiR0N-|18|1|3|1|0|15|yes
+2026-12-02|2400757|245398|2|Nuke|Nemiga|BETBOOM|Xant3r|18|0|3|0|0|7|yes
+2026-12-02|2400757|245403|3|Dust2|BETBOOM|Nemiga|Boombl4|21|4|5|4|0|20|
+2026-12-02|2400757|245403|3|Dust2|BETBOOM|Nemiga|d1Ledez|21|0|3|0|0|17|
+2026-12-02|2400757|245403|3|Dust2|BETBOOM|Nemiga|S1ren|21|0|1|0|0|11|
+2026-12-02|2400757|245403|3|Dust2|BETBOOM|Nemiga|Magnojez|21|0|4|0|0|9|
+2026-12-02|2400757|245403|3|Dust2|BETBOOM|Nemiga|zorte|21|1|2|1|5|7|
+2026-12-02|2400757|245403|3|Dust2|Nemiga|BETBOOM|Xant3r|21|3|0|3|0|23|
+2026-12-02|2400757|245403|3|Dust2|Nemiga|BETBOOM|syph0|21|4|1|4|0|16|
+2026-12-02|2400757|245403|3|Dust2|Nemiga|BETBOOM|robo|21|2|2|2|0|15|
+2026-12-02|2400757|245403|3|Dust2|Nemiga|BETBOOM|khaN|21|3|0|3|14|17|
+2026-12-02|2400757|245403|3|Dust2|Nemiga|BETBOOM|KaiR0N-|21|3|3|3|0|15|
+2026-12-02|2400758|245405|1|Ancient|Spirit|Astralis|tN1R|17|5|0|5|0|20|yes
+2026-12-02|2400758|245405|1|Ancient|Spirit|Astralis|zont1x|17|1|0|1|0|16|yes
+2026-12-02|2400758|245405|1|Ancient|Spirit|Astralis|donk|17|3|1|3|0|13|yes
+2026-12-02|2400758|245405|1|Ancient|Spirit|Astralis|sh1ro|17|1|1|1|7|12|yes
+2026-12-02|2400758|245405|1|Ancient|Spirit|Astralis|magixx|17|3|2|3|0|14|yes
+2026-12-02|2400758|245405|1|Ancient|Astralis|Spirit|Staehr|17|1|4|1|1|11|yes
+2026-12-02|2400758|245405|1|Ancient|Astralis|Spirit|siuhy|17|1|5|1|0|9|yes
+2026-12-02|2400758|245405|1|Ancient|Astralis|Spirit|Anlelele|17|0|0|0|0|7|yes
+2026-12-02|2400758|245405|1|Ancient|Astralis|Spirit|phzy|17|2|2|2|2|9|yes
+2026-12-02|2400758|245405|1|Ancient|Astralis|Spirit|ryu|17|0|2|0|0|7|yes
+2026-12-02|2400758|245408|2|Mirage|Spirit|Astralis|zont1x|24|1|1|1|0|15|yes
+2026-12-02|2400758|245408|2|Mirage|Spirit|Astralis|donk|24|5|3|5|0|19|yes
+2026-12-02|2400758|245408|2|Mirage|Spirit|Astralis|tN1R|24|3|6|3|0|17|yes
+2026-12-02|2400758|245408|2|Mirage|Spirit|Astralis|sh1ro|24|2|0|2|6|16|yes
+2026-12-02|2400758|245408|2|Mirage|Spirit|Astralis|magixx|24|0|3|0|0|12|yes
+2026-12-02|2400758|245408|2|Mirage|Astralis|Spirit|phzy|24|3|4|3|7|22|yes
+2026-12-02|2400758|245408|2|Mirage|Astralis|Spirit|Anlelele|24|2|0|2|0|18|yes
+2026-12-02|2400758|245408|2|Mirage|Astralis|Spirit|ryu|24|2|0|2|0|16|yes
+2026-12-02|2400758|245408|2|Mirage|Astralis|Spirit|Staehr|24|4|3|4|1|15|yes
+2026-12-02|2400758|245408|2|Mirage|Astralis|Spirit|siuhy|24|2|4|2|0|11|yes
+2026-12-02|2400759|245406|1|Ancient|MOUZ|FUT|Spinx|18|5|1|5|0|21|yes
+2026-12-02|2400759|245406|1|Ancient|MOUZ|FUT|xertioN|18|4|0|4|1|12|yes
+2026-12-02|2400759|245406|1|Ancient|MOUZ|FUT|xelex|18|2|2|2|0|8|yes
+2026-12-02|2400759|245406|1|Ancient|MOUZ|FUT|torzsi|18|1|1|1|2|9|yes
+2026-12-02|2400759|245406|1|Ancient|MOUZ|FUT|PR|18|0|2|0|0|8|yes
+2026-12-02|2400759|245406|1|Ancient|FUT|MOUZ|dem0n|18|1|2|1|0|19|yes
+2026-12-02|2400759|245406|1|Ancient|FUT|MOUZ|Krabeni|18|0|1|0|0|18|yes
+2026-12-02|2400759|245406|1|Ancient|FUT|MOUZ|SunPayus|18|2|1|2|7|14|yes
+2026-12-02|2400759|245406|1|Ancient|FUT|MOUZ|dziugss|18|0|2|0|0|10|yes
+2026-12-02|2400759|245406|1|Ancient|FUT|MOUZ|xfl0ud|18|3|6|3|0|7|yes
+2026-12-02|2400759|245407|2|Mirage|MOUZ|FUT|xelex|22|3|3|3|0|18|yes
+2026-12-02|2400759|245407|2|Mirage|MOUZ|FUT|Spinx|22|0|2|0|0|14|yes
+2026-12-02|2400759|245407|2|Mirage|MOUZ|FUT|torzsi|22|3|3|3|12|18|yes
+2026-12-02|2400759|245407|2|Mirage|MOUZ|FUT|xertioN|22|2|4|2|0|13|yes
+2026-12-02|2400759|245407|2|Mirage|MOUZ|FUT|PR|22|1|1|1|0|8|yes
+2026-12-02|2400759|245407|2|Mirage|FUT|MOUZ|xfl0ud|22|1|1|1|0|20|yes
+2026-12-02|2400759|245407|2|Mirage|FUT|MOUZ|Krabeni|22|4|3|4|0|18|yes
+2026-12-02|2400759|245407|2|Mirage|FUT|MOUZ|dziugss|22|4|3|4|0|15|yes
+2026-12-02|2400759|245407|2|Mirage|FUT|MOUZ|dem0n|22|2|1|2|0|15|yes
+2026-12-02|2400759|245407|2|Mirage|FUT|MOUZ|SunPayus|22|2|1|2|6|8|yes
+2026-12-02|2400760|245410|1|Mirage|Vitality|G2|flameZ|18|4|6|4|0|16|yes
+2026-12-02|2400760|245410|1|Mirage|Vitality|G2|ZywOo|18|3|0|3|10|17|yes
+2026-12-02|2400760|245410|1|Mirage|Vitality|G2|apEX|18|3|0|3|0|15|yes
+2026-12-02|2400760|245410|1|Mirage|Vitality|G2|ropz|18|0|1|0|0|15|yes
+2026-12-02|2400760|245410|1|Mirage|Vitality|G2|mezii|18|0|1|0|0|7|yes
+2026-12-02|2400760|245410|1|Mirage|G2|Vitality|HeavyGod|18|4|2|4|0|9|yes
+2026-12-02|2400760|245410|1|Mirage|G2|Vitality|huNter-|18|0|1|0|0|9|yes
+2026-12-02|2400760|245410|1|Mirage|G2|Vitality|NertZ|18|1|6|1|0|12|yes
+2026-12-02|2400760|245410|1|Mirage|G2|Vitality|r1nkle|18|1|0|1|1|8|yes
+2026-12-02|2400760|245410|1|Mirage|G2|Vitality|MATYS|18|2|1|2|0|7|yes
+2026-12-02|2400760|245414|2|Dust2|Vitality|G2|ropz|20|3|0|3|0|13|yes
+2026-12-02|2400760|245414|2|Dust2|Vitality|G2|flameZ|20|1|1|1|0|12|yes
+2026-12-02|2400760|245414|2|Dust2|Vitality|G2|ZywOo|20|4|1|4|8|11|yes
+2026-12-02|2400760|245414|2|Dust2|Vitality|G2|mezii|20|0|3|0|0|8|yes
+2026-12-02|2400760|245414|2|Dust2|Vitality|G2|apEX|20|1|6|1|0|8|yes
+2026-12-02|2400760|245414|2|Dust2|G2|Vitality|huNter-|20|4|1|4|0|20|yes
+2026-12-02|2400760|245414|2|Dust2|G2|Vitality|HeavyGod|20|1|3|1|0|17|yes
+2026-12-02|2400760|245414|2|Dust2|G2|Vitality|NertZ|20|2|1|2|1|16|yes
+2026-12-02|2400760|245414|2|Dust2|G2|Vitality|MATYS|20|0|0|0|0|13|yes
+2026-12-02|2400760|245414|2|Dust2|G2|Vitality|r1nkle|20|4|4|4|8|13|yes
+2026-12-02|2400760|245420|3|Inferno|Vitality|G2|ropz|24|2|0|2|0|20|
+2026-12-02|2400760|245420|3|Inferno|Vitality|G2|ZywOo|24|4|1|4|5|25|
+2026-12-02|2400760|245420|3|Inferno|Vitality|G2|apEX|24|2|2|2|0|11|
+2026-12-02|2400760|245420|3|Inferno|Vitality|G2|flameZ|24|4|2|4|0|10|
+2026-12-02|2400760|245420|3|Inferno|Vitality|G2|mezii|24|2|5|2|0|9|
+2026-12-02|2400760|245420|3|Inferno|G2|Vitality|MATYS|24|1|3|1|0|20|
+2026-12-02|2400760|245420|3|Inferno|G2|Vitality|r1nkle|24|4|1|4|7|19|
+2026-12-02|2400760|245420|3|Inferno|G2|Vitality|HeavyGod|24|0|1|0|0|15|
+2026-12-02|2400760|245420|3|Inferno|G2|Vitality|huNter-|24|1|5|1|0|15|
+2026-12-02|2400760|245420|3|Inferno|G2|Vitality|NertZ|24|3|4|3|0|13|
+2026-12-02|2400761|245411|1|Ancient|Legacy|Natus Vincere|ksloks|29|1|4|1|0|22|yes
+2026-12-02|2400761|245411|1|Ancient|Legacy|Natus Vincere|try|29|3|1|3|5|12|yes
+2026-12-02|2400761|245411|1|Ancient|Legacy|Natus Vincere|dumau|29|2|3|2|0|20|yes
+2026-12-02|2400761|245411|1|Ancient|Legacy|Natus Vincere|latto|29|1|4|1|0|18|yes
+2026-12-02|2400761|245411|1|Ancient|Legacy|Natus Vincere|arT|29|4|6|4|0|17|yes
+2026-12-02|2400761|245411|1|Ancient|Natus Vincere|Legacy|b1t|29|6|1|6|0|30|yes
+2026-12-02|2400761|245411|1|Ancient|Natus Vincere|Legacy|w0nderful|29|4|1|4|11|24|yes
+2026-12-02|2400761|245411|1|Ancient|Natus Vincere|Legacy|makazze|29|4|2|4|0|24|yes
+2026-12-02|2400761|245411|1|Ancient|Natus Vincere|Legacy|Aleksib|29|1|5|1|0|21|yes
+2026-12-02|2400761|245411|1|Ancient|Natus Vincere|Legacy|iM|29|3|2|3|0|12|yes
+2026-12-02|2400761|245415|2|Mirage|Legacy|Natus Vincere|latto|15|1|1|1|0|10|yes
+2026-12-02|2400761|245415|2|Mirage|Legacy|Natus Vincere|arT|15|2|3|2|0|9|yes
+2026-12-02|2400761|245415|2|Mirage|Legacy|Natus Vincere|dumau|15|1|3|1|0|8|yes
+2026-12-02|2400761|245415|2|Mirage|Legacy|Natus Vincere|ksloks|15|0|4|0|0|3|yes
+2026-12-02|2400761|245415|2|Mirage|Legacy|Natus Vincere|try|15|0|0|0|1|5|yes
+2026-12-02|2400761|245415|2|Mirage|Natus Vincere|Legacy|makazze|15|2|0|2|0|15|yes
+2026-12-02|2400761|245415|2|Mirage|Natus Vincere|Legacy|w0nderful|15|2|1|2|8|15|yes
+2026-12-02|2400761|245415|2|Mirage|Natus Vincere|Legacy|iM|15|4|1|4|0|17|yes
+2026-12-02|2400761|245415|2|Mirage|Natus Vincere|Legacy|b1t|15|2|2|2|0|12|yes
+2026-12-02|2400761|245415|2|Mirage|Natus Vincere|Legacy|Aleksib|15|1|0|1|0|6|yes
+2026-12-02|2400762|245429|1|Ancient|FURIA|Ninjas in Pyjamas|KSCERATO|24|1|3|1|2|23|yes
+2026-12-02|2400762|245429|1|Ancient|FURIA|Ninjas in Pyjamas|molodoy|24|0|3|0|11|24|yes
+2026-12-02|2400762|245429|1|Ancient|FURIA|Ninjas in Pyjamas|YEKINDAR|24|5|4|5|1|13|yes
+2026-12-02|2400762|245429|1|Ancient|FURIA|Ninjas in Pyjamas|FalleN|24|1|2|1|0|11|yes
+2026-12-02|2400762|245429|1|Ancient|FURIA|Ninjas in Pyjamas|yuurih|24|2|3|2|0|6|yes
+2026-12-02|2400762|245429|1|Ancient|Ninjas in Pyjamas|FURIA|stavn|24|5|1|5|15|19|yes
+2026-12-02|2400762|245429|1|Ancient|Ninjas in Pyjamas|FURIA|sjuush|24|2|3|2|0|17|yes
+2026-12-02|2400762|245429|1|Ancient|Ninjas in Pyjamas|FURIA|xKacpersky|24|5|4|5|0|14|yes
+2026-12-02|2400762|245429|1|Ancient|Ninjas in Pyjamas|FURIA|adamb|24|0|1|0|0|13|yes
+2026-12-02|2400762|245429|1|Ancient|Ninjas in Pyjamas|FURIA|Krimbo|24|3|0|3|0|14|yes
+2026-12-02|2400762|245433|2|Inferno|FURIA|Ninjas in Pyjamas|molodoy|24|5|3|5|13|23|yes
+2026-12-02|2400762|245433|2|Inferno|FURIA|Ninjas in Pyjamas|YEKINDAR|24|4|4|4|0|22|yes
+2026-12-02|2400762|245433|2|Inferno|FURIA|Ninjas in Pyjamas|KSCERATO|24|0|1|0|0|14|yes
+2026-12-02|2400762|245433|2|Inferno|FURIA|Ninjas in Pyjamas|FalleN|24|2|1|2|1|15|yes
+2026-12-02|2400762|245433|2|Inferno|FURIA|Ninjas in Pyjamas|yuurih|24|1|3|1|0|9|yes
+2026-12-02|2400762|245433|2|Inferno|Ninjas in Pyjamas|FURIA|stavn|24|3|1|3|9|20|yes
+2026-12-02|2400762|245433|2|Inferno|Ninjas in Pyjamas|FURIA|sjuush|24|3|2|3|0|18|yes
+2026-12-02|2400762|245433|2|Inferno|Ninjas in Pyjamas|FURIA|xKacpersky|24|4|5|4|0|15|yes
+2026-12-02|2400762|245433|2|Inferno|Ninjas in Pyjamas|FURIA|adamb|24|1|2|1|1|9|yes
+2026-12-02|2400762|245433|2|Inferno|Ninjas in Pyjamas|FURIA|Krimbo|24|1|2|1|0|10|yes
+2026-12-02|2400763|245423|1|Cache|Aurora|1win|Jimpphat|36|2|1|2|0|23|yes
+2026-12-02|2400763|245423|1|Cache|Aurora|1win|XANTARES|36|8|6|8|0|25|yes
+2026-12-02|2400763|245423|1|Cache|Aurora|1win|Wicadia|36|1|3|1|1|26|yes
+2026-12-02|2400763|245423|1|Cache|Aurora|1win|kyxsan|36|2|8|2|0|20|yes
+2026-12-02|2400763|245423|1|Cache|Aurora|1win|woxic|36|2|2|2|8|17|yes
+2026-12-02|2400763|245423|1|Cache|1win|Aurora|ArtFr0st|36|4|0|4|20|31|yes
+2026-12-02|2400763|245423|1|Cache|1win|Aurora|Ax1Le|36|0|0|0|1|27|yes
+2026-12-02|2400763|245423|1|Cache|1win|Aurora|BELCHONOKK|36|9|4|9|0|26|yes
+2026-12-02|2400763|245423|1|Cache|1win|Aurora|nafany|36|3|8|3|0|25|yes
+2026-12-02|2400763|245423|1|Cache|1win|Aurora|fame|36|4|3|4|0|15|yes
+2026-12-02|2400763|245431|2|Anubis|Aurora|1win|Wicadia|24|2|2|2|0|22|yes
+2026-12-02|2400763|245431|2|Anubis|Aurora|1win|woxic|24|1|3|1|10|14|yes
+2026-12-02|2400763|245431|2|Anubis|Aurora|1win|XANTARES|24|4|2|4|0|16|yes
+2026-12-02|2400763|245431|2|Anubis|Aurora|1win|Jimpphat|24|3|1|3|0|13|yes
+2026-12-02|2400763|245431|2|Anubis|Aurora|1win|kyxsan|24|3|3|3|0|7|yes
+2026-12-02|2400763|245431|2|Anubis|1win|Aurora|ArtFr0st|24|0|0|0|10|19|yes
+2026-12-02|2400763|245431|2|Anubis|1win|Aurora|BELCHONOKK|24|2|5|2|0|17|yes
+2026-12-02|2400763|245431|2|Anubis|1win|Aurora|fame|24|5|4|5|0|19|yes
+2026-12-02|2400763|245431|2|Anubis|1win|Aurora|nafany|24|3|3|3|0|10|yes
+2026-12-02|2400763|245431|2|Anubis|1win|Aurora|Ax1Le|24|1|1|1|0|13|yes
+2026-12-03|2400716|245494|1|Dust2|BIG|EYEBALLERS|faveN|22|1|1|1|0|20|yes
+2026-12-03|2400716|245494|1|Dust2|BIG|EYEBALLERS|gr1ks|22|4|2|4|7|19|yes
+2026-12-03|2400716|245494|1|Dust2|BIG|EYEBALLERS|blameF|22|4|1|4|0|21|yes
+2026-12-03|2400716|245494|1|Dust2|BIG|EYEBALLERS|JDC|22|1|3|1|0|14|yes
+2026-12-03|2400716|245494|1|Dust2|BIG|EYEBALLERS|tabseN|22|1|4|1|0|11|yes
+2026-12-03|2400716|245494|1|Dust2|EYEBALLERS|BIG|Ro1f|22|0|2|0|0|18|yes
+2026-12-03|2400716|245494|1|Dust2|EYEBALLERS|BIG|maxster|22|1|1|1|0|15|yes
+2026-12-03|2400716|245494|1|Dust2|EYEBALLERS|BIG|KRIMZ|22|4|3|4|0|14|yes
+2026-12-03|2400716|245494|1|Dust2|EYEBALLERS|BIG|JW|22|2|2|2|4|11|yes
+2026-12-03|2400716|245494|1|Dust2|EYEBALLERS|BIG|Sapec|22|4|3|4|0|9|yes
+2026-12-03|2400716|245501|2|Inferno|BIG|EYEBALLERS|faveN|28|2|0|2|0|29|yes
+2026-12-03|2400716|245501|2|Inferno|BIG|EYEBALLERS|JDC|28|1|3|1|0|18|yes
+2026-12-03|2400716|245501|2|Inferno|BIG|EYEBALLERS|blameF|28|3|5|3|0|18|yes
+2026-12-03|2400716|245501|2|Inferno|BIG|EYEBALLERS|gr1ks|28|4|4|4|12|19|yes
+2026-12-03|2400716|245501|2|Inferno|BIG|EYEBALLERS|tabseN|28|3|3|3|0|20|yes
+2026-12-03|2400716|245501|2|Inferno|EYEBALLERS|BIG|JW|28|7|3|7|11|19|yes
+2026-12-03|2400716|245501|2|Inferno|EYEBALLERS|BIG|KRIMZ|28|3|3|3|0|23|yes
+2026-12-03|2400716|245501|2|Inferno|EYEBALLERS|BIG|Sapec|28|4|6|4|0|20|yes
+2026-12-03|2400716|245501|2|Inferno|EYEBALLERS|BIG|maxster|28|1|0|1|0|15|yes
+2026-12-03|2400716|245501|2|Inferno|EYEBALLERS|BIG|Ro1f|28|0|1|0|0|7|yes
+2026-12-03|2400717|245492|1|Inferno|GamerLegion|SAW|FL4MUS|21|5|4|5|0|20|yes
+2026-12-03|2400717|245492|1|Inferno|GamerLegion|SAW|hypex|21|1|0|1|3|12|yes
+2026-12-03|2400717|245492|1|Inferno|GamerLegion|SAW|Tauson|21|2|3|2|0|11|yes
+2026-12-03|2400717|245492|1|Inferno|GamerLegion|SAW|shalfey|21|2|2|2|0|10|yes
+2026-12-03|2400717|245492|1|Inferno|GamerLegion|SAW|REZ|21|0|1|0|0|7|yes
+2026-12-03|2400717|245492|1|Inferno|SAW|GamerLegion|story|21|2|1|2|6|17|yes
+2026-12-03|2400717|245492|1|Inferno|SAW|GamerLegion|krazy|21|1|0|1|0|11|yes
+2026-12-03|2400717|245492|1|Inferno|SAW|GamerLegion|Jayy2s|21|0|1|0|0|9|yes
+2026-12-03|2400717|245492|1|Inferno|SAW|GamerLegion|MUTiRiS|21|5|1|5|0|12|yes
+2026-12-03|2400717|245492|1|Inferno|SAW|GamerLegion|ewjerkz|21|2|7|2|0|12|yes
+2026-12-03|2400717|245497|2|Dust2|GamerLegion|SAW|REZ|23|2|0|2|0|18|yes
+2026-12-03|2400717|245497|2|Dust2|GamerLegion|SAW|shalfey|23|3|1|3|1|17|yes
+2026-12-03|2400717|245497|2|Dust2|GamerLegion|SAW|Tauson|23|0|2|0|0|17|yes
+2026-12-03|2400717|245497|2|Dust2|GamerLegion|SAW|FL4MUS|23|2|9|2|0|12|yes
+2026-12-03|2400717|245497|2|Dust2|GamerLegion|SAW|hypex|23|2|2|2|7|13|yes
+2026-12-03|2400717|245497|2|Dust2|SAW|GamerLegion|Jayy2s|23|2|1|2|0|21|yes
+2026-12-03|2400717|245497|2|Dust2|SAW|GamerLegion|MUTiRiS|23|1|2|1|0|15|yes
+2026-12-03|2400717|245497|2|Dust2|SAW|GamerLegion|ewjerkz|23|3|1|3|0|11|yes
+2026-12-03|2400717|245497|2|Dust2|SAW|GamerLegion|krazy|23|2|1|2|0|13|yes
+2026-12-03|2400717|245497|2|Dust2|SAW|GamerLegion|story|23|6|4|6|5|10|yes
+2026-12-03|2400764|245472|1|Cache|Spirit|Nemiga|donk|21|5|2|5|0|23|yes
+2026-12-03|2400764|245472|1|Cache|Spirit|Nemiga|magixx|21|1|1|1|1|16|yes
+2026-12-03|2400764|245472|1|Cache|Spirit|Nemiga|zont1x|21|2|2|2|0|12|yes
+2026-12-03|2400764|245472|1|Cache|Spirit|Nemiga|sh1ro|21|2|2|2|6|14|yes
+2026-12-03|2400764|245472|1|Cache|Spirit|Nemiga|tN1R|21|2|2|2|0|10|yes
+2026-12-03|2400764|245472|1|Cache|Nemiga|Spirit|syph0|21|1|3|1|0|15|yes
+2026-12-03|2400764|245472|1|Cache|Nemiga|Spirit|KaiR0N-|21|4|1|4|0|16|yes
+2026-12-03|2400764|245472|1|Cache|Nemiga|Spirit|khaN|21|2|0|2|5|12|yes
+2026-12-03|2400764|245472|1|Cache|Nemiga|Spirit|robo|21|1|4|1|0|11|yes
+2026-12-03|2400764|245472|1|Cache|Nemiga|Spirit|Xant3r|21|1|4|1|0|4|yes
+2026-12-03|2400764|245476|2|Nuke|Spirit|Nemiga|tN1R|28|6|2|6|0|24|yes
+2026-12-03|2400764|245476|2|Nuke|Spirit|Nemiga|magixx|28|0|1|0|2|24|yes
+2026-12-03|2400764|245476|2|Nuke|Spirit|Nemiga|donk|28|2|4|2|0|23|yes
+2026-12-03|2400764|245476|2|Nuke|Spirit|Nemiga|zont1x|28|4|4|4|0|19|yes
+2026-12-03|2400764|245476|2|Nuke|Spirit|Nemiga|sh1ro|28|4|1|4|14|18|yes
+2026-12-03|2400764|245476|2|Nuke|Nemiga|Spirit|Xant3r|28|2|4|2|0|22|yes
+2026-12-03|2400764|245476|2|Nuke|Nemiga|Spirit|khaN|28|3|5|3|11|21|yes
+2026-12-03|2400764|245476|2|Nuke|Nemiga|Spirit|KaiR0N-|28|4|2|4|0|17|yes
+2026-12-03|2400764|245476|2|Nuke|Nemiga|Spirit|syph0|28|1|3|1|1|16|yes
+2026-12-03|2400764|245476|2|Nuke|Nemiga|Spirit|robo|28|2|2|2|0|10|yes
+2026-12-03|2400765|245473|1|Dust2|MOUZ|100 Thieves|PR|22|2|1|2|1|17|yes
+2026-12-03|2400765|245473|1|Dust2|MOUZ|100 Thieves|xertioN|22|4|3|4|0|24|yes
+2026-12-03|2400765|245473|1|Dust2|MOUZ|100 Thieves|Spinx|22|2|1|2|0|14|yes
+2026-12-03|2400765|245473|1|Dust2|MOUZ|100 Thieves|xelex|22|2|4|2|0|12|yes
+2026-12-03|2400765|245473|1|Dust2|MOUZ|100 Thieves|torzsi|22|1|2|1|7|13|yes
+2026-12-03|2400765|245473|1|Dust2|100 Thieves|MOUZ|device|22|4|1|4|7|17|yes
+2026-12-03|2400765|245473|1|Dust2|100 Thieves|MOUZ|rain|22|3|3|3|0|20|yes
+2026-12-03|2400765|245473|1|Dust2|100 Thieves|MOUZ|Gizmy|22|1|3|1|0|14|yes
+2026-12-03|2400765|245473|1|Dust2|100 Thieves|MOUZ|poiii|22|2|2|2|0|17|yes
+2026-12-03|2400765|245473|1|Dust2|100 Thieves|MOUZ|sirah|22|1|2|1|0|10|yes
+2026-12-03|2400765|245475|2|Mirage|MOUZ|100 Thieves|xelex|18|2|3|2|0|14|yes
+2026-12-03|2400765|245475|2|Mirage|MOUZ|100 Thieves|PR|18|2|0|2|0|10|yes
+2026-12-03|2400765|245475|2|Mirage|MOUZ|100 Thieves|Spinx|18|0|1|0|0|7|yes
+2026-12-03|2400765|245475|2|Mirage|MOUZ|100 Thieves|xertioN|18|2|5|2|0|8|yes
+2026-12-03|2400765|245475|2|Mirage|MOUZ|100 Thieves|torzsi|18|0|3|0|2|7|yes
+2026-12-03|2400765|245475|2|Mirage|100 Thieves|MOUZ|sirah|18|4|0|4|0|22|yes
+2026-12-03|2400765|245475|2|Mirage|100 Thieves|MOUZ|poiii|18|2|2|2|0|14|yes
+2026-12-03|2400765|245475|2|Mirage|100 Thieves|MOUZ|rain|18|1|2|1|0|8|yes
+2026-12-03|2400765|245475|2|Mirage|100 Thieves|MOUZ|Gizmy|18|3|0|3|0|14|yes
+2026-12-03|2400765|245475|2|Mirage|100 Thieves|MOUZ|device|18|2|2|2|3|8|yes
+2026-12-03|2400765|245478|3|Inferno|MOUZ|100 Thieves|xelex|19|1|1|1|0|18|yes
+2026-12-03|2400765|245478|3|Inferno|MOUZ|100 Thieves|torzsi|19|3|0|3|10|19|yes
+2026-12-03|2400765|245478|3|Inferno|MOUZ|100 Thieves|Spinx|19|2|0|2|0|17|yes
+2026-12-03|2400765|245478|3|Inferno|MOUZ|100 Thieves|PR|19|1|1|1|0|10|yes
+2026-12-03|2400765|245478|3|Inferno|MOUZ|100 Thieves|xertioN|19|2|7|2|0|9|yes
+2026-12-03|2400765|245478|3|Inferno|100 Thieves|MOUZ|sirah|19|2|2|2|1|16|yes
+2026-12-03|2400765|245478|3|Inferno|100 Thieves|MOUZ|device|19|2|1|2|5|15|yes
+2026-12-03|2400765|245478|3|Inferno|100 Thieves|MOUZ|Gizmy|19|5|3|5|0|14|yes
+2026-12-03|2400765|245478|3|Inferno|100 Thieves|MOUZ|rain|19|0|2|0|0|6|yes
+2026-12-03|2400765|245478|3|Inferno|100 Thieves|MOUZ|poiii|19|0|2|0|0|7|yes
+2026-12-03|2400766|245479|1|Dust2|FUT|G2|xfl0ud|17|1|3|1|2|21|yes
+2026-12-03|2400766|245479|1|Dust2|FUT|G2|dziugss|17|0|0|0|0|20|yes
+2026-12-03|2400766|245479|1|Dust2|FUT|G2|SunPayus|17|6|1|6|6|16|yes
+2026-12-03|2400766|245479|1|Dust2|FUT|G2|dem0n|17|1|2|1|0|12|yes
+2026-12-03|2400766|245479|1|Dust2|FUT|G2|Krabeni|17|2|1|2|0|6|yes
+2026-12-03|2400766|245479|1|Dust2|G2|FUT|NertZ|17|3|2|3|0|10|yes
+2026-12-03|2400766|245479|1|Dust2|G2|FUT|HeavyGod|17|1|3|1|0|9|yes
+2026-12-03|2400766|245479|1|Dust2|G2|FUT|MATYS|17|1|1|1|0|10|yes
+2026-12-03|2400766|245479|1|Dust2|G2|FUT|r1nkle|17|2|2|2|5|10|yes
+2026-12-03|2400766|245479|1|Dust2|G2|FUT|huNter-|17|0|2|0|0|9|yes
+2026-12-03|2400766|245481|2|Mirage|FUT|G2|dziugss|19|2|1|2|0|16|yes
+2026-12-03|2400766|245481|2|Mirage|FUT|G2|SunPayus|19|1|0|1|4|14|yes
+2026-12-03|2400766|245481|2|Mirage|FUT|G2|Krabeni|19|4|2|4|0|17|yes
+2026-12-03|2400766|245481|2|Mirage|FUT|G2|dem0n|19|3|2|3|0|12|yes
+2026-12-03|2400766|245481|2|Mirage|FUT|G2|xfl0ud|19|1|3|1|0|7|yes
+2026-12-03|2400766|245481|2|Mirage|G2|FUT|HeavyGod|19|3|2|3|0|22|yes
+2026-12-03|2400766|245481|2|Mirage|G2|FUT|NertZ|19|2|1|2|0|12|yes
+2026-12-03|2400766|245481|2|Mirage|G2|FUT|r1nkle|19|2|0|2|3|10|yes
+2026-12-03|2400766|245481|2|Mirage|G2|FUT|huNter-|19|0|2|0|0|4|yes
+2026-12-03|2400766|245481|2|Mirage|G2|FUT|MATYS|19|1|6|1|0|6|yes
+2026-12-03|2400767|245480|1|Cache|BETBOOM|Legacy|Magnojez|24|4|5|4|2|24|yes
+2026-12-03|2400767|245480|1|Cache|BETBOOM|Legacy|d1Ledez|24|3|2|3|0|20|yes
+2026-12-03|2400767|245480|1|Cache|BETBOOM|Legacy|zorte|24|1|2|1|7|14|yes
+2026-12-03|2400767|245480|1|Cache|BETBOOM|Legacy|S1ren|24|2|0|2|0|14|yes
+2026-12-03|2400767|245480|1|Cache|BETBOOM|Legacy|Boombl4|24|3|2|3|0|8|yes
+2026-12-03|2400767|245480|1|Cache|Legacy|BETBOOM|latto|24|4|0|4|0|26|yes
+2026-12-03|2400767|245480|1|Cache|Legacy|BETBOOM|ksloks|24|1|2|1|0|16|yes
+2026-12-03|2400767|245480|1|Cache|Legacy|BETBOOM|try|24|3|4|3|15|21|yes
+2026-12-03|2400767|245480|1|Cache|Legacy|BETBOOM|dumau|24|2|2|2|0|15|yes
+2026-12-03|2400767|245480|1|Cache|Legacy|BETBOOM|arT|24|1|5|1|0|9|yes
+2026-12-03|2400767|245482|2|Nuke|BETBOOM|Legacy|Magnojez|22|4|2|4|0|22|yes
+2026-12-03|2400767|245482|2|Nuke|BETBOOM|Legacy|zorte|22|4|1|4|8|14|yes
+2026-12-03|2400767|245482|2|Nuke|BETBOOM|Legacy|Boombl4|22|2|2|2|0|14|yes
+2026-12-03|2400767|245482|2|Nuke|BETBOOM|Legacy|d1Ledez|22|2|3|2|0|12|yes
+2026-12-03|2400767|245482|2|Nuke|BETBOOM|Legacy|S1ren|22|1|1|1|0|9|yes
+2026-12-03|2400767|245482|2|Nuke|Legacy|BETBOOM|ksloks|22|3|3|3|1|22|yes
+2026-12-03|2400767|245482|2|Nuke|Legacy|BETBOOM|latto|22|1|0|1|0|17|yes
+2026-12-03|2400767|245482|2|Nuke|Legacy|BETBOOM|dumau|22|4|6|4|0|15|yes
+2026-12-03|2400767|245482|2|Nuke|Legacy|BETBOOM|arT|22|0|1|0|1|10|yes
+2026-12-03|2400767|245482|2|Nuke|Legacy|BETBOOM|try|22|1|3|1|2|6|yes
+2026-12-03|2400767|245486|3|Ancient|BETBOOM|Legacy|Boombl4|23|4|5|4|1|17|yes
+2026-12-03|2400767|245486|3|Ancient|BETBOOM|Legacy|S1ren|23|4|1|4|0|19|yes
+2026-12-03|2400767|245486|3|Ancient|BETBOOM|Legacy|d1Ledez|23|2|0|2|0|16|yes
+2026-12-03|2400767|245486|3|Ancient|BETBOOM|Legacy|zorte|23|3|0|3|7|13|yes
+2026-12-03|2400767|245486|3|Ancient|BETBOOM|Legacy|Magnojez|23|2|2|2|1|9|yes
+2026-12-03|2400767|245486|3|Ancient|Legacy|BETBOOM|try|23|2|0|2|12|17|yes
+2026-12-03|2400767|245486|3|Ancient|Legacy|BETBOOM|dumau|23|5|5|5|0|18|yes
+2026-12-03|2400767|245486|3|Ancient|Legacy|BETBOOM|latto|23|0|5|0|0|13|yes
+2026-12-03|2400767|245486|3|Ancient|Legacy|BETBOOM|arT|23|1|2|1|0|14|yes
+2026-12-03|2400767|245486|3|Ancient|Legacy|BETBOOM|ksloks|23|0|3|0|0|11|yes
+2026-12-03|2400768|245483|1|Mirage|Falcons|1win|m0NESY|24|3|1|3|7|21|yes
+2026-12-03|2400768|245483|1|Mirage|Falcons|1win|karrigan|24|1|2|1|0|13|yes
+2026-12-03|2400768|245483|1|Mirage|Falcons|1win|NiKo|24|3|3|3|0|16|yes
+2026-12-03|2400768|245483|1|Mirage|Falcons|1win|TeSeS|24|3|6|3|0|10|yes
+2026-12-03|2400768|245483|1|Mirage|Falcons|1win|kyousuke|24|1|1|1|0|8|yes
+2026-12-03|2400768|245483|1|Mirage|1win|Falcons|nafany|24|2|2|2|0|17|yes
+2026-12-03|2400768|245483|1|Mirage|1win|Falcons|Ax1Le|24|3|1|3|1|16|yes
+2026-12-03|2400768|245483|1|Mirage|1win|Falcons|fame|24|4|3|4|0|14|yes
+2026-12-03|2400768|245483|1|Mirage|1win|Falcons|BELCHONOKK|24|2|5|2|0|15|yes
+2026-12-03|2400768|245483|1|Mirage|1win|Falcons|ArtFr0st|24|2|0|2|11|13|yes
+2026-12-03|2400768|245488|2|Anubis|Falcons|1win|m0NESY|30|6|0|6|25|32|yes
+2026-12-03|2400768|245488|2|Anubis|Falcons|1win|kyousuke|30|4|5|4|0|19|yes
+2026-12-03|2400768|245488|2|Anubis|Falcons|1win|TeSeS|30|4|1|4|0|17|yes
+2026-12-03|2400768|245488|2|Anubis|Falcons|1win|karrigan|30|1|4|1|0|10|yes
+2026-12-03|2400768|245488|2|Anubis|Falcons|1win|NiKo|30|1|4|1|0|12|yes
+2026-12-03|2400768|245488|2|Anubis|1win|Falcons|Ax1Le|30|3|2|3|0|28|yes
+2026-12-03|2400768|245488|2|Anubis|1win|Falcons|fame|30|1|3|1|0|21|yes
+2026-12-03|2400768|245488|2|Anubis|1win|Falcons|ArtFr0st|30|3|1|3|11|19|yes
+2026-12-03|2400768|245488|2|Anubis|1win|Falcons|nafany|30|4|3|4|0|15|yes
+2026-12-03|2400768|245488|2|Anubis|1win|Falcons|BELCHONOKK|30|3|7|3|1|17|yes
+2026-12-03|2400769|245491|1|Cache|Vitality|Astralis|ZywOo|29|4|2|4|5|31|yes
+2026-12-03|2400769|245491|1|Cache|Vitality|Astralis|ropz|29|3|3|3|0|29|yes
+2026-12-03|2400769|245491|1|Cache|Vitality|Astralis|flameZ|29|3|3|3|0|17|yes
+2026-12-03|2400769|245491|1|Cache|Vitality|Astralis|mezii|29|0|1|0|0|25|yes
+2026-12-03|2400769|245491|1|Cache|Vitality|Astralis|apEX|29|3|7|3|0|9|yes
+2026-12-03|2400769|245491|1|Cache|Astralis|Vitality|phzy|29|4|0|4|13|34|yes
+2026-12-03|2400769|245491|1|Cache|Astralis|Vitality|Staehr|29|4|2|4|0|28|yes
+2026-12-03|2400769|245491|1|Cache|Astralis|Vitality|Anlelele|29|4|3|4|0|19|yes
+2026-12-03|2400769|245491|1|Cache|Astralis|Vitality|ryu|29|1|1|1|0|13|yes
+2026-12-03|2400769|245491|1|Cache|Astralis|Vitality|siuhy|29|3|7|3|0|9|yes
+2026-12-03|2400769|245499|2|Dust2|Vitality|Astralis|ZywOo|29|7|3|7|18|28|yes
+2026-12-03|2400769|245499|2|Dust2|Vitality|Astralis|flameZ|29|1|2|1|0|22|yes
+2026-12-03|2400769|245499|2|Dust2|Vitality|Astralis|ropz|29|3|0|3|1|21|yes
+2026-12-03|2400769|245499|2|Dust2|Vitality|Astralis|apEX|29|6|5|6|0|21|yes
+2026-12-03|2400769|245499|2|Dust2|Vitality|Astralis|mezii|29|1|1|1|0|17|yes
+2026-12-03|2400769|245499|2|Dust2|Astralis|Vitality|Anlelele|29|1|1|1|1|22|yes
+2026-12-03|2400769|245499|2|Dust2|Astralis|Vitality|ryu|29|0|4|0|0|17|yes
+2026-12-03|2400769|245499|2|Dust2|Astralis|Vitality|Staehr|29|3|5|3|0|16|yes
+2026-12-03|2400769|245499|2|Dust2|Astralis|Vitality|phzy|29|5|3|5|12|23|yes
+2026-12-03|2400769|245499|2|Dust2|Astralis|Vitality|siuhy|29|2|5|2|0|12|yes
+2026-12-03|2400770|245496|1|Ancient|FURIA|Natus Vincere|KSCERATO|24|2|1|2|0|25|yes
+2026-12-03|2400770|245496|1|Ancient|FURIA|Natus Vincere|yuurih|24|0|4|0|0|16|yes
+2026-12-03|2400770|245496|1|Ancient|FURIA|Natus Vincere|molodoy|24|2|2|2|10|15|yes
+2026-12-03|2400770|245496|1|Ancient|FURIA|Natus Vincere|FalleN|24|4|1|4|0|13|yes
+2026-12-03|2400770|245496|1|Ancient|FURIA|Natus Vincere|YEKINDAR|24|2|6|2|0|12|yes
+2026-12-03|2400770|245496|1|Ancient|Natus Vincere|FURIA|makazze|24|6|2|6|0|21|yes
+2026-12-03|2400770|245496|1|Ancient|Natus Vincere|FURIA|w0nderful|24|1|0|1|9|17|yes
+2026-12-03|2400770|245496|1|Ancient|Natus Vincere|FURIA|Aleksib|24|2|3|2|0|15|yes
+2026-12-03|2400770|245496|1|Ancient|Natus Vincere|FURIA|b1t|24|2|4|2|0|14|yes
+2026-12-03|2400770|245496|1|Ancient|Natus Vincere|FURIA|iM|24|3|1|3|0|16|yes
+2026-12-03|2400770|245504|2|Inferno|FURIA|Natus Vincere|KSCERATO|23|0|2|0|0|15|yes
+2026-12-03|2400770|245504|2|Inferno|FURIA|Natus Vincere|FalleN|23|0|1|0|0|21|yes
+2026-12-03|2400770|245504|2|Inferno|FURIA|Natus Vincere|molodoy|23|4|2|4|9|17|yes
+2026-12-03|2400770|245504|2|Inferno|FURIA|Natus Vincere|yuurih|23|1|2|1|0|14|yes
+2026-12-03|2400770|245504|2|Inferno|FURIA|Natus Vincere|YEKINDAR|23|4|6|4|0|9|yes
+2026-12-03|2400770|245504|2|Inferno|Natus Vincere|FURIA|b1t|23|5|1|5|0|19|yes
+2026-12-03|2400770|245504|2|Inferno|Natus Vincere|FURIA|makazze|23|3|5|3|0|19|yes
+2026-12-03|2400770|245504|2|Inferno|Natus Vincere|FURIA|iM|23|2|0|2|0|12|yes
+2026-12-03|2400770|245504|2|Inferno|Natus Vincere|FURIA|Aleksib|23|2|4|2|0|11|yes
+2026-12-03|2400770|245504|2|Inferno|Natus Vincere|FURIA|w0nderful|23|1|0|1|4|11|yes
+2026-12-03|2400770|245507|3|Mirage|FURIA|Natus Vincere|molodoy|15|3|0|3|15|23|yes
+2026-12-03|2400770|245507|3|Mirage|FURIA|Natus Vincere|KSCERATO|15|2|0|2|0|17|yes
+2026-12-03|2400770|245507|3|Mirage|FURIA|Natus Vincere|FalleN|15|4|0|4|0|10|yes
+2026-12-03|2400770|245507|3|Mirage|FURIA|Natus Vincere|yuurih|15|1|1|1|0|8|yes
+2026-12-03|2400770|245507|3|Mirage|FURIA|Natus Vincere|YEKINDAR|15|1|3|1|0|11|yes
+2026-12-03|2400770|245507|3|Mirage|Natus Vincere|FURIA|b1t|15|2|2|2|0|8|yes
+2026-12-03|2400770|245507|3|Mirage|Natus Vincere|FURIA|iM|15|1|2|1|0|7|yes
+2026-12-03|2400770|245507|3|Mirage|Natus Vincere|FURIA|makazze|15|1|4|1|0|5|yes
+2026-12-03|2400770|245507|3|Mirage|Natus Vincere|FURIA|w0nderful|15|0|2|0|1|8|yes
+2026-12-03|2400770|245507|3|Mirage|Natus Vincere|FURIA|Aleksib|15|0|1|0|0|4|yes
+2026-12-03|2400771|245508|1|Mirage|Aurora|Ninjas in Pyjamas|Wicadia|22|4|3|4|2|20|yes
+2026-12-03|2400771|245508|1|Mirage|Aurora|Ninjas in Pyjamas|kyxsan|22|0|3|0|0|11|yes
+2026-12-03|2400771|245508|1|Mirage|Aurora|Ninjas in Pyjamas|woxic|22|3|4|3|4|13|yes
+2026-12-03|2400771|245508|1|Mirage|Aurora|Ninjas in Pyjamas|Jimpphat|22|1|0|1|0|12|yes
+2026-12-03|2400771|245508|1|Mirage|Aurora|Ninjas in Pyjamas|XANTARES|22|1|3|1|0|9|yes
+2026-12-03|2400771|245508|1|Mirage|Ninjas in Pyjamas|Aurora|adamb|22|4|4|4|0|20|yes
+2026-12-03|2400771|245508|1|Mirage|Ninjas in Pyjamas|Aurora|Krimbo|22|0|0|0|0|15|yes
+2026-12-03|2400771|245508|1|Mirage|Ninjas in Pyjamas|Aurora|sjuush|22|4|2|4|0|15|yes
+2026-12-03|2400771|245508|1|Mirage|Ninjas in Pyjamas|Aurora|xKacpersky|22|2|2|2|0|17|yes
+2026-12-03|2400771|245508|1|Mirage|Ninjas in Pyjamas|Aurora|stavn|22|3|1|3|11|12|yes
+2026-12-03|2400771|245536|2|Dust2|Aurora|Ninjas in Pyjamas|Jimpphat|20|3|1|3|0|23|yes
+2026-12-03|2400771|245536|2|Dust2|Aurora|Ninjas in Pyjamas|Wicadia|20|2|2|2|5|19|yes
+2026-12-03|2400771|245536|2|Dust2|Aurora|Ninjas in Pyjamas|XANTARES|20|5|1|5|0|13|yes
+2026-12-03|2400771|245536|2|Dust2|Aurora|Ninjas in Pyjamas|kyxsan|20|0|3|0|0|10|yes
+2026-12-03|2400771|245536|2|Dust2|Aurora|Ninjas in Pyjamas|woxic|20|0|3|0|4|7|yes
+2026-12-03|2400771|245536|2|Dust2|Ninjas in Pyjamas|Aurora|Krimbo|20|4|2|4|1|13|yes
+2026-12-03|2400771|245536|2|Dust2|Ninjas in Pyjamas|Aurora|stavn|20|3|2|3|11|13|yes
+2026-12-03|2400771|245536|2|Dust2|Ninjas in Pyjamas|Aurora|sjuush|20|1|2|1|2|10|yes
+2026-12-03|2400771|245536|2|Dust2|Ninjas in Pyjamas|Aurora|xKacpersky|20|2|3|2|0|8|yes
+2026-12-03|2400771|245536|2|Dust2|Ninjas in Pyjamas|Aurora|adamb|20|0|1|0|0|7|yes
+2026-12-03|2400771|245551|3|Nuke|Aurora|Ninjas in Pyjamas|Wicadia|19|4|2|4|0|16|yes
+2026-12-03|2400771|245551|3|Nuke|Aurora|Ninjas in Pyjamas|Jimpphat|19|0|2|0|0|17|yes
+2026-12-03|2400771|245551|3|Nuke|Aurora|Ninjas in Pyjamas|XANTARES|19|4|2|4|0|12|yes
+2026-12-03|2400771|245551|3|Nuke|Aurora|Ninjas in Pyjamas|kyxsan|19|2|1|2|0|7|yes
+2026-12-03|2400771|245551|3|Nuke|Aurora|Ninjas in Pyjamas|woxic|19|0|2|0|3|5|yes
+2026-12-03|2400771|245551|3|Nuke|Ninjas in Pyjamas|Aurora|xKacpersky|19|3|2|3|0|17|yes
+2026-12-03|2400771|245551|3|Nuke|Ninjas in Pyjamas|Aurora|adamb|19|1|2|1|0|14|yes
+2026-12-03|2400771|245551|3|Nuke|Ninjas in Pyjamas|Aurora|sjuush|19|2|3|2|0|13|yes
+2026-12-03|2400771|245551|3|Nuke|Ninjas in Pyjamas|Aurora|stavn|19|2|0|2|7|13|yes
+2026-12-03|2400771|245551|3|Nuke|Ninjas in Pyjamas|Aurora|Krimbo|19|1|3|1|1|12|yes
+2026-12-03|2400954|245587|1|Anubis|DENDELE|BTH|doc|17|0|0|0|0|18|yes
+2026-12-03|2400954|245587|1|Anubis|DENDELE|BTH|rdnzao|17|4|1|4|0|19|yes
+2026-12-03|2400954|245587|1|Anubis|DENDELE|BTH|koala|17|1|1|1|0|15|yes
+2026-12-03|2400954|245587|1|Anubis|DENDELE|BTH|maxxkor|17|3|2|3|3|13|yes
+2026-12-03|2400954|245587|1|Anubis|DENDELE|BTH|gafolo|17|2|3|2|0|9|yes
+2026-12-03|2400954|245587|1|Anubis|BTH|DENDELE|Koda|17|1|3|1|0|14|yes
+2026-12-03|2400954|245587|1|Anubis|BTH|DENDELE|Andrew|17|2|1|2|0|11|yes
+2026-12-03|2400954|245587|1|Anubis|BTH|DENDELE|sai|17|2|2|2|0|10|yes
+2026-12-03|2400954|245587|1|Anubis|BTH|DENDELE|aDr|17|1|1|1|2|7|yes
+2026-12-03|2400954|245587|1|Anubis|BTH|DENDELE|21dgn|17|1|3|1|0|6|yes
+2026-12-03|2400954|245596|2|Inferno|DENDELE|BTH|doc|16|5|2|5|0|16|yes
+2026-12-03|2400954|245596|2|Inferno|DENDELE|BTH|koala|16|3|1|3|0|15|yes
+2026-12-03|2400954|245596|2|Inferno|DENDELE|BTH|maxxkor|16|2|0|2|2|15|yes
+2026-12-03|2400954|245596|2|Inferno|DENDELE|BTH|gafolo|16|0|0|0|0|8|yes
+2026-12-03|2400954|245596|2|Inferno|DENDELE|BTH|rdnzao|16|2|1|2|0|7|yes
+2026-12-03|2400954|245596|2|Inferno|BTH|DENDELE|Andrew|16|2|3|2|0|15|yes
+2026-12-03|2400954|245596|2|Inferno|BTH|DENDELE|Koda|16|2|2|2|0|9|yes
+2026-12-03|2400954|245596|2|Inferno|BTH|DENDELE|sai|16|0|2|0|0|7|yes
+2026-12-03|2400954|245596|2|Inferno|BTH|DENDELE|aDr|16|0|1|0|0|6|yes
+2026-12-03|2400954|245596|2|Inferno|BTH|DENDELE|21dgn|16|0|4|0|0|7|yes
+2026-12-03|2400956|245586|1|Mirage|ShindeN|BORRACHEIROS|guty|14|4|2|4|0|20|yes
+2026-12-03|2400956|245586|1|Mirage|ShindeN|BORRACHEIROS|tom1jed|14|1|0|1|1|13|yes
+2026-12-03|2400956|245586|1|Mirage|ShindeN|BORRACHEIROS|abizz|14|2|1|2|0|15|yes
+2026-12-03|2400956|245586|1|Mirage|ShindeN|BORRACHEIROS|naz|14|1|1|1|0|9|yes
+2026-12-03|2400956|245586|1|Mirage|ShindeN|BORRACHEIROS|ivz|14|1|1|1|6|10|yes
+2026-12-03|2400956|245586|1|Mirage|BORRACHEIROS|ShindeN|zock9|14|1|2|1|4|12|yes
+2026-12-03|2400956|245586|1|Mirage|BORRACHEIROS|ShindeN|k9izer|14|1|2|1|0|6|yes
+2026-12-03|2400956|245586|1|Mirage|BORRACHEIROS|ShindeN|trindade|14|1|2|1|0|5|yes
+2026-12-03|2400956|245586|1|Mirage|BORRACHEIROS|ShindeN|fl4sh|14|1|2|1|0|5|yes
+2026-12-03|2400956|245586|1|Mirage|BORRACHEIROS|ShindeN|Lacerda|14|1|1|1|0|2|yes
+2026-12-03|2400956|245600|2|Dust2|ShindeN|BORRACHEIROS|abizz|22|2|1|2|0|24|yes
+2026-12-03|2400956|245600|2|Dust2|ShindeN|BORRACHEIROS|naz|22|3|1|3|0|21|yes
+2026-12-03|2400956|245600|2|Dust2|ShindeN|BORRACHEIROS|ivz|22|2|2|2|7|12|yes
+2026-12-03|2400956|245600|2|Dust2|ShindeN|BORRACHEIROS|tom1jed|22|2|4|2|0|14|yes
+2026-12-03|2400956|245600|2|Dust2|ShindeN|BORRACHEIROS|guty|22|3|2|3|0|8|yes
+2026-12-03|2400956|245600|2|Dust2|BORRACHEIROS|ShindeN|fl4sh|22|2|3|2|0|21|yes
+2026-12-03|2400956|245600|2|Dust2|BORRACHEIROS|ShindeN|zock9|22|3|2|3|12|15|yes
+2026-12-03|2400956|245600|2|Dust2|BORRACHEIROS|ShindeN|Lacerda|22|1|1|1|0|13|yes
+2026-12-03|2400956|245600|2|Dust2|BORRACHEIROS|ShindeN|k9izer|22|2|2|2|0|9|yes
+2026-12-03|2400956|245600|2|Dust2|BORRACHEIROS|ShindeN|trindade|22|2|4|2|0|12|yes
+2026-12-03|2400957|245594|1|Dust2|ALKA|BARCA|cerolzin|17|0|0|0|0|9|yes
+2026-12-03|2400957|245594|1|Dust2|ALKA|BARCA|proSHOW|17|1|3|1|2|7|yes
+2026-12-03|2400957|245594|1|Dust2|ALKA|BARCA|Leomonster|17|3|4|3|0|9|yes
+2026-12-03|2400957|245594|1|Dust2|ALKA|BARCA|f4stzin|17|1|0|1|0|7|yes
+2026-12-03|2400957|245594|1|Dust2|ALKA|BARCA|vinaabEAST|17|1|4|1|1|8|yes
+2026-12-03|2400957|245594|1|Dust2|BARCA|ALKA|divine|17|3|2|3|11|19|yes
+2026-12-03|2400957|245594|1|Dust2|BARCA|ALKA|Alisson|17|5|0|5|0|17|yes
+2026-12-03|2400957|245594|1|Dust2|BARCA|ALKA|pancc|17|1|1|1|0|17|yes
+2026-12-03|2400957|245594|1|Dust2|BARCA|ALKA|happ|17|2|2|2|0|15|yes
+2026-12-03|2400957|245594|1|Dust2|BARCA|ALKA|zmb|17|0|1|0|0|12|yes
+2026-12-03|2400957|245595|2|Inferno|ALKA|BARCA|vinaabEAST|15|2|2|2|0|10|yes
+2026-12-03|2400957|245595|2|Inferno|ALKA|BARCA|proSHOW|15|2|2|2|5|8|yes
+2026-12-03|2400957|245595|2|Inferno|ALKA|BARCA|Leomonster|15|1|2|1|0|6|yes
+2026-12-03|2400957|245595|2|Inferno|ALKA|BARCA|f4stzin|15|0|3|0|0|5|yes
+2026-12-03|2400957|245595|2|Inferno|ALKA|BARCA|cerolzin|15|0|1|0|0|5|yes
+2026-12-03|2400957|245595|2|Inferno|BARCA|ALKA|zmb|15|5|2|5|0|13|yes
+2026-12-03|2400957|245595|2|Inferno|BARCA|ALKA|divine|15|1|1|1|2|17|yes
+2026-12-03|2400957|245595|2|Inferno|BARCA|ALKA|Alisson|15|1|0|1|0|12|yes
+2026-12-03|2400957|245595|2|Inferno|BARCA|ALKA|pancc|15|1|1|1|0|11|yes
+2026-12-03|2400957|245595|2|Inferno|BARCA|ALKA|happ|15|2|1|2|0|11|yes
+2026-12-03|2401035|245573|1|Anubis|magic|SAW Youngsters|lattykk|18|2|1|2|9|17|yes
+2026-12-03|2401035|245573|1|Anubis|magic|SAW Youngsters|sFade8|18|3|1|3|0|12|yes
+2026-12-03|2401035|245573|1|Anubis|magic|SAW Youngsters|tenzy|18|2|1|2|0|13|yes
+2026-12-03|2401035|245573|1|Anubis|magic|SAW Youngsters|AW|18|2|2|2|0|17|yes
+2026-12-03|2401035|245573|1|Anubis|magic|SAW Youngsters|MaSvAl|18|3|1|3|0|11|yes
+2026-12-03|2401035|245573|1|Anubis|SAW Youngsters|magic|kill|18|1|2|1|1|13|yes
+2026-12-03|2401035|245573|1|Anubis|SAW Youngsters|magic|M1KA|18|2|3|2|0|10|yes
+2026-12-03|2401035|245573|1|Anubis|SAW Youngsters|magic|snowiee|18|0|1|0|0|12|yes
+2026-12-03|2401035|245573|1|Anubis|SAW Youngsters|magic|tuxa|18|1|3|1|5|12|yes
+2026-12-03|2401035|245573|1|Anubis|SAW Youngsters|magic|jERK0z|18|2|3|2|0|6|yes
+2026-12-03|2401035|245544|2|Mirage|magic|SAW Youngsters|tenzy|24|2|1|2|0|19|yes
+2026-12-03|2401035|245544|2|Mirage|magic|SAW Youngsters|sFade8|24|8|6|8|0|21|yes
+2026-12-03|2401035|245544|2|Mirage|magic|SAW Youngsters|lattykk|24|2|0|2|10|18|yes
+2026-12-03|2401035|245544|2|Mirage|magic|SAW Youngsters|AW|24|2|1|2|0|12|yes
+2026-12-03|2401035|245544|2|Mirage|magic|SAW Youngsters|MaSvAl|24|1|1|1|1|12|yes
+2026-12-03|2401035|245544|2|Mirage|SAW Youngsters|magic|M1KA|24|3|1|3|0|20|yes
+2026-12-03|2401035|245544|2|Mirage|SAW Youngsters|magic|tuxa|24|1|3|1|9|16|yes
+2026-12-03|2401035|245544|2|Mirage|SAW Youngsters|magic|snowiee|24|2|1|2|0|15|yes
+2026-12-03|2401035|245544|2|Mirage|SAW Youngsters|magic|jERK0z|24|0|2|0|0|17|yes
+2026-12-03|2401035|245544|2|Mirage|SAW Youngsters|magic|kill|24|3|8|3|0|13|yes
+2026-12-03|2401036|245521|1|Dust2|PCIFIC|Johnny Speeds|lugseN|24|4|4|4|12|22|yes
+2026-12-03|2401036|245521|1|Dust2|PCIFIC|Johnny Speeds|oyesil|24|2|3|2|1|17|yes
+2026-12-03|2401036|245521|1|Dust2|PCIFIC|Johnny Speeds|rim3|24|1|3|1|0|15|yes
+2026-12-03|2401036|245521|1|Dust2|PCIFIC|Johnny Speeds|mini|24|1|2|1|0|16|yes
+2026-12-03|2401036|245521|1|Dust2|PCIFIC|Johnny Speeds|jresy|24|1|3|1|0|9|yes
+2026-12-03|2401036|245521|1|Dust2|Johnny Speeds|PCIFIC|bsover|24|4|0|4|1|24|yes
+2026-12-03|2401036|245521|1|Dust2|Johnny Speeds|PCIFIC|dex|24|3|3|3|0|21|yes
+2026-12-03|2401036|245521|1|Dust2|Johnny Speeds|PCIFIC|Svedjehed|24|0|2|0|1|16|yes
+2026-12-03|2401036|245521|1|Dust2|Johnny Speeds|PCIFIC|hampus|24|2|2|2|3|9|yes
+2026-12-03|2401036|245521|1|Dust2|Johnny Speeds|PCIFIC|draken|24|6|2|6|11|14|yes
+2026-12-03|2401036|245541|2|Mirage|PCIFIC|Johnny Speeds|lugseN|20|3|2|3|6|19|yes
+2026-12-03|2401036|245541|2|Mirage|PCIFIC|Johnny Speeds|jresy|20|1|3|1|0|14|yes
+2026-12-03|2401036|245541|2|Mirage|PCIFIC|Johnny Speeds|rim3|20|2|3|2|0|10|yes
+2026-12-03|2401036|245541|2|Mirage|PCIFIC|Johnny Speeds|oyesil|20|2|0|2|0|8|yes
+2026-12-03|2401036|245541|2|Mirage|PCIFIC|Johnny Speeds|mini|20|3|1|3|0|10|yes
+2026-12-03|2401036|245541|2|Mirage|Johnny Speeds|PCIFIC|Svedjehed|20|2|1|2|0|15|yes
+2026-12-03|2401036|245541|2|Mirage|Johnny Speeds|PCIFIC|bsover|20|3|4|3|0|16|yes
+2026-12-03|2401036|245541|2|Mirage|Johnny Speeds|PCIFIC|draken|20|1|1|1|5|14|yes
+2026-12-03|2401036|245541|2|Mirage|Johnny Speeds|PCIFIC|dex|20|1|4|1|0|16|yes
+2026-12-03|2401036|245541|2|Mirage|Johnny Speeds|PCIFIC|hampus|20|2|1|2|0|15|yes
+2026-12-03|2401039|245515|1|Ancient|G2 Ares|33|Junyme|29|4|3|4|7|24|yes
+2026-12-03|2401039|245515|1|Ancient|G2 Ares|33|yksjupe|29|6|1|6|1|19|yes
+2026-12-03|2401039|245515|1|Ancient|G2 Ares|33|TMKj|29|1|2|1|0|17|yes
+2026-12-03|2401039|245515|1|Ancient|G2 Ares|33|hitori|29|5|5|5|0|14|yes
+2026-12-03|2401039|245515|1|Ancient|G2 Ares|33|oontoma|29|0|2|0|0|15|yes
+2026-12-03|2401039|245515|1|Ancient|33|G2 Ares|Raijin|29|3|5|3|0|25|yes
+2026-12-03|2401039|245515|1|Ancient|33|G2 Ares|executor|29|2|3|2|14|23|yes
+2026-12-03|2401039|245515|1|Ancient|33|G2 Ares|shg|29|4|0|4|0|19|yes
+2026-12-03|2401039|245515|1|Ancient|33|G2 Ares|bluewh1te|29|2|4|2|0|18|yes
+2026-12-03|2401039|245515|1|Ancient|33|G2 Ares|z1Nny|29|2|4|2|0|15|yes
+2026-12-03|2401039|245540|2|Dust2|G2 Ares|33|yksjupe|18|1|1|1|0|12|yes
+2026-12-03|2401039|245540|2|Dust2|G2 Ares|33|hitori|18|2|2|2|0|13|yes
+2026-12-03|2401039|245540|2|Dust2|G2 Ares|33|Junyme|18|3|4|3|2|10|yes
+2026-12-03|2401039|245540|2|Dust2|G2 Ares|33|oontoma|18|2|1|2|0|8|yes
+2026-12-03|2401039|245540|2|Dust2|G2 Ares|33|TMKj|18|1|1|1|0|5|yes
+2026-12-03|2401039|245540|2|Dust2|33|G2 Ares|shg|18|1|1|1|0|21|yes
+2026-12-03|2401039|245540|2|Dust2|33|G2 Ares|bluewh1te|18|1|1|1|0|16|yes
+2026-12-03|2401039|245540|2|Dust2|33|G2 Ares|z1Nny|18|1|2|1|0|18|yes
+2026-12-03|2401039|245540|2|Dust2|33|G2 Ares|executor|18|5|1|5|10|15|yes
+2026-12-03|2401039|245540|2|Dust2|33|G2 Ares|Raijin|18|1|4|1|0|6|yes
+2026-12-03|2401040|245517|1|Dust2|INFINITE|VELQOR|volt|24|1|2|1|0|18|yes
+2026-12-03|2401040|245517|1|Dust2|INFINITE|VELQOR|Blytz|24|5|2|5|0|21|yes
+2026-12-03|2401040|245517|1|Dust2|INFINITE|VELQOR|kyuubii|24|3|1|3|0|15|yes
+2026-12-03|2401040|245517|1|Dust2|INFINITE|VELQOR|sl3nd|24|2|1|2|8|14|yes
+2026-12-03|2401040|245517|1|Dust2|INFINITE|VELQOR|ScrunK|24|2|4|2|0|16|yes
+2026-12-03|2401040|245517|1|Dust2|VELQOR|INFINITE|deb0|24|2|3|2|0|17|yes
+2026-12-03|2401040|245517|1|Dust2|VELQOR|INFINITE|pavlysha666|24|3|4|3|0|17|yes
+2026-12-03|2401040|245517|1|Dust2|VELQOR|INFINITE|iRV1NG|24|1|0|1|0|13|yes
+2026-12-03|2401040|245517|1|Dust2|VELQOR|INFINITE|halfjix|24|3|4|3|9|13|yes
+2026-12-03|2401040|245517|1|Dust2|VELQOR|INFINITE|notorious|24|1|2|1|0|7|yes
+2026-12-03|2401040|245531|2|Nuke|INFINITE|VELQOR|sl3nd|16|6|1|6|17|23|yes
+2026-12-03|2401040|245531|2|Nuke|INFINITE|VELQOR|volt|16|1|0|1|0|12|yes
+2026-12-03|2401040|245531|2|Nuke|INFINITE|VELQOR|kyuubii|16|2|1|2|0|14|yes
+2026-12-03|2401040|245531|2|Nuke|INFINITE|VELQOR|Blytz|16|3|0|3|0|11|yes
+2026-12-03|2401040|245531|2|Nuke|INFINITE|VELQOR|ScrunK|16|0|2|0|0|9|yes
+2026-12-03|2401040|245531|2|Nuke|VELQOR|INFINITE|pavlysha666|16|0|1|0|0|9|yes
+2026-12-03|2401040|245531|2|Nuke|VELQOR|INFINITE|deb0|16|1|2|1|0|8|yes
+2026-12-03|2401040|245531|2|Nuke|VELQOR|INFINITE|halfjix|16|1|3|1|4|10|yes
+2026-12-03|2401040|245531|2|Nuke|VELQOR|INFINITE|iRV1NG|16|2|6|2|0|6|yes
+2026-12-03|2401040|245531|2|Nuke|VELQOR|INFINITE|notorious|16|0|0|0|0|4|yes
+2026-12-04|2400721|245636|1|Ancient|fnatic|Sangal|jambo|17|1|1|1|6|17|yes
+2026-12-04|2400721|245636|1|Ancient|fnatic|Sangal|jackasmo|17|0|1|0|0|17|yes
+2026-12-04|2400721|245636|1|Ancient|fnatic|Sangal|mazay|17|2|0|2|0|14|yes
+2026-12-04|2400721|245636|1|Ancient|fnatic|Sangal|cairne|17|3|6|3|0|15|yes
+2026-12-04|2400721|245636|1|Ancient|fnatic|Sangal|fEAR|17|1|2|1|0|3|yes
+2026-12-04|2400721|245636|1|Ancient|Sangal|fnatic|Joey|17|4|2|4|0|13|yes
+2026-12-04|2400721|245636|1|Ancient|Sangal|fnatic|adamS|17|0|0|0|0|12|yes
+2026-12-04|2400721|245636|1|Ancient|Sangal|fnatic|puuha|17|0|1|0|0|14|yes
+2026-12-04|2400721|245636|1|Ancient|Sangal|fnatic|bnox|17|3|2|3|0|6|yes
+2026-12-04|2400721|245636|1|Ancient|Sangal|fnatic|R4DYX|17|3|2|3|2|8|yes
+2026-12-04|2400721|245641|2|Mirage|fnatic|Sangal|cairne|22|3|2|3|1|16|yes
+2026-12-04|2400721|245641|2|Mirage|fnatic|Sangal|jackasmo|22|3|2|3|0|14|yes
+2026-12-04|2400721|245641|2|Mirage|fnatic|Sangal|mazay|22|1|6|1|0|14|yes
+2026-12-04|2400721|245641|2|Mirage|fnatic|Sangal|jambo|22|2|2|2|4|11|yes
+2026-12-04|2400721|245641|2|Mirage|fnatic|Sangal|fEAR|22|0|1|0|0|5|yes
+2026-12-04|2400721|245641|2|Mirage|Sangal|fnatic|adamS|22|0|2|0|0|15|yes
+2026-12-04|2400721|245641|2|Mirage|Sangal|fnatic|Joey|22|4|0|4|0|17|yes
+2026-12-04|2400721|245641|2|Mirage|Sangal|fnatic|bnox|22|3|3|3|0|18|yes
+2026-12-04|2400721|245641|2|Mirage|Sangal|fnatic|puuha|22|4|3|4|0|14|yes
+2026-12-04|2400721|245641|2|Mirage|Sangal|fnatic|R4DYX|22|2|1|2|6|11|yes
+2026-12-04|2400721|245657|3|Dust2|fnatic|Sangal|jambo|22|5|2|5|10|21|yes
+2026-12-04|2400721|245657|3|Dust2|fnatic|Sangal|cairne|22|1|1|1|0|18|yes
+2026-12-04|2400721|245657|3|Dust2|fnatic|Sangal|jackasmo|22|2|0|2|0|16|yes
+2026-12-04|2400721|245657|3|Dust2|fnatic|Sangal|mazay|22|2|3|2|0|12|yes
+2026-12-04|2400721|245657|3|Dust2|fnatic|Sangal|fEAR|22|2|3|2|0|12|yes
+2026-12-04|2400721|245657|3|Dust2|Sangal|fnatic|R4DYX|22|3|0|3|7|19|yes
+2026-12-04|2400721|245657|3|Dust2|Sangal|fnatic|adamS|22|2|1|2|1|15|yes
+2026-12-04|2400721|245657|3|Dust2|Sangal|fnatic|Joey|22|2|3|2|0|15|yes
+2026-12-04|2400721|245657|3|Dust2|Sangal|fnatic|puuha|22|2|5|2|0|8|yes
+2026-12-04|2400721|245657|3|Dust2|Sangal|fnatic|bnox|22|0|4|0|0|5|yes
+2026-12-04|2400722|245663|1|Dust2|BIG|Nexus|JDC|14|5|0|5|0|16|yes
+2026-12-04|2400722|245663|1|Dust2|BIG|Nexus|blameF|14|2|1|2|0|20|yes
+2026-12-04|2400722|245663|1|Dust2|BIG|Nexus|tabseN|14|3|0|3|0|14|yes
+2026-12-04|2400722|245663|1|Dust2|BIG|Nexus|faveN|14|0|0|0|0|9|yes
+2026-12-04|2400722|245663|1|Dust2|BIG|Nexus|gr1ks|14|1|2|1|5|9|yes
+2026-12-04|2400722|245663|1|Dust2|Nexus|BIG|fNk|14|1|1|1|0|6|yes
+2026-12-04|2400722|245663|1|Dust2|Nexus|BIG|s0und|14|0|2|0|0|6|yes
+2026-12-04|2400722|245663|1|Dust2|Nexus|BIG|HOLY|14|0|3|0|0|2|yes
+2026-12-04|2400722|245663|1|Dust2|Nexus|BIG|shield|14|1|0|1|1|3|yes
+2026-12-04|2400722|245663|1|Dust2|Nexus|BIG|Nexius|14|1|5|1|0|4|yes
+2026-12-04|2400722|245670|2|Cache|BIG|Nexus|JDC|14|3|0|3|0|16|yes
+2026-12-04|2400722|245670|2|Cache|BIG|Nexus|blameF|14|1|0|1|0|8|yes
+2026-12-04|2400722|245670|2|Cache|BIG|Nexus|faveN|14|4|0|4|0|10|yes
+2026-12-04|2400722|245670|2|Cache|BIG|Nexus|tabseN|14|2|2|2|0|12|yes
+2026-12-04|2400722|245670|2|Cache|BIG|Nexus|gr1ks|14|0|2|0|2|9|yes
+2026-12-04|2400722|245670|2|Cache|Nexus|BIG|shield|14|1|1|1|7|11|yes
+2026-12-04|2400722|245670|2|Cache|Nexus|BIG|fNk|14|0|1|0|0|9|yes
+2026-12-04|2400722|245670|2|Cache|Nexus|BIG|s0und|14|2|1|2|0|8|yes
+2026-12-04|2400722|245670|2|Cache|Nexus|BIG|HOLY|14|1|1|1|0|6|yes
+2026-12-04|2400722|245670|2|Cache|Nexus|BIG|Nexius|14|0|6|0|0|1|yes
+2026-12-04|2400723|245701|1|Cache|Envy|SAW|Kursy|23|5|1|5|0|29|yes
+2026-12-04|2400723|245701|1|Cache|Envy|SAW|Maka|23|3|0|3|5|15|yes
+2026-12-04|2400723|245701|1|Cache|Envy|SAW|Graviti|23|3|4|3|0|14|yes
+2026-12-04|2400723|245701|1|Cache|Envy|SAW|Lucky|23|1|2|1|0|12|yes
+2026-12-04|2400723|245701|1|Cache|Envy|SAW|misutaaa|23|0|4|0|0|7|yes
+2026-12-04|2400723|245701|1|Cache|SAW|Envy|krazy|23|2|1|2|0|16|yes
+2026-12-04|2400723|245701|1|Cache|SAW|Envy|story|23|3|2|3|2|17|yes
+2026-12-04|2400723|245701|1|Cache|SAW|Envy|MUTiRiS|23|1|1|1|0|19|yes
+2026-12-04|2400723|245701|1|Cache|SAW|Envy|Jayy2s|23|2|2|2|0|12|yes
+2026-12-04|2400723|245701|1|Cache|SAW|Envy|ewjerkz|23|3|6|3|0|7|yes
+2026-12-04|2400723|245707|2|Ancient|Envy|SAW|misutaaa|21|2|0|2|0|18|yes
+2026-12-04|2400723|245707|2|Ancient|Envy|SAW|Graviti|21|2|2|2|0|15|yes
+2026-12-04|2400723|245707|2|Ancient|Envy|SAW|Lucky|21|2|1|2|0|14|yes
+2026-12-04|2400723|245707|2|Ancient|Envy|SAW|Maka|21|1|4|1|0|10|yes
+2026-12-04|2400723|245707|2|Ancient|Envy|SAW|Kursy|21|2|5|2|0|9|yes
+2026-12-04|2400723|245707|2|Ancient|SAW|Envy|krazy|21|2|0|2|0|27|yes
+2026-12-04|2400723|245707|2|Ancient|SAW|Envy|MUTiRiS|21|4|3|4|0|16|yes
+2026-12-04|2400723|245707|2|Ancient|SAW|Envy|story|21|3|1|3|7|16|yes
+2026-12-04|2400723|245707|2|Ancient|SAW|Envy|Jayy2s|21|2|1|2|0|11|yes
+2026-12-04|2400723|245707|2|Ancient|SAW|Envy|ewjerkz|21|1|4|1|0|9|yes
+2026-12-04|2400723|245715|3|Anubis|Envy|SAW|Lucky|20|1|3|1|0|13|yes
+2026-12-04|2400723|245715|3|Anubis|Envy|SAW|Kursy|20|4|1|4|0|12|yes
+2026-12-04|2400723|245715|3|Anubis|Envy|SAW|misutaaa|20|0|2|0|0|13|yes
+2026-12-04|2400723|245715|3|Anubis|Envy|SAW|Graviti|20|3|2|3|0|10|yes
+2026-12-04|2400723|245715|3|Anubis|Envy|SAW|Maka|20|2|2|2|6|8|yes
+2026-12-04|2400723|245715|3|Anubis|SAW|Envy|Jayy2s|20|3|1|3|0|19|yes
+2026-12-04|2400723|245715|3|Anubis|SAW|Envy|ewjerkz|20|0|2|0|0|20|yes
+2026-12-04|2400723|245715|3|Anubis|SAW|Envy|krazy|20|2|2|2|2|16|yes
+2026-12-04|2400723|245715|3|Anubis|SAW|Envy|MUTiRiS|20|4|3|4|0|10|yes
+2026-12-04|2400723|245715|3|Anubis|SAW|Envy|story|20|1|2|1|11|15|yes
+2026-12-04|2400724|245719|1|Nuke|B8|Betclic|kensizor|19|0|1|0|0|20|yes
+2026-12-04|2400724|245719|1|Nuke|B8|Betclic|esenthial|19|3|1|3|0|19|yes
+2026-12-04|2400724|245719|1|Nuke|B8|Betclic|alex666|19|5|0|5|0|12|yes
+2026-12-04|2400724|245719|1|Nuke|B8|Betclic|npl|19|2|3|2|0|13|yes
+2026-12-04|2400724|245719|1|Nuke|B8|Betclic|s1zzi|19|2|2|2|1|8|yes
+2026-12-04|2400724|245719|1|Nuke|Betclic|B8|Brain47|19|3|1|3|6|16|yes
+2026-12-04|2400724|245719|1|Nuke|Betclic|B8|Qlocuu|19|0|2|0|0|11|yes
+2026-12-04|2400724|245719|1|Nuke|Betclic|B8|ex1st|19|2|2|2|0|12|yes
+2026-12-04|2400724|245719|1|Nuke|Betclic|B8|Demho|19|1|2|1|0|11|yes
+2026-12-04|2400724|245719|1|Nuke|Betclic|B8|Prism|19|1|5|1|0|4|yes
+2026-12-04|2400724|245724|2|Mirage|B8|Betclic|npl|23|3|2|3|0|20|yes
+2026-12-04|2400724|245724|2|Mirage|B8|Betclic|s1zzi|23|5|4|5|17|21|yes
+2026-12-04|2400724|245724|2|Mirage|B8|Betclic|kensizor|23|3|0|3|0|14|yes
+2026-12-04|2400724|245724|2|Mirage|B8|Betclic|esenthial|23|1|1|1|0|15|yes
+2026-12-04|2400724|245724|2|Mirage|B8|Betclic|alex666|23|3|1|3|0|11|yes
+2026-12-04|2400724|245724|2|Mirage|Betclic|B8|Demho|23|4|0|4|0|19|yes
+2026-12-04|2400724|245724|2|Mirage|Betclic|B8|Qlocuu|23|0|5|0|0|19|yes
+2026-12-04|2400724|245724|2|Mirage|Betclic|B8|Prism|23|3|0|3|0|20|yes
+2026-12-04|2400724|245724|2|Mirage|Betclic|B8|ex1st|23|0|3|0|0|8|yes
+2026-12-04|2400724|245724|2|Mirage|Betclic|B8|Brain47|23|1|7|1|4|5|yes
+2026-12-04|2400772|245625|1|Ancient|MOUZ|Nemiga|Spinx|24|0|2|0|0|19|yes
+2026-12-04|2400772|245625|1|Ancient|MOUZ|Nemiga|PR|24|4|2|4|0|20|yes
+2026-12-04|2400772|245625|1|Ancient|MOUZ|Nemiga|xertioN|24|1|4|1|0|18|yes
+2026-12-04|2400772|245625|1|Ancient|MOUZ|Nemiga|torzsi|24|2|2|2|9|16|yes
+2026-12-04|2400772|245625|1|Ancient|MOUZ|Nemiga|xelex|24|4|3|4|0|14|yes
+2026-12-04|2400772|245625|1|Ancient|Nemiga|MOUZ|KaiR0N-|24|4|3|4|0|17|yes
+2026-12-04|2400772|245625|1|Ancient|Nemiga|MOUZ|syph0|24|1|1|1|1|17|yes
+2026-12-04|2400772|245625|1|Ancient|Nemiga|MOUZ|robo|24|4|4|4|0|15|yes
+2026-12-04|2400772|245625|1|Ancient|Nemiga|MOUZ|khaN|24|2|3|2|4|16|yes
+2026-12-04|2400772|245625|1|Ancient|Nemiga|MOUZ|Xant3r|24|2|0|2|0|8|yes
+2026-12-04|2400772|245628|2|Nuke|MOUZ|Nemiga|Spinx|17|4|2|4|0|9|yes
+2026-12-04|2400772|245628|2|Nuke|MOUZ|Nemiga|torzsi|17|1|1|1|1|11|yes
+2026-12-04|2400772|245628|2|Nuke|MOUZ|Nemiga|xertioN|17|1|1|1|0|8|yes
+2026-12-04|2400772|245628|2|Nuke|MOUZ|Nemiga|PR|17|2|1|2|0|10|yes
+2026-12-04|2400772|245628|2|Nuke|MOUZ|Nemiga|xelex|17|0|4|0|1|3|yes
+2026-12-04|2400772|245628|2|Nuke|Nemiga|MOUZ|syph0|17|1|0|1|1|14|yes
+2026-12-04|2400772|245628|2|Nuke|Nemiga|MOUZ|Xant3r|17|2|1|2|0|16|yes
+2026-12-04|2400772|245628|2|Nuke|Nemiga|MOUZ|khaN|17|2|3|2|7|13|yes
+2026-12-04|2400772|245628|2|Nuke|Nemiga|MOUZ|KaiR0N-|17|3|2|3|0|18|yes
+2026-12-04|2400772|245628|2|Nuke|Nemiga|MOUZ|robo|17|1|2|1|0|8|yes
+2026-12-04|2400772|245631|3|Dust2|MOUZ|Nemiga|Spinx|23|4|0|4|0|18|yes
+2026-12-04|2400772|245631|3|Dust2|MOUZ|Nemiga|PR|23|4|2|4|0|16|yes
+2026-12-04|2400772|245631|3|Dust2|MOUZ|Nemiga|xelex|23|2|5|2|0|16|yes
+2026-12-04|2400772|245631|3|Dust2|MOUZ|Nemiga|torzsi|23|1|3|1|6|12|yes
+2026-12-04|2400772|245631|3|Dust2|MOUZ|Nemiga|xertioN|23|2|0|2|0|16|yes
+2026-12-04|2400772|245631|3|Dust2|Nemiga|MOUZ|syph0|23|3|2|3|0|15|yes
+2026-12-04|2400772|245631|3|Dust2|Nemiga|MOUZ|khaN|23|2|1|2|11|17|yes
+2026-12-04|2400772|245631|3|Dust2|Nemiga|MOUZ|KaiR0N-|23|3|2|3|0|8|yes
+2026-12-04|2400772|245631|3|Dust2|Nemiga|MOUZ|Xant3r|23|1|6|1|0|8|yes
+2026-12-04|2400772|245631|3|Dust2|Nemiga|MOUZ|robo|23|1|2|1|0|6|yes
+2026-12-04|2400773|245626|1|Mirage|G2|Legacy|r1nkle|24|2|0|2|8|21|yes
+2026-12-04|2400773|245626|1|Mirage|G2|Legacy|huNter-|24|4|2|4|0|15|yes
+2026-12-04|2400773|245626|1|Mirage|G2|Legacy|MATYS|24|2|2|2|0|13|yes
+2026-12-04|2400773|245626|1|Mirage|G2|Legacy|HeavyGod|24|1|6|1|0|8|yes
+2026-12-04|2400773|245626|1|Mirage|G2|Legacy|NertZ|24|1|4|1|0|9|yes
+2026-12-04|2400773|245626|1|Mirage|Legacy|G2|latto|24|5|1|5|0|22|yes
+2026-12-04|2400773|245626|1|Mirage|Legacy|G2|dumau|24|4|3|4|0|20|yes
+2026-12-04|2400773|245626|1|Mirage|Legacy|G2|try|24|2|2|2|7|17|yes
+2026-12-04|2400773|245626|1|Mirage|Legacy|G2|arT|24|2|2|2|1|11|yes
+2026-12-04|2400773|245626|1|Mirage|Legacy|G2|ksloks|24|1|2|1|0|12|yes
+2026-12-04|2400773|245629|2|Inferno|G2|Legacy|HeavyGod|29|5|4|5|0|24|yes
+2026-12-04|2400773|245629|2|Inferno|G2|Legacy|huNter-|29|1|0|1|0|21|yes
+2026-12-04|2400773|245629|2|Inferno|G2|Legacy|MATYS|29|3|2|3|0|18|yes
+2026-12-04|2400773|245629|2|Inferno|G2|Legacy|r1nkle|29|3|3|3|3|16|yes
+2026-12-04|2400773|245629|2|Inferno|G2|Legacy|NertZ|29|3|5|3|1|8|yes
+2026-12-04|2400773|245629|2|Inferno|Legacy|G2|arT|29|2|1|2|1|25|yes
+2026-12-04|2400773|245629|2|Inferno|Legacy|G2|try|29|4|5|4|11|20|yes
+2026-12-04|2400773|245629|2|Inferno|Legacy|G2|dumau|29|5|3|5|0|16|yes
+2026-12-04|2400773|245629|2|Inferno|Legacy|G2|latto|29|1|3|1|0|13|yes
+2026-12-04|2400773|245629|2|Inferno|Legacy|G2|ksloks|29|2|3|2|0|15|yes
+2026-12-04|2400773|245632|3|Dust2|G2|Legacy|MATYS|20|1|0|1|0|19|yes
+2026-12-04|2400773|245632|3|Dust2|G2|Legacy|HeavyGod|20|4|3|4|0|19|yes
+2026-12-04|2400773|245632|3|Dust2|G2|Legacy|huNter-|20|2|0|2|1|16|yes
+2026-12-04|2400773|245632|3|Dust2|G2|Legacy|r1nkle|20|2|2|2|6|10|yes
+2026-12-04|2400773|245632|3|Dust2|G2|Legacy|NertZ|20|1|5|1|4|8|yes
+2026-12-04|2400773|245632|3|Dust2|Legacy|G2|dumau|20|5|0|5|0|21|yes
+2026-12-04|2400773|245632|3|Dust2|Legacy|G2|latto|20|1|2|1|0|10|yes
+2026-12-04|2400773|245632|3|Dust2|Legacy|G2|try|20|1|2|1|6|11|yes
+2026-12-04|2400773|245632|3|Dust2|Legacy|G2|ksloks|20|1|2|1|0|8|yes
+2026-12-04|2400773|245632|3|Dust2|Legacy|G2|arT|20|2|4|2|0|7|yes
+2026-12-04|2400774|245633|1|Inferno|Natus Vincere|Vitality|b1t|23|2|1|2|0|16|yes
+2026-12-04|2400774|245633|1|Inferno|Natus Vincere|Vitality|Aleksib|23|2|0|2|0|19|yes
+2026-12-04|2400774|245633|1|Inferno|Natus Vincere|Vitality|w0nderful|23|2|1|2|7|16|yes
+2026-12-04|2400774|245633|1|Inferno|Natus Vincere|Vitality|iM|23|1|2|1|0|13|yes
+2026-12-04|2400774|245633|1|Inferno|Natus Vincere|Vitality|makazze|23|4|8|4|0|9|yes
+2026-12-04|2400774|245633|1|Inferno|Vitality|Natus Vincere|ZywOo|23|5|2|5|3|23|yes
+2026-12-04|2400774|245633|1|Inferno|Vitality|Natus Vincere|ropz|23|2|0|2|0|18|yes
+2026-12-04|2400774|245633|1|Inferno|Vitality|Natus Vincere|flameZ|23|4|3|4|0|15|yes
+2026-12-04|2400774|245633|1|Inferno|Vitality|Natus Vincere|mezii|23|0|2|0|0|14|yes
+2026-12-04|2400774|245633|1|Inferno|Vitality|Natus Vincere|apEX|23|1|4|1|0|6|yes
+2026-12-04|2400774|245635|2|Anubis|Natus Vincere|Vitality|b1t|24|3|0|3|0|24|yes
+2026-12-04|2400774|245635|2|Anubis|Natus Vincere|Vitality|Aleksib|24|0|1|0|0|22|yes
+2026-12-04|2400774|245635|2|Anubis|Natus Vincere|Vitality|makazze|24|3|2|3|0|18|yes
+2026-12-04|2400774|245635|2|Anubis|Natus Vincere|Vitality|w0nderful|24|4|3|4|5|15|yes
+2026-12-04|2400774|245635|2|Anubis|Natus Vincere|Vitality|iM|24|3|5|3|0|7|yes
+2026-12-04|2400774|245635|2|Anubis|Vitality|Natus Vincere|ZywOo|24|4|2|4|10|23|yes
+2026-12-04|2400774|245635|2|Anubis|Vitality|Natus Vincere|ropz|24|1|2|1|0|18|yes
+2026-12-04|2400774|245635|2|Anubis|Vitality|Natus Vincere|flameZ|24|2|3|2|0|17|yes
+2026-12-04|2400774|245635|2|Anubis|Vitality|Natus Vincere|mezii|24|2|3|2|0|16|yes
+2026-12-04|2400774|245635|2|Anubis|Vitality|Natus Vincere|apEX|24|2|3|2|0|11|yes
+2026-12-04|2400774|245643|3|Cache|Natus Vincere|Vitality|w0nderful|28|6|2|6|10|26|yes
+2026-12-04|2400774|245643|3|Cache|Natus Vincere|Vitality|iM|28|3|2|3|0|26|yes
+2026-12-04|2400774|245643|3|Cache|Natus Vincere|Vitality|b1t|28|4|1|4|0|22|yes
+2026-12-04|2400774|245643|3|Cache|Natus Vincere|Vitality|makazze|28|4|5|4|0|18|yes
+2026-12-04|2400774|245643|3|Cache|Natus Vincere|Vitality|Aleksib|28|0|1|0|0|14|yes
+2026-12-04|2400774|245643|3|Cache|Vitality|Natus Vincere|mezii|28|2|2|2|0|28|yes
+2026-12-04|2400774|245643|3|Cache|Vitality|Natus Vincere|ZywOo|28|2|3|2|8|23|yes
+2026-12-04|2400774|245643|3|Cache|Vitality|Natus Vincere|ropz|28|3|2|3|0|16|yes
+2026-12-04|2400774|245643|3|Cache|Vitality|Natus Vincere|apEX|28|3|4|3|0|14|yes
+2026-12-04|2400774|245643|3|Cache|Vitality|Natus Vincere|flameZ|28|1|6|1|0|18|yes
+2026-12-04|2400775|245634|1|Ancient|Falcons|Ninjas in Pyjamas|kyousuke|19|3|2|3|0|16|yes
+2026-12-04|2400775|245634|1|Ancient|Falcons|Ninjas in Pyjamas|NiKo|19|1|1|1|0|13|yes
+2026-12-04|2400775|245634|1|Ancient|Falcons|Ninjas in Pyjamas|TeSeS|19|0|0|0|0|10|yes
+2026-12-04|2400775|245634|1|Ancient|Falcons|Ninjas in Pyjamas|m0NESY|19|2|5|2|3|6|yes
+2026-12-04|2400775|245634|1|Ancient|Falcons|Ninjas in Pyjamas|karrigan|19|2|3|2|0|5|yes
+2026-12-04|2400775|245634|1|Ancient|Ninjas in Pyjamas|Falcons|Krimbo|19|3|0|3|0|19|yes
+2026-12-04|2400775|245634|1|Ancient|Ninjas in Pyjamas|Falcons|stavn|19|3|1|3|8|16|yes
+2026-12-04|2400775|245634|1|Ancient|Ninjas in Pyjamas|Falcons|sjuush|19|0|2|0|0|17|yes
+2026-12-04|2400775|245634|1|Ancient|Ninjas in Pyjamas|Falcons|xKacpersky|19|4|2|4|0|9|yes
+2026-12-04|2400775|245634|1|Ancient|Ninjas in Pyjamas|Falcons|adamb|19|1|3|1|0|12|yes
+2026-12-04|2400775|245637|2|Dust2|Falcons|Ninjas in Pyjamas|m0NESY|20|7|0|7|8|21|yes
+2026-12-04|2400775|245637|2|Dust2|Falcons|Ninjas in Pyjamas|TeSeS|20|2|2|2|0|13|yes
+2026-12-04|2400775|245637|2|Dust2|Falcons|Ninjas in Pyjamas|kyousuke|20|0|3|0|0|10|yes
+2026-12-04|2400775|245637|2|Dust2|Falcons|Ninjas in Pyjamas|NiKo|20|1|3|1|0|6|yes
+2026-12-04|2400775|245637|2|Dust2|Falcons|Ninjas in Pyjamas|karrigan|20|0|2|0|0|4|yes
+2026-12-04|2400775|245637|2|Dust2|Ninjas in Pyjamas|Falcons|adamb|20|2|2|2|0|18|yes
+2026-12-04|2400775|245637|2|Dust2|Ninjas in Pyjamas|Falcons|Krimbo|20|2|1|2|0|16|yes
+2026-12-04|2400775|245637|2|Dust2|Ninjas in Pyjamas|Falcons|xKacpersky|20|3|2|3|0|14|yes
+2026-12-04|2400775|245637|2|Dust2|Ninjas in Pyjamas|Falcons|sjuush|20|3|3|3|0|16|yes
+2026-12-04|2400775|245637|2|Dust2|Ninjas in Pyjamas|Falcons|stavn|20|0|2|0|9|9|yes
+2026-12-04|2400776|245661|1|Dust2|FUT|Spirit|xfl0ud|21|4|2|4|0|16|yes
+2026-12-04|2400776|245661|1|Dust2|FUT|Spirit|dem0n|21|3|1|3|0|23|yes
+2026-12-04|2400776|245661|1|Dust2|FUT|Spirit|SunPayus|21|1|0|1|5|11|yes
+2026-12-04|2400776|245661|1|Dust2|FUT|Spirit|dziugss|21|2|0|2|0|9|yes
+2026-12-04|2400776|245661|1|Dust2|FUT|Spirit|Krabeni|21|4|4|4|0|14|yes
+2026-12-04|2400776|245661|1|Dust2|Spirit|FUT|donk|21|2|1|2|0|15|yes
+2026-12-04|2400776|245661|1|Dust2|Spirit|FUT|magixx|21|2|3|2|1|14|yes
+2026-12-04|2400776|245661|1|Dust2|Spirit|FUT|sh1ro|21|1|5|1|5|12|yes
+2026-12-04|2400776|245661|1|Dust2|Spirit|FUT|zont1x|21|0|1|0|0|9|yes
+2026-12-04|2400776|245661|1|Dust2|Spirit|FUT|tN1R|21|2|4|2|0|10|yes
+2026-12-04|2400776|245668|2|Cache|FUT|Spirit|SunPayus|17|1|0|1|2|13|yes
+2026-12-04|2400776|245668|2|Cache|FUT|Spirit|dziugss|17|1|1|1|0|10|yes
+2026-12-04|2400776|245668|2|Cache|FUT|Spirit|xfl0ud|17|0|3|0|0|8|yes
+2026-12-04|2400776|245668|2|Cache|FUT|Spirit|dem0n|17|1|2|1|0|5|yes
+2026-12-04|2400776|245668|2|Cache|FUT|Spirit|Krabeni|17|1|7|1|0|4|yes
+2026-12-04|2400776|245668|2|Cache|Spirit|FUT|magixx|17|3|0|3|0|19|yes
+2026-12-04|2400776|245668|2|Cache|Spirit|FUT|tN1R|17|2|0|2|0|15|yes
+2026-12-04|2400776|245668|2|Cache|Spirit|FUT|zont1x|17|3|0|3|0|13|yes
+2026-12-04|2400776|245668|2|Cache|Spirit|FUT|donk|17|3|3|3|0|11|yes
+2026-12-04|2400776|245668|2|Cache|Spirit|FUT|sh1ro|17|2|1|2|7|12|yes
+2026-12-04|2400776|245674|3|Anubis|FUT|Spirit|xfl0ud|22|3|1|3|0|19|yes
+2026-12-04|2400776|245674|3|Anubis|FUT|Spirit|dem0n|22|2|3|2|0|20|yes
+2026-12-04|2400776|245674|3|Anubis|FUT|Spirit|Krabeni|22|4|3|4|0|16|yes
+2026-12-04|2400776|245674|3|Anubis|FUT|Spirit|dziugss|22|2|3|2|0|12|yes
+2026-12-04|2400776|245674|3|Anubis|FUT|Spirit|SunPayus|22|0|1|0|5|7|yes
+2026-12-04|2400776|245674|3|Anubis|Spirit|FUT|tN1R|22|3|4|3|0|18|yes
+2026-12-04|2400776|245674|3|Anubis|Spirit|FUT|sh1ro|22|0|1|0|8|15|yes
+2026-12-04|2400776|245674|3|Anubis|Spirit|FUT|zont1x|22|3|2|3|0|10|yes
+2026-12-04|2400776|245674|3|Anubis|Spirit|FUT|donk|22|2|1|2|0|11|yes
+2026-12-04|2400776|245674|3|Anubis|Spirit|FUT|magixx|22|3|3|3|0|8|yes
+2026-12-04|2400777|245644|1|Mirage|Astralis|BETBOOM|phzy|15|4|0|4|8|15|yes
+2026-12-04|2400777|245644|1|Mirage|Astralis|BETBOOM|ryu|15|1|0|1|0|14|yes
+2026-12-04|2400777|245644|1|Mirage|Astralis|BETBOOM|siuhy|15|4|2|4|0|16|yes
+2026-12-04|2400777|245644|1|Mirage|Astralis|BETBOOM|Staehr|15|1|1|1|0|12|yes
+2026-12-04|2400777|245644|1|Mirage|Astralis|BETBOOM|Anlelele|15|1|1|1|0|9|yes
+2026-12-04|2400777|245644|1|Mirage|BETBOOM|Astralis|zorte|15|0|0|0|1|6|yes
+2026-12-04|2400777|245644|1|Mirage|BETBOOM|Astralis|d1Ledez|15|2|1|2|0|4|yes
+2026-12-04|2400777|245644|1|Mirage|BETBOOM|Astralis|Magnojez|15|2|4|2|0|5|yes
+2026-12-04|2400777|245644|1|Mirage|BETBOOM|Astralis|Boombl4|15|0|4|0|0|4|yes
+2026-12-04|2400777|245644|1|Mirage|BETBOOM|Astralis|S1ren|15|0|2|0|0|5|yes
+2026-12-04|2400777|245655|2|Cache|Astralis|BETBOOM|ryu|16|1|2|1|0|17|yes
+2026-12-04|2400777|245655|2|Cache|Astralis|BETBOOM|Anlelele|16|1|1|1|0|6|yes
+2026-12-04|2400777|245655|2|Cache|Astralis|BETBOOM|Staehr|16|1|3|1|0|6|yes
+2026-12-04|2400777|245655|2|Cache|Astralis|BETBOOM|siuhy|16|1|3|1|0|4|yes
+2026-12-04|2400777|245655|2|Cache|Astralis|BETBOOM|phzy|16|0|3|0|0|7|yes
+2026-12-04|2400777|245655|2|Cache|BETBOOM|Astralis|Magnojez|16|2|0|2|0|19|yes
+2026-12-04|2400777|245655|2|Cache|BETBOOM|Astralis|zorte|16|0|0|0|3|17|yes
+2026-12-04|2400777|245655|2|Cache|BETBOOM|Astralis|S1ren|16|4|1|4|0|15|yes
+2026-12-04|2400777|245655|2|Cache|BETBOOM|Astralis|d1Ledez|16|5|1|5|0|10|yes
+2026-12-04|2400777|245655|2|Cache|BETBOOM|Astralis|Boombl4|16|1|2|1|0|7|yes
+2026-12-04|2400777|245666|3|Dust2|Astralis|BETBOOM|phzy|24|5|1|5|14|22|yes
+2026-12-04|2400777|245666|3|Dust2|Astralis|BETBOOM|ryu|24|1|1|1|1|17|yes
+2026-12-04|2400777|245666|3|Dust2|Astralis|BETBOOM|siuhy|24|3|4|3|0|12|yes
+2026-12-04|2400777|245666|3|Dust2|Astralis|BETBOOM|Staehr|24|0|3|0|0|10|yes
+2026-12-04|2400777|245666|3|Dust2|Astralis|BETBOOM|Anlelele|24|2|4|2|0|16|yes
+2026-12-04|2400777|245666|3|Dust2|BETBOOM|Astralis|Boombl4|24|3|2|3|0|16|yes
+2026-12-04|2400777|245666|3|Dust2|BETBOOM|Astralis|Magnojez|24|4|4|4|0|20|yes
+2026-12-04|2400777|245666|3|Dust2|BETBOOM|Astralis|zorte|24|3|1|3|9|19|yes
+2026-12-04|2400777|245666|3|Dust2|BETBOOM|Astralis|d1Ledez|24|2|1|2|0|13|yes
+2026-12-04|2400777|245666|3|Dust2|BETBOOM|Astralis|S1ren|24|1|3|1|0|12|yes
+2026-12-04|2400778|245687|1|Cache|FURIA|1win|molodoy|14|1|1|1|12|21|yes
+2026-12-04|2400778|245687|1|Cache|FURIA|1win|KSCERATO|14|1|1|1|0|10|yes
+2026-12-04|2400778|245687|1|Cache|FURIA|1win|YEKINDAR|14|4|1|4|0|16|yes
+2026-12-04|2400778|245687|1|Cache|FURIA|1win|yuurih|14|1|0|1|0|9|yes
+2026-12-04|2400778|245687|1|Cache|FURIA|1win|FalleN|14|4|0|4|0|11|yes
+2026-12-04|2400778|245687|1|Cache|1win|FURIA|fame|14|1|2|1|0|9|yes
+2026-12-04|2400778|245687|1|Cache|1win|FURIA|BELCHONOKK|14|2|3|2|0|7|yes
+2026-12-04|2400778|245687|1|Cache|1win|FURIA|nafany|14|0|3|0|0|5|yes
+2026-12-04|2400778|245687|1|Cache|1win|FURIA|ArtFr0st|14|0|1|0|2|4|yes
+2026-12-04|2400778|245687|1|Cache|1win|FURIA|Ax1Le|14|0|2|0|0|2|yes
+2026-12-04|2400778|245700|2|Dust2|FURIA|1win|molodoy|19|6|0|6|13|18|yes
+2026-12-04|2400778|245700|2|Dust2|FURIA|1win|YEKINDAR|19|2|3|2|1|17|yes
+2026-12-04|2400778|245700|2|Dust2|FURIA|1win|FalleN|19|0|3|0|0|9|yes
+2026-12-04|2400778|245700|2|Dust2|FURIA|1win|yuurih|19|0|0|0|0|10|yes
+2026-12-04|2400778|245700|2|Dust2|FURIA|1win|KSCERATO|19|2|3|2|0|12|yes
+2026-12-04|2400778|245700|2|Dust2|1win|FURIA|fame|19|2|2|2|0|15|yes
+2026-12-04|2400778|245700|2|Dust2|1win|FURIA|ArtFr0st|19|1|2|1|4|9|yes
+2026-12-04|2400778|245700|2|Dust2|1win|FURIA|Ax1Le|19|2|1|2|0|9|yes
+2026-12-04|2400778|245700|2|Dust2|1win|FURIA|nafany|19|2|1|2|0|9|yes
+2026-12-04|2400778|245700|2|Dust2|1win|FURIA|BELCHONOKK|19|2|4|2|0|5|yes
+2026-12-04|2400779|245673|1|Nuke|Aurora|100 Thieves|Jimpphat|24|3|1|3|0|23|yes
+2026-12-04|2400779|245673|1|Nuke|Aurora|100 Thieves|Wicadia|24|1|1|1|0|20|yes
+2026-12-04|2400779|245673|1|Nuke|Aurora|100 Thieves|kyxsan|24|3|2|3|0|13|yes
+2026-12-04|2400779|245673|1|Nuke|Aurora|100 Thieves|woxic|24|4|2|4|4|15|yes
+2026-12-04|2400779|245673|1|Nuke|Aurora|100 Thieves|XANTARES|24|3|4|3|0|13|yes
+2026-12-04|2400779|245673|1|Nuke|100 Thieves|Aurora|device|24|3|0|3|12|17|yes
+2026-12-04|2400779|245673|1|Nuke|100 Thieves|Aurora|rain|24|1|5|1|0|14|yes
+2026-12-04|2400779|245673|1|Nuke|100 Thieves|Aurora|poiii|24|1|1|1|0|14|yes
+2026-12-04|2400779|245673|1|Nuke|100 Thieves|Aurora|sirah|24|1|4|1|0|16|yes
+2026-12-04|2400779|245673|1|Nuke|100 Thieves|Aurora|Gizmy|24|4|4|4|0|12|yes
+2026-12-04|2400779|245689|2|Dust2|Aurora|100 Thieves|Wicadia|22|4|2|4|3|25|yes
+2026-12-04|2400779|245689|2|Dust2|Aurora|100 Thieves|woxic|22|1|1|1|7|15|yes
+2026-12-04|2400779|245689|2|Dust2|Aurora|100 Thieves|Jimpphat|22|3|2|3|0|15|yes
+2026-12-04|2400779|245689|2|Dust2|Aurora|100 Thieves|XANTARES|22|3|1|3|0|14|yes
+2026-12-04|2400779|245689|2|Dust2|Aurora|100 Thieves|kyxsan|22|2|3|2|0|8|yes
+2026-12-04|2400779|245689|2|Dust2|100 Thieves|Aurora|poiii|22|1|1|1|1|15|yes
+2026-12-04|2400779|245689|2|Dust2|100 Thieves|Aurora|device|22|2|4|2|7|12|yes
+2026-12-04|2400779|245689|2|Dust2|100 Thieves|Aurora|rain|22|2|3|2|0|12|yes
+2026-12-04|2400779|245689|2|Dust2|100 Thieves|Aurora|Gizmy|22|2|3|2|0|17|yes
+2026-12-04|2400779|245689|2|Dust2|100 Thieves|Aurora|sirah|22|2|2|2|2|14|yes
+2026-12-05|2400725|245805|1|Ancient|fnatic|BIG|cairne|17|4|2|4|0|11|yes
+2026-12-05|2400725|245805|1|Ancient|fnatic|BIG|jackasmo|17|1|3|1|0|10|yes
+2026-12-05|2400725|245805|1|Ancient|fnatic|BIG|mazay|17|3|2|3|0|12|yes
+2026-12-05|2400725|245805|1|Ancient|fnatic|BIG|jambo|17|1|0|1|2|8|yes
+2026-12-05|2400725|245805|1|Ancient|fnatic|BIG|fEAR|17|1|0|1|0|8|yes
+2026-12-05|2400725|245805|1|Ancient|BIG|fnatic|faveN|17|0|2|0|0|16|yes
+2026-12-05|2400725|245805|1|Ancient|BIG|fnatic|tabseN|17|1|2|1|0|16|yes
+2026-12-05|2400725|245805|1|Ancient|BIG|fnatic|blameF|17|4|2|4|0|19|yes
+2026-12-05|2400725|245805|1|Ancient|BIG|fnatic|JDC|17|1|3|1|0|13|yes
+2026-12-05|2400725|245805|1|Ancient|BIG|fnatic|gr1ks|17|1|1|1|5|10|yes
+2026-12-05|2400725|245810|2|Mirage|fnatic|BIG|mazay|23|8|2|8|0|21|yes
+2026-12-05|2400725|245810|2|Mirage|fnatic|BIG|cairne|23|3|0|3|0|16|yes
+2026-12-05|2400725|245810|2|Mirage|fnatic|BIG|jackasmo|23|1|1|1|0|18|yes
+2026-12-05|2400725|245810|2|Mirage|fnatic|BIG|fEAR|23|0|3|0|0|9|yes
+2026-12-05|2400725|245810|2|Mirage|fnatic|BIG|jambo|23|1|4|1|1|6|yes
+2026-12-05|2400725|245810|2|Mirage|BIG|fnatic|blameF|23|1|1|1|0|24|yes
+2026-12-05|2400725|245810|2|Mirage|BIG|fnatic|faveN|23|3|2|3|0|19|yes
+2026-12-05|2400725|245810|2|Mirage|BIG|fnatic|gr1ks|23|2|1|2|10|16|yes
+2026-12-05|2400725|245810|2|Mirage|BIG|fnatic|tabseN|23|1|5|1|0|13|yes
+2026-12-05|2400725|245810|2|Mirage|BIG|fnatic|JDC|23|3|4|3|0|14|yes
+2026-12-05|2400726|245825|1|Nuke|SAW|B8|Jayy2s|16|1|1|1|0|18|yes
+2026-12-05|2400726|245825|1|Nuke|SAW|B8|MUTiRiS|16|2|2|2|0|13|yes
+2026-12-05|2400726|245825|1|Nuke|SAW|B8|story|16|2|0|2|7|14|yes
+2026-12-05|2400726|245825|1|Nuke|SAW|B8|ewjerkz|16|3|1|3|0|10|yes
+2026-12-05|2400726|245825|1|Nuke|SAW|B8|krazy|16|2|2|2|0|10|yes
+2026-12-05|2400726|245825|1|Nuke|B8|SAW|npl|16|1|3|1|0|9|yes
+2026-12-05|2400726|245825|1|Nuke|B8|SAW|kensizor|16|0|2|0|0|11|yes
+2026-12-05|2400726|245825|1|Nuke|B8|SAW|esenthial|16|0|0|0|0|11|yes
+2026-12-05|2400726|245825|1|Nuke|B8|SAW|alex666|16|3|4|3|0|7|yes
+2026-12-05|2400726|245825|1|Nuke|B8|SAW|s1zzi|16|2|1|2|2|5|yes
+2026-12-05|2400726|245837|2|Dust2|SAW|B8|ewjerkz|21|4|0|4|0|13|yes
+2026-12-05|2400726|245837|2|Dust2|SAW|B8|krazy|21|4|1|4|1|17|yes
+2026-12-05|2400726|245837|2|Dust2|SAW|B8|Jayy2s|21|2|1|2|0|18|yes
+2026-12-05|2400726|245837|2|Dust2|SAW|B8|story|21|2|4|2|11|17|yes
+2026-12-05|2400726|245837|2|Dust2|SAW|B8|MUTiRiS|21|1|2|1|0|15|yes
+2026-12-05|2400726|245837|2|Dust2|B8|SAW|esenthial|21|1|1|1|0|17|yes
+2026-12-05|2400726|245837|2|Dust2|B8|SAW|kensizor|21|1|2|1|0|16|yes
+2026-12-05|2400726|245837|2|Dust2|B8|SAW|s1zzi|21|2|2|2|6|11|yes
+2026-12-05|2400726|245837|2|Dust2|B8|SAW|npl|21|3|3|3|3|8|yes
+2026-12-05|2400726|245837|2|Dust2|B8|SAW|alex666|21|1|5|1|1|7|yes
+2026-12-05|2400780|245782|1|Dust2|Ninjas in Pyjamas|Vitality|Krimbo|19|3|4|3|2|19|yes
+2026-12-05|2400780|245782|1|Dust2|Ninjas in Pyjamas|Vitality|sjuush|19|1|2|1|0|9|yes
+2026-12-05|2400780|245782|1|Dust2|Ninjas in Pyjamas|Vitality|stavn|19|1|0|1|7|10|yes
+2026-12-05|2400780|245782|1|Dust2|Ninjas in Pyjamas|Vitality|xKacpersky|19|0|5|0|0|10|yes
+2026-12-05|2400780|245782|1|Dust2|Ninjas in Pyjamas|Vitality|adamb|19|1|2|1|0|6|yes
+2026-12-05|2400780|245782|1|Dust2|Vitality|Ninjas in Pyjamas|apEX|19|3|1|3|0|17|yes
+2026-12-05|2400780|245782|1|Dust2|Vitality|Ninjas in Pyjamas|flameZ|19|3|3|3|0|18|yes
+2026-12-05|2400780|245782|1|Dust2|Vitality|Ninjas in Pyjamas|ZywOo|19|1|1|1|3|17|yes
+2026-12-05|2400780|245782|1|Dust2|Vitality|Ninjas in Pyjamas|ropz|19|2|0|2|0|17|yes
+2026-12-05|2400780|245782|1|Dust2|Vitality|Ninjas in Pyjamas|mezii|19|4|1|4|0|12|yes
+2026-12-05|2400780|245784|2|Nuke|Ninjas in Pyjamas|Vitality|stavn|18|1|4|1|6|13|yes
+2026-12-05|2400780|245784|2|Nuke|Ninjas in Pyjamas|Vitality|sjuush|18|2|3|2|0|13|yes
+2026-12-05|2400780|245784|2|Nuke|Ninjas in Pyjamas|Vitality|adamb|18|1|4|1|0|10|yes
+2026-12-05|2400780|245784|2|Nuke|Ninjas in Pyjamas|Vitality|xKacpersky|18|1|0|1|0|7|yes
+2026-12-05|2400780|245784|2|Nuke|Ninjas in Pyjamas|Vitality|Krimbo|18|0|2|0|0|4|yes
+2026-12-05|2400780|245784|2|Nuke|Vitality|Ninjas in Pyjamas|ZywOo|18|3|0|3|1|23|yes
+2026-12-05|2400780|245784|2|Nuke|Vitality|Ninjas in Pyjamas|mezii|18|2|0|2|0|15|yes
+2026-12-05|2400780|245784|2|Nuke|Vitality|Ninjas in Pyjamas|ropz|18|2|0|2|0|16|yes
+2026-12-05|2400780|245784|2|Nuke|Vitality|Ninjas in Pyjamas|apEX|18|2|1|2|0|11|yes
+2026-12-05|2400780|245784|2|Nuke|Vitality|Ninjas in Pyjamas|flameZ|18|4|4|4|0|10|yes
+2026-12-05|2400781|245783|1|Mirage|Nemiga|Legacy|syph0|20|2|3|2|0|11|yes
+2026-12-05|2400781|245783|1|Mirage|Nemiga|Legacy|KaiR0N-|20|3|3|3|0|11|yes
+2026-12-05|2400781|245783|1|Mirage|Nemiga|Legacy|robo|20|1|3|1|0|9|yes
+2026-12-05|2400781|245783|1|Mirage|Nemiga|Legacy|khaN|20|0|0|0|2|8|yes
+2026-12-05|2400781|245783|1|Mirage|Nemiga|Legacy|Xant3r|20|2|3|2|1|7|yes
+2026-12-05|2400781|245783|1|Mirage|Legacy|Nemiga|dumau|20|4|3|4|0|21|yes
+2026-12-05|2400781|245783|1|Mirage|Legacy|Nemiga|arT|20|4|3|4|0|18|yes
+2026-12-05|2400781|245783|1|Mirage|Legacy|Nemiga|try|20|1|0|1|7|12|yes
+2026-12-05|2400781|245783|1|Mirage|Legacy|Nemiga|latto|20|2|0|2|1|16|yes
+2026-12-05|2400781|245783|1|Mirage|Legacy|Nemiga|ksloks|20|1|2|1|0|7|yes
+2026-12-05|2400781|245785|2|Ancient|Nemiga|Legacy|KaiR0N-|24|3|3|3|0|20|yes
+2026-12-05|2400781|245785|2|Ancient|Nemiga|Legacy|syph0|24|2|4|2|0|15|yes
+2026-12-05|2400781|245785|2|Ancient|Nemiga|Legacy|khaN|24|3|2|3|7|14|yes
+2026-12-05|2400781|245785|2|Ancient|Nemiga|Legacy|robo|24|0|2|0|0|9|yes
+2026-12-05|2400781|245785|2|Ancient|Nemiga|Legacy|Xant3r|24|1|4|1|0|16|yes
+2026-12-05|2400781|245785|2|Ancient|Legacy|Nemiga|dumau|24|5|2|5|0|25|yes
+2026-12-05|2400781|245785|2|Ancient|Legacy|Nemiga|arT|24|4|2|4|2|23|yes
+2026-12-05|2400781|245785|2|Ancient|Legacy|Nemiga|latto|24|3|1|3|0|22|yes
+2026-12-05|2400781|245785|2|Ancient|Legacy|Nemiga|ksloks|24|2|0|2|0|14|yes
+2026-12-05|2400781|245785|2|Ancient|Legacy|Nemiga|try|24|1|4|1|3|12|yes
+2026-12-05|2400782|245786|1|Inferno|1win|MOUZ|BELCHONOKK|16|0|0|0|0|9|yes
+2026-12-05|2400782|245786|1|Inferno|1win|MOUZ|nafany|16|3|3|3|0|10|yes
+2026-12-05|2400782|245786|1|Inferno|1win|MOUZ|fame|16|0|3|0|0|7|yes
+2026-12-05|2400782|245786|1|Inferno|1win|MOUZ|ArtFr0st|16|1|2|1|2|4|yes
+2026-12-05|2400782|245786|1|Inferno|1win|MOUZ|Ax1Le|16|0|4|0|0|4|yes
+2026-12-05|2400782|245786|1|Inferno|MOUZ|1win|torzsi|16|1|0|1|3|13|yes
+2026-12-05|2400782|245786|1|Inferno|MOUZ|1win|Spinx|16|1|1|1|0|12|yes
+2026-12-05|2400782|245786|1|Inferno|MOUZ|1win|xertioN|16|6|2|6|0|11|yes
+2026-12-05|2400782|245786|1|Inferno|MOUZ|1win|PR|16|3|1|3|0|8|yes
+2026-12-05|2400782|245786|1|Inferno|MOUZ|1win|xelex|16|1|0|1|0|12|yes
+2026-12-05|2400782|245789|2|Cache|1win|MOUZ|Ax1Le|18|6|1|6|0|22|yes
+2026-12-05|2400782|245789|2|Cache|1win|MOUZ|fame|18|0|2|0|0|12|yes
+2026-12-05|2400782|245789|2|Cache|1win|MOUZ|ArtFr0st|18|1|0|1|5|14|yes
+2026-12-05|2400782|245789|2|Cache|1win|MOUZ|BELCHONOKK|18|2|0|2|0|11|yes
+2026-12-05|2400782|245789|2|Cache|1win|MOUZ|nafany|18|1|5|1|0|3|yes
+2026-12-05|2400782|245789|2|Cache|MOUZ|1win|xertioN|18|4|2|4|0|13|yes
+2026-12-05|2400782|245789|2|Cache|MOUZ|1win|PR|18|1|0|1|0|10|yes
+2026-12-05|2400782|245789|2|Cache|MOUZ|1win|xelex|18|2|3|2|0|10|yes
+2026-12-05|2400782|245789|2|Cache|MOUZ|1win|Spinx|18|0|2|0|0|9|yes
+2026-12-05|2400782|245789|2|Cache|MOUZ|1win|torzsi|18|1|3|1|4|5|yes
+2026-12-05|2400782|245798|3|Dust2|1win|MOUZ|ArtFr0st|24|3|0|3|13|17|yes
+2026-12-05|2400782|245798|3|Dust2|1win|MOUZ|Ax1Le|24|1|0|1|1|20|yes
+2026-12-05|2400782|245798|3|Dust2|1win|MOUZ|nafany|24|1|7|1|0|17|yes
+2026-12-05|2400782|245798|3|Dust2|1win|MOUZ|fame|24|3|1|3|0|14|yes
+2026-12-05|2400782|245798|3|Dust2|1win|MOUZ|BELCHONOKK|24|3|5|3|0|12|yes
+2026-12-05|2400782|245798|3|Dust2|MOUZ|1win|Spinx|24|1|0|1|0|18|yes
+2026-12-05|2400782|245798|3|Dust2|MOUZ|1win|PR|24|3|2|3|3|17|yes
+2026-12-05|2400782|245798|3|Dust2|MOUZ|1win|torzsi|24|5|1|5|9|16|yes
+2026-12-05|2400782|245798|3|Dust2|MOUZ|1win|xertioN|24|2|4|2|0|14|yes
+2026-12-05|2400782|245798|3|Dust2|MOUZ|1win|xelex|24|2|4|2|0|11|yes
+2026-12-05|2400783|245787|1|Mirage|Natus Vincere|BETBOOM|iM|24|5|0|5|0|28|yes
+2026-12-05|2400783|245787|1|Mirage|Natus Vincere|BETBOOM|w0nderful|24|4|2|4|9|21|yes
+2026-12-05|2400783|245787|1|Mirage|Natus Vincere|BETBOOM|makazze|24|4|4|4|0|17|yes
+2026-12-05|2400783|245787|1|Mirage|Natus Vincere|BETBOOM|b1t|24|4|1|4|0|15|yes
+2026-12-05|2400783|245787|1|Mirage|Natus Vincere|BETBOOM|Aleksib|24|0|0|0|0|6|yes
+2026-12-05|2400783|245787|1|Mirage|BETBOOM|Natus Vincere|S1ren|24|0|1|0|0|14|yes
+2026-12-05|2400783|245787|1|Mirage|BETBOOM|Natus Vincere|Magnojez|24|4|1|4|1|20|yes
+2026-12-05|2400783|245787|1|Mirage|BETBOOM|Natus Vincere|zorte|24|1|2|1|9|16|yes
+2026-12-05|2400783|245787|1|Mirage|BETBOOM|Natus Vincere|d1Ledez|24|1|5|1|0|14|yes
+2026-12-05|2400783|245787|1|Mirage|BETBOOM|Natus Vincere|Boombl4|24|1|8|1|0|9|yes
+2026-12-05|2400783|245794|2|Ancient|Natus Vincere|BETBOOM|makazze|28|5|7|5|0|26|yes
+2026-12-05|2400783|245794|2|Ancient|Natus Vincere|BETBOOM|w0nderful|28|2|1|2|11|19|yes
+2026-12-05|2400783|245794|2|Ancient|Natus Vincere|BETBOOM|iM|28|1|2|1|1|20|yes
+2026-12-05|2400783|245794|2|Ancient|Natus Vincere|BETBOOM|b1t|28|0|2|0|1|18|yes
+2026-12-05|2400783|245794|2|Ancient|Natus Vincere|BETBOOM|Aleksib|28|2|6|2|0|13|yes
+2026-12-05|2400783|245794|2|Ancient|BETBOOM|Natus Vincere|Boombl4|28|4|2|4|0|17|yes
+2026-12-05|2400783|245794|2|Ancient|BETBOOM|Natus Vincere|d1Ledez|28|4|1|4|0|19|yes
+2026-12-05|2400783|245794|2|Ancient|BETBOOM|Natus Vincere|zorte|28|6|0|6|10|16|yes
+2026-12-05|2400783|245794|2|Ancient|BETBOOM|Natus Vincere|S1ren|28|3|2|3|0|14|yes
+2026-12-05|2400783|245794|2|Ancient|BETBOOM|Natus Vincere|Magnojez|28|1|5|1|0|16|yes
+2026-12-05|2400784|245809|1|Nuke|G2|Spirit|HeavyGod|30|2|4|2|0|21|yes
+2026-12-05|2400784|245809|1|Nuke|G2|Spirit|NertZ|30|1|3|1|3|21|yes
+2026-12-05|2400784|245809|1|Nuke|G2|Spirit|huNter-|30|3|1|3|1|19|yes
+2026-12-05|2400784|245809|1|Nuke|G2|Spirit|r1nkle|30|4|5|4|13|23|yes
+2026-12-05|2400784|245809|1|Nuke|G2|Spirit|MATYS|30|4|3|4|0|12|yes
+2026-12-05|2400784|245809|1|Nuke|Spirit|G2|magixx|30|1|0|1|1|24|yes
+2026-12-05|2400784|245809|1|Nuke|Spirit|G2|donk|30|7|4|7|0|21|yes
+2026-12-05|2400784|245809|1|Nuke|Spirit|G2|zont1x|30|4|5|4|0|13|yes
+2026-12-05|2400784|245809|1|Nuke|Spirit|G2|tN1R|30|1|2|1|0|20|yes
+2026-12-05|2400784|245809|1|Nuke|Spirit|G2|sh1ro|30|3|3|3|10|19|yes
+2026-12-05|2400784|245822|2|Ancient|G2|Spirit|r1nkle|24|4|1|4|8|20|yes
+2026-12-05|2400784|245822|2|Ancient|G2|Spirit|MATYS|24|3|3|3|0|18|yes
+2026-12-05|2400784|245822|2|Ancient|G2|Spirit|huNter-|24|3|1|3|0|16|yes
+2026-12-05|2400784|245822|2|Ancient|G2|Spirit|HeavyGod|24|1|2|1|0|19|yes
+2026-12-05|2400784|245822|2|Ancient|G2|Spirit|NertZ|24|4|2|4|0|12|yes
+2026-12-05|2400784|245822|2|Ancient|Spirit|G2|sh1ro|24|1|2|1|13|24|yes
+2026-12-05|2400784|245822|2|Ancient|Spirit|G2|zont1x|24|2|3|2|2|17|yes
+2026-12-05|2400784|245822|2|Ancient|Spirit|G2|donk|24|2|2|2|2|17|yes
+2026-12-05|2400784|245822|2|Ancient|Spirit|G2|magixx|24|2|5|2|0|10|yes
+2026-12-05|2400784|245822|2|Ancient|Spirit|G2|tN1R|24|2|3|2|0|13|yes
+2026-12-05|2400785|245806|1|Dust2|Aurora|Falcons|Jimpphat|24|1|2|1|0|17|yes
+2026-12-05|2400785|245806|1|Dust2|Aurora|Falcons|XANTARES|24|2|4|2|0|15|yes
+2026-12-05|2400785|245806|1|Dust2|Aurora|Falcons|kyxsan|24|7|0|7|0|17|yes
+2026-12-05|2400785|245806|1|Dust2|Aurora|Falcons|woxic|24|1|0|1|8|13|yes
+2026-12-05|2400785|245806|1|Dust2|Aurora|Falcons|Wicadia|24|3|4|3|1|14|yes
+2026-12-05|2400785|245806|1|Dust2|Falcons|Aurora|m0NESY|24|4|0|4|14|26|yes
+2026-12-05|2400785|245806|1|Dust2|Falcons|Aurora|kyousuke|24|3|5|3|0|16|yes
+2026-12-05|2400785|245806|1|Dust2|Falcons|Aurora|TeSeS|24|1|1|1|0|12|yes
+2026-12-05|2400785|245806|1|Dust2|Falcons|Aurora|NiKo|24|1|2|1|0|10|yes
+2026-12-05|2400785|245806|1|Dust2|Falcons|Aurora|karrigan|24|1|6|1|0|8|yes
+2026-12-05|2400785|245815|2|Inferno|Aurora|Falcons|Wicadia|30|6|3|6|0|31|yes
+2026-12-05|2400785|245815|2|Inferno|Aurora|Falcons|kyxsan|30|2|3|2|0|14|yes
+2026-12-05|2400785|245815|2|Inferno|Aurora|Falcons|XANTARES|30|2|4|2|0|14|yes
+2026-12-05|2400785|245815|2|Inferno|Aurora|Falcons|woxic|30|3|4|3|12|14|yes
+2026-12-05|2400785|245815|2|Inferno|Aurora|Falcons|Jimpphat|30|0|3|0|0|11|yes
+2026-12-05|2400785|245815|2|Inferno|Falcons|Aurora|kyousuke|30|3|1|3|0|23|yes
+2026-12-05|2400785|245815|2|Inferno|Falcons|Aurora|karrigan|30|2|2|2|0|17|yes
+2026-12-05|2400785|245815|2|Inferno|Falcons|Aurora|m0NESY|30|5|4|5|11|21|yes
+2026-12-05|2400785|245815|2|Inferno|Falcons|Aurora|TeSeS|30|5|3|5|0|18|yes
+2026-12-05|2400785|245815|2|Inferno|Falcons|Aurora|NiKo|30|2|3|2|0|17|yes
+2026-12-05|2400785|245829|3|Cache|Aurora|Falcons|XANTARES|23|2|4|2|0|20|yes
+2026-12-05|2400785|245829|3|Cache|Aurora|Falcons|kyxsan|23|2|2|2|0|17|yes
+2026-12-05|2400785|245829|3|Cache|Aurora|Falcons|woxic|23|3|3|3|8|17|yes
+2026-12-05|2400785|245829|3|Cache|Aurora|Falcons|Jimpphat|23|1|1|1|0|15|yes
+2026-12-05|2400785|245829|3|Cache|Aurora|Falcons|Wicadia|23|2|2|2|0|17|yes
+2026-12-05|2400785|245829|3|Cache|Falcons|Aurora|kyousuke|23|4|1|4|0|22|yes
+2026-12-05|2400785|245829|3|Cache|Falcons|Aurora|m0NESY|23|4|4|4|8|17|yes
+2026-12-05|2400785|245829|3|Cache|Falcons|Aurora|NiKo|23|3|2|3|0|14|yes
+2026-12-05|2400785|245829|3|Cache|Falcons|Aurora|TeSeS|23|1|0|1|0|9|yes
+2026-12-05|2400785|245829|3|Cache|Falcons|Aurora|karrigan|23|0|3|0|0|8|yes
+2026-12-05|2400841|245859|1|Ancient|FORZE Reload|DONSTU|Lack1|36|4|4|4|0|34|yes
+2026-12-05|2400841|245859|1|Ancient|FORZE Reload|DONSTU|KusMe|36|9|2|9|1|24|yes
+2026-12-05|2400841|245859|1|Ancient|FORZE Reload|DONSTU|YumsaN|36|3|4|3|15|21|yes
+2026-12-05|2400841|245859|1|Ancient|FORZE Reload|DONSTU|finW|36|4|5|4|0|20|yes
+2026-12-05|2400841|245859|1|Ancient|FORZE Reload|DONSTU|HeCkBNk|36|0|1|0|0|19|yes
+2026-12-05|2400841|245859|1|Ancient|DONSTU|FORZE Reload|redzed|36|5|7|5|0|29|yes
+2026-12-05|2400841|245859|1|Ancient|DONSTU|FORZE Reload|phorate|36|5|2|5|16|24|yes
+2026-12-05|2400841|245859|1|Ancient|DONSTU|FORZE Reload|NeoLife|36|3|3|3|2|28|yes
+2026-12-05|2400841|245859|1|Ancient|DONSTU|FORZE Reload|gleb86rus|36|2|4|2|0|20|yes
+2026-12-05|2400841|245859|1|Ancient|DONSTU|FORZE Reload|Due1yant|36|1|4|1|0|16|yes
+2026-12-05|2400841|245868|2|Anubis|FORZE Reload|DONSTU|KusMe|36|1|4|1|0|32|yes
+2026-12-05|2400841|245868|2|Anubis|FORZE Reload|DONSTU|HeCkBNk|36|4|2|4|0|22|yes
+2026-12-05|2400841|245868|2|Anubis|FORZE Reload|DONSTU|Lack1|36|3|4|3|0|25|yes
+2026-12-05|2400841|245868|2|Anubis|FORZE Reload|DONSTU|finW|36|3|6|3|0|19|yes
+2026-12-05|2400841|245868|2|Anubis|FORZE Reload|DONSTU|YumsaN|36|4|5|4|18|22|yes
+2026-12-05|2400841|245868|2|Anubis|DONSTU|FORZE Reload|phorate|36|3|2|3|16|26|yes
+2026-12-05|2400841|245868|2|Anubis|DONSTU|FORZE Reload|gleb86rus|36|2|3|2|0|26|yes
+2026-12-05|2400841|245868|2|Anubis|DONSTU|FORZE Reload|redzed|36|6|4|6|1|26|yes
+2026-12-05|2400841|245868|2|Anubis|DONSTU|FORZE Reload|NeoLife|36|7|5|7|0|28|yes
+2026-12-05|2400841|245868|2|Anubis|DONSTU|FORZE Reload|Due1yant|36|3|1|3|0|16|yes
+2026-12-05|2400841|245875|3|Dust2|FORZE Reload|DONSTU|HeCkBNk|20|1|4|1|0|11|yes
+2026-12-05|2400841|245875|3|Dust2|FORZE Reload|DONSTU|KusMe|20|0|1|0|0|9|yes
+2026-12-05|2400841|245875|3|Dust2|FORZE Reload|DONSTU|YumsaN|20|2|3|2|3|10|yes
+2026-12-05|2400841|245875|3|Dust2|FORZE Reload|DONSTU|finW|20|4|1|4|0|10|yes
+2026-12-05|2400841|245875|3|Dust2|FORZE Reload|DONSTU|Lack1|20|0|4|0|0|5|yes
+2026-12-05|2400841|245875|3|Dust2|DONSTU|FORZE Reload|NeoLife|20|3|0|3|0|16|yes
+2026-12-05|2400841|245875|3|Dust2|DONSTU|FORZE Reload|gleb86rus|20|3|2|3|0|17|yes
+2026-12-05|2400841|245875|3|Dust2|DONSTU|FORZE Reload|Due1yant|20|2|1|2|0|12|yes
+2026-12-05|2400841|245875|3|Dust2|DONSTU|FORZE Reload|phorate|20|3|3|3|8|10|yes
+2026-12-05|2400841|245875|3|Dust2|DONSTU|FORZE Reload|redzed|20|2|1|2|1|8|yes
+2026-12-06|2400786|245904|1|Inferno|Ninjas in Pyjamas|Legacy|stavn|18|2|0|2|5|9|yes
+2026-12-06|2400786|245904|1|Inferno|Ninjas in Pyjamas|Legacy|sjuush|18|1|3|1|0|13|yes
+2026-12-06|2400786|245904|1|Inferno|Ninjas in Pyjamas|Legacy|Krimbo|18|2|1|2|0|9|yes
+2026-12-06|2400786|245904|1|Inferno|Ninjas in Pyjamas|Legacy|xKacpersky|18|0|5|0|0|5|yes
+2026-12-06|2400786|245904|1|Inferno|Ninjas in Pyjamas|Legacy|adamb|18|1|3|1|0|7|yes
+2026-12-06|2400786|245904|1|Inferno|Legacy|Ninjas in Pyjamas|dumau|18|1|0|1|0|18|yes
+2026-12-06|2400786|245904|1|Inferno|Legacy|Ninjas in Pyjamas|latto|18|3|0|3|1|15|yes
+2026-12-06|2400786|245904|1|Inferno|Legacy|Ninjas in Pyjamas|ksloks|18|1|1|1|0|12|yes
+2026-12-06|2400786|245904|1|Inferno|Legacy|Ninjas in Pyjamas|arT|18|4|2|4|0|9|yes
+2026-12-06|2400786|245904|1|Inferno|Legacy|Ninjas in Pyjamas|try|18|3|3|3|3|11|yes
+2026-12-06|2400786|245905|2|Ancient|Ninjas in Pyjamas|Legacy|xKacpersky|23|8|3|8|0|24|yes
+2026-12-06|2400786|245905|2|Ancient|Ninjas in Pyjamas|Legacy|adamb|23|3|1|3|0|18|yes
+2026-12-06|2400786|245905|2|Ancient|Ninjas in Pyjamas|Legacy|sjuush|23|2|3|2|0|10|yes
+2026-12-06|2400786|245905|2|Ancient|Ninjas in Pyjamas|Legacy|Krimbo|23|2|0|2|0|15|yes
+2026-12-06|2400786|245905|2|Ancient|Ninjas in Pyjamas|Legacy|stavn|23|1|0|1|6|11|yes
+2026-12-06|2400786|245905|2|Ancient|Legacy|Ninjas in Pyjamas|dumau|23|2|3|2|0|15|yes
+2026-12-06|2400786|245905|2|Ancient|Legacy|Ninjas in Pyjamas|ksloks|23|3|3|3|0|16|yes
+2026-12-06|2400786|245905|2|Ancient|Legacy|Ninjas in Pyjamas|try|23|0|0|0|9|19|yes
+2026-12-06|2400786|245905|2|Ancient|Legacy|Ninjas in Pyjamas|latto|23|0|2|0|0|9|yes
+2026-12-06|2400786|245905|2|Ancient|Legacy|Ninjas in Pyjamas|arT|23|1|8|1|0|7|yes
+2026-12-06|2400786|245906|3|Mirage|Ninjas in Pyjamas|Legacy|xKacpersky|40|10|4|10|1|36|yes
+2026-12-06|2400786|245906|3|Mirage|Ninjas in Pyjamas|Legacy|Krimbo|40|4|1|4|0|27|yes
+2026-12-06|2400786|245906|3|Mirage|Ninjas in Pyjamas|Legacy|stavn|40|1|3|1|20|27|yes
+2026-12-06|2400786|245906|3|Mirage|Ninjas in Pyjamas|Legacy|sjuush|40|6|4|6|0|23|yes
+2026-12-06|2400786|245906|3|Mirage|Ninjas in Pyjamas|Legacy|adamb|40|0|7|0|0|23|yes
+2026-12-06|2400786|245906|3|Mirage|Legacy|Ninjas in Pyjamas|dumau|40|8|4|8|0|32|yes
+2026-12-06|2400786|245906|3|Mirage|Legacy|Ninjas in Pyjamas|latto|40|2|5|2|1|23|yes
+2026-12-06|2400786|245906|3|Mirage|Legacy|Ninjas in Pyjamas|try|40|5|5|5|19|29|yes
+2026-12-06|2400786|245906|3|Mirage|Legacy|Ninjas in Pyjamas|arT|40|3|4|3|0|21|yes
+2026-12-06|2400786|245906|3|Mirage|Legacy|Ninjas in Pyjamas|ksloks|40|1|3|1|0|16|yes
+2026-12-06|2400787|245915|1|Dust2|Natus Vincere|Aurora|makazze|18|5|4|5|0|18|yes
+2026-12-06|2400787|245915|1|Dust2|Natus Vincere|Aurora|iM|18|2|2|2|0|15|yes
+2026-12-06|2400787|245915|1|Dust2|Natus Vincere|Aurora|b1t|18|2|0|2|0|11|yes
+2026-12-06|2400787|245915|1|Dust2|Natus Vincere|Aurora|Aleksib|18|0|2|0|0|9|yes
+2026-12-06|2400787|245915|1|Dust2|Natus Vincere|Aurora|w0nderful|18|1|0|1|6|12|yes
+2026-12-06|2400787|245915|1|Dust2|Aurora|Natus Vincere|Jimpphat|18|2|1|2|0|10|yes
+2026-12-06|2400787|245915|1|Dust2|Aurora|Natus Vincere|Wicadia|18|1|1|1|0|14|yes
+2026-12-06|2400787|245915|1|Dust2|Aurora|Natus Vincere|woxic|18|0|3|0|5|10|yes
+2026-12-06|2400787|245915|1|Dust2|Aurora|Natus Vincere|XANTARES|18|2|2|2|1|11|yes
+2026-12-06|2400787|245915|1|Dust2|Aurora|Natus Vincere|kyxsan|18|3|3|3|0|5|yes
+2026-12-06|2400787|245925|2|Mirage|Natus Vincere|Aurora|b1t|22|5|1|5|0|22|yes
+2026-12-06|2400787|245925|2|Mirage|Natus Vincere|Aurora|w0nderful|22|6|0|6|7|20|yes
+2026-12-06|2400787|245925|2|Mirage|Natus Vincere|Aurora|makazze|22|0|2|0|0|17|yes
+2026-12-06|2400787|245925|2|Mirage|Natus Vincere|Aurora|Aleksib|22|1|1|1|0|9|yes
+2026-12-06|2400787|245925|2|Mirage|Natus Vincere|Aurora|iM|22|4|2|4|0|13|yes
+2026-12-06|2400787|245925|2|Mirage|Aurora|Natus Vincere|Jimpphat|22|1|0|1|0|20|yes
+2026-12-06|2400787|245925|2|Mirage|Aurora|Natus Vincere|Wicadia|22|1|3|1|1|14|yes
+2026-12-06|2400787|245925|2|Mirage|Aurora|Natus Vincere|kyxsan|22|2|3|2|1|15|yes
+2026-12-06|2400787|245925|2|Mirage|Aurora|Natus Vincere|XANTARES|22|2|5|2|0|13|yes
+2026-12-06|2400787|245925|2|Mirage|Aurora|Natus Vincere|woxic|22|0|5|0|4|6|yes
+2026-12-06|2400788|245934|1|Ancient|MOUZ|Spirit|Spinx|22|0|3|0|0|21|yes
+2026-12-06|2400788|245934|1|Ancient|MOUZ|Spirit|xertioN|22|5|0|5|0|21|yes
+2026-12-06|2400788|245934|1|Ancient|MOUZ|Spirit|PR|22|3|1|3|0|17|yes
+2026-12-06|2400788|245934|1|Ancient|MOUZ|Spirit|xelex|22|4|4|4|0|12|yes
+2026-12-06|2400788|245934|1|Ancient|MOUZ|Spirit|torzsi|22|0|2|0|7|10|yes
+2026-12-06|2400788|245934|1|Ancient|Spirit|MOUZ|donk|22|5|2|5|0|21|yes
+2026-12-06|2400788|245934|1|Ancient|Spirit|MOUZ|sh1ro|22|3|0|3|11|19|yes
+2026-12-06|2400788|245934|1|Ancient|Spirit|MOUZ|zont1x|22|1|3|1|0|11|yes
+2026-12-06|2400788|245934|1|Ancient|Spirit|MOUZ|tN1R|22|1|4|1|0|13|yes
+2026-12-06|2400788|245934|1|Ancient|Spirit|MOUZ|magixx|22|0|3|0|0|8|yes
+2026-12-06|2400788|245941|2|Mirage|MOUZ|Spirit|Spinx|15|0|1|0|0|12|yes
+2026-12-06|2400788|245941|2|Mirage|MOUZ|Spirit|xertioN|15|0|5|0|0|7|yes
+2026-12-06|2400788|245941|2|Mirage|MOUZ|Spirit|xelex|15|2|4|2|0|8|yes
+2026-12-06|2400788|245941|2|Mirage|MOUZ|Spirit|torzsi|15|0|0|0|0|4|yes
+2026-12-06|2400788|245941|2|Mirage|MOUZ|Spirit|PR|15|0|3|0|0|3|yes
+2026-12-06|2400788|245941|2|Mirage|Spirit|MOUZ|donk|15|4|1|4|0|21|yes
+2026-12-06|2400788|245941|2|Mirage|Spirit|MOUZ|sh1ro|15|3|0|3|7|14|yes
+2026-12-06|2400788|245941|2|Mirage|Spirit|MOUZ|zont1x|15|1|0|1|0|18|yes
+2026-12-06|2400788|245941|2|Mirage|Spirit|MOUZ|magixx|15|3|0|3|0|10|yes
+2026-12-06|2400788|245941|2|Mirage|Spirit|MOUZ|tN1R|15|2|1|2|0|8|yes
+2026-12-06|2400788|245950|3|Dust2|MOUZ|Spirit|xertioN|22|3|1|3|0|20|yes
+2026-12-06|2400788|245950|3|Dust2|MOUZ|Spirit|Spinx|22|1|3|1|0|18|yes
+2026-12-06|2400788|245950|3|Dust2|MOUZ|Spirit|xelex|22|3|6|3|0|13|yes
+2026-12-06|2400788|245950|3|Dust2|MOUZ|Spirit|torzsi|22|0|2|0|6|10|yes
+2026-12-06|2400788|245950|3|Dust2|MOUZ|Spirit|PR|22|2|1|2|0|6|yes
+2026-12-06|2400788|245950|3|Dust2|Spirit|MOUZ|tN1R|22|2|1|2|0|20|yes
+2026-12-06|2400788|245950|3|Dust2|Spirit|MOUZ|magixx|22|4|1|4|0|16|yes
+2026-12-06|2400788|245950|3|Dust2|Spirit|MOUZ|zont1x|22|1|3|1|0|15|yes
+2026-12-06|2400788|245950|3|Dust2|Spirit|MOUZ|donk|22|3|2|3|0|19|yes
+2026-12-06|2400788|245950|3|Dust2|Spirit|MOUZ|sh1ro|22|3|2|3|5|8|yes
+2026-12-06|2400945|245918|1|Dust2|Rooster|Ground Zero|Hatz|22|3|1|3|3|19|yes
+2026-12-06|2400945|245918|1|Dust2|Rooster|Ground Zero|rekonz|22|2|2|2|0|14|yes
+2026-12-06|2400945|245918|1|Dust2|Rooster|Ground Zero|foggers|22|2|1|2|0|8|yes
+2026-12-06|2400945|245918|1|Dust2|Rooster|Ground Zero|SkulL|22|2|3|2|0|9|yes
+2026-12-06|2400945|245918|1|Dust2|Rooster|Ground Zero|chelleos|22|2|4|2|2|5|yes
+2026-12-06|2400945|245918|1|Dust2|Ground Zero|Rooster|vision|22|1|0|1|0|20|yes
+2026-12-06|2400945|245918|1|Dust2|Ground Zero|Rooster|tucks|22|1|3|1|0|16|yes
+2026-12-06|2400945|245918|1|Dust2|Ground Zero|Rooster|sliimey|22|1|1|1|0|15|yes
+2026-12-06|2400945|245918|1|Dust2|Ground Zero|Rooster|apocdud|22|6|5|6|9|17|yes
+2026-12-06|2400945|245918|1|Dust2|Ground Zero|Rooster|Omichella|22|2|2|2|1|10|yes
+2026-12-06|2400945|245924|2|Anubis|Rooster|Ground Zero|foggers|24|3|0|3|0|20|yes
+2026-12-06|2400945|245924|2|Anubis|Rooster|Ground Zero|rekonz|24|2|2|2|0|17|yes
+2026-12-06|2400945|245924|2|Anubis|Rooster|Ground Zero|chelleos|24|2|5|2|1|11|yes
+2026-12-06|2400945|245924|2|Anubis|Rooster|Ground Zero|Hatz|24|4|4|4|0|16|yes
+2026-12-06|2400945|245924|2|Anubis|Rooster|Ground Zero|SkulL|24|1|1|1|0|10|yes
+2026-12-06|2400945|245924|2|Anubis|Ground Zero|Rooster|sliimey|24|2|0|2|0|25|yes
+2026-12-06|2400945|245924|2|Anubis|Ground Zero|Rooster|tucks|24|5|3|5|0|13|yes
+2026-12-06|2400945|245924|2|Anubis|Ground Zero|Rooster|apocdud|24|4|2|4|8|12|yes
+2026-12-06|2400945|245924|2|Anubis|Ground Zero|Rooster|Omichella|24|0|4|0|0|12|yes
+2026-12-06|2400945|245924|2|Anubis|Ground Zero|Rooster|vision|24|1|3|1|0|13|yes
+2026-12-06|2400945|245933|3|Inferno|Rooster|Ground Zero|foggers|21|1|1|1|0|16|yes
+2026-12-06|2400945|245933|3|Inferno|Rooster|Ground Zero|rekonz|21|2|1|2|0|12|yes
+2026-12-06|2400945|245933|3|Inferno|Rooster|Ground Zero|SkulL|21|1|3|1|0|8|yes
+2026-12-06|2400945|245933|3|Inferno|Rooster|Ground Zero|chelleos|21|4|1|4|1|11|yes
+2026-12-06|2400945|245933|3|Inferno|Rooster|Ground Zero|Hatz|21|1|5|1|0|6|yes
+2026-12-06|2400945|245933|3|Inferno|Ground Zero|Rooster|vision|21|1|1|1|0|17|yes
+2026-12-06|2400945|245933|3|Inferno|Ground Zero|Rooster|apocdud|21|4|2|4|12|16|yes
+2026-12-06|2400945|245933|3|Inferno|Ground Zero|Rooster|Omichella|21|3|2|3|0|13|yes
+2026-12-06|2400945|245933|3|Inferno|Ground Zero|Rooster|sliimey|21|1|0|1|0|15|yes
+2026-12-06|2400945|245933|3|Inferno|Ground Zero|Rooster|tucks|21|2|4|2|0|11|yes
+2026-12-06|2400974|245978|1|Inferno|DENDELE|ShindeN|rdnzao|14|2|0|2|0|21|yes
+2026-12-06|2400974|245978|1|Inferno|DENDELE|ShindeN|koala|14|3|1|3|0|14|yes
+2026-12-06|2400974|245978|1|Inferno|DENDELE|ShindeN|gafolo|14|0|0|0|0|12|yes
+2026-12-06|2400974|245978|1|Inferno|DENDELE|ShindeN|maxxkor|14|2|2|2|7|9|yes
+2026-12-06|2400974|245978|1|Inferno|DENDELE|ShindeN|doc|14|3|1|3|0|8|yes
+2026-12-06|2400974|245978|1|Inferno|ShindeN|DENDELE|naz|14|1|1|1|0|6|yes
+2026-12-06|2400974|245978|1|Inferno|ShindeN|DENDELE|tom1jed|14|0|3|0|0|8|yes
+2026-12-06|2400974|245978|1|Inferno|ShindeN|DENDELE|guty|14|2|5|2|0|5|yes
+2026-12-06|2400974|245978|1|Inferno|ShindeN|DENDELE|abizz|14|1|1|1|0|4|yes
+2026-12-06|2400974|245978|1|Inferno|ShindeN|DENDELE|ivz|14|0|0|0|0|2|yes
+2026-12-06|2400974|245981|2|Mirage|DENDELE|ShindeN|koala|20|2|0|2|1|15|yes
+2026-12-06|2400974|245981|2|Mirage|DENDELE|ShindeN|gafolo|20|3|1|3|1|15|yes
+2026-12-06|2400974|245981|2|Mirage|DENDELE|ShindeN|rdnzao|20|2|1|2|0|12|yes
+2026-12-06|2400974|245981|2|Mirage|DENDELE|ShindeN|doc|20|2|4|2|0|12|yes
+2026-12-06|2400974|245981|2|Mirage|DENDELE|ShindeN|maxxkor|20|1|3|1|4|11|yes
+2026-12-06|2400974|245981|2|Mirage|ShindeN|DENDELE|naz|20|0|0|0|0|19|yes
+2026-12-06|2400974|245981|2|Mirage|ShindeN|DENDELE|ivz|20|1|0|1|3|13|yes
+2026-12-06|2400974|245981|2|Mirage|ShindeN|DENDELE|tom1jed|20|2|6|2|0|13|yes
+2026-12-06|2400974|245981|2|Mirage|ShindeN|DENDELE|abizz|20|2|3|2|0|13|yes
+2026-12-06|2400974|245981|2|Mirage|ShindeN|DENDELE|guty|20|4|1|4|0|12|yes
+2026-12-06|2400974|245989|3|Nuke|DENDELE|ShindeN|rdnzao|22|1|2|1|0|15|yes
+2026-12-06|2400974|245989|3|Nuke|DENDELE|ShindeN|maxxkor|22|4|1|4|5|12|yes
+2026-12-06|2400974|245989|3|Nuke|DENDELE|ShindeN|doc|22|0|6|0|0|11|yes
+2026-12-06|2400974|245989|3|Nuke|DENDELE|ShindeN|gafolo|22|2|2|2|0|12|yes
+2026-12-06|2400974|245989|3|Nuke|DENDELE|ShindeN|koala|22|2|2|2|0|9|yes
+2026-12-06|2400974|245989|3|Nuke|ShindeN|DENDELE|tom1jed|22|4|4|4|2|17|yes
+2026-12-06|2400974|245989|3|Nuke|ShindeN|DENDELE|abizz|22|1|1|1|0|20|yes
+2026-12-06|2400974|245989|3|Nuke|ShindeN|DENDELE|guty|22|0|2|0|0|15|yes
+2026-12-06|2400974|245989|3|Nuke|ShindeN|DENDELE|naz|22|4|1|4|0|16|yes
+2026-12-06|2400974|245989|3|Nuke|ShindeN|DENDELE|ivz|22|4|1|4|10|14|yes
