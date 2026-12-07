@@ -1,0 +1,1497 @@
+{
+ "captured_utc": "2026-12-07T05:14:03+00:00",
+ "counts": {
+  "same": 48,
+  "moved": 14,
+  "off_board": 116,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "kyuubii",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "kyuubii",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30,
+   "board": 30.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "ScrunK",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "ScrunK",
+   "market": "Maps 1-2 Kills",
+   "frozen": 22.5,
+   "board": 22.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "sl3nd",
+   "market": "Maps 1-2 HS",
+   "frozen": 10.5,
+   "board": 11.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "sl3nd",
+   "market": "Maps 1-2 Kills",
+   "frozen": 34,
+   "board": 34.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "volt",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ACE vs INF",
+   "player": "volt",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "avid",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "avid",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 30.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "bobeksde",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "bobeksde",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31,
+   "board": 31.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "eraa",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "eraa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "twist",
+   "market": "Maps 1-2 HS",
+   "frozen": 14,
+   "board": 15.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "twist",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "upE",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 ALL vs LC",
+   "player": "upE",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "AW",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "AW",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "lattykk",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": 11.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "lattykk",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "MaSvAl",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "MaSvAl",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "sFade8",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 16.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "sFade8",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": 29.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "tENZY",
+   "market": "Maps 1-2 HS",
+   "frozen": 20.5,
+   "board": 20.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 MGC vs WBT.A",
+   "player": "tENZY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33,
+   "board": 33.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Demho",
+   "market": "Maps 1-2 HS",
+   "frozen": 12.5,
+   "board": 13.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Demho",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Ex1st",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Ex1st",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31,
+   "board": 31.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Prism",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Prism",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Qlocuu",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs Nice Try",
+   "player": "Qlocuu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "mag1k3Y",
+   "market": "Maps 1-2 HS",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "mag1k3Y",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "r3salt",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "r3salt",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 30.0,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "Sdaim",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "Sdaim",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "SELLTER",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "SELLTER",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "tex1y",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs IC.A",
+   "player": "tex1y",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "1eeR",
+   "market": "Maps 1-2 HS",
+   "frozen": 12.5,
+   "board": 12.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "1eeR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "H4SAN4TOR",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "H4SAN4TOR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33,
+   "board": 33.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "sh1nejezzz",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "sh1nejezzz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "sowalio",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "sowalio",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30,
+   "board": 30.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "z1k4",
+   "market": "Maps 1-2 HS",
+   "frozen": 10,
+   "board": 10.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 PRIV vs 33",
+   "player": "z1k4",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32,
+   "board": 32.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "AquaRS",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "AquaRS",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "b1st",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "b1st",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32,
+   "board": 32.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "mir",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "mir",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "tO0RO",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs JS",
+   "player": "tO0RO",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": 29.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "kaori",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Mikoto",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Mira",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "skiter",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Ws",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "aik",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "mrls",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Rain",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": 29.5,
+   "status": "moved",
+   "start": "2026-12-07T14:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Rincyq",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 AUR vs YeS",
+   "player": "Vazya",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Bignum",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Fayde",
+   "market": "Maps 1-2 Kills",
+   "frozen": 11,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "RCY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Speeed",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Yuma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Jabz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "JaCkky",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Jhocam",
+   "market": "Maps 1-2 Kills",
+   "frozen": 4.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "Ken",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 GL vs Nem",
+   "player": "NARMAN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "elmo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Mirage`",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "queezy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Rein",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "TA2000",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Copy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "DarkLord^",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Malik",
+   "market": "Maps 1-2 Kills",
+   "frozen": 11,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Xakoda",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 HULIGANI vs LEGION",
+   "player": "Zayac",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "GH",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "jikroy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "SaberLight",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "Stojkov",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "Ethereal",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "Fernans",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "Norma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 ICxI vs Froglings",
+   "player": "yowaai",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "Boxi",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "Malr1ne",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "miCKe",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "tOfu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "Wisper",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "daze",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "gotthejuice",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "Niku",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "pma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 11,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs Liquid",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "Natsumi-",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "OneJey",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "Skem",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "TOPSON",
+   "market": "Maps 1-2 Kills",
+   "frozen": 11.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "Larl",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "not me",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "rue",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 OG vs TS",
+   "player": "Yatoro",
+   "market": "Maps 1-2 Kills",
+   "frozen": 19.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Davai Lama",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Sneyking",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "SumaiL",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Thiolicor",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Wits",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "9Class",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Dukalis",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "No[o]ne",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Noticed",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PARI vs LGD",
+   "player": "Satanic",
+   "market": "Maps 1-2 Kills",
+   "frozen": 20.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Kataomi`",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Kiritych~",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "kiyotaka",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "MieRo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Save-",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Asao",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Frank",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "MoOz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "Parker",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 PLAY vs KONCA",
+   "player": "SLATEM$",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "kreker",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "mellojul",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "QBFY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "V1olent",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "Ghost",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "MidOne",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "Tims",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "woMy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs LYNX",
+   "player": "xNova",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "Echozz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "Erika",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "niu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "TK",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "zzq",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "NothingToSay",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "Pyw",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "shiro",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "y`",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TT vs TR",
+   "player": "Yang",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "33",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Ari",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "bzm",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Pure",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Whitemon",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "ATF",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Chira JUNIOR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Malady",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "Saksa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 TY vs 1W",
+   "player": "watson",
+   "market": "Maps 1-2 Kills",
+   "frozen": 19.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "bb3px",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "Htrd",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "WoE",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "Ame",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "BoBoKa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "XinQ",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "Xm",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "DOTA \u00b7 Xtreme vs CH",
+   "player": "Zeal",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10.5,
+   "board": null,
+   "status": "off board"
+  }
+ ]
+}
