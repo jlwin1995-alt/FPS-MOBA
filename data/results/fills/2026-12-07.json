@@ -1,0 +1,92 @@
+[
+ {
+  "match": "DOTA · Na`Vi vs Liquid",
+  "player": "miCKe",
+  "market": "Maps 1-2 Kills",
+  "actual": 6,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · PLAY vs KONCA",
+  "player": "Frank",
+  "market": "Maps 1-2 Kills",
+  "actual": 2,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 9.5
+ },
+ {
+  "match": "DOTA · PLAY vs KONCA",
+  "player": "Parker",
+  "market": "Maps 1-2 Kills",
+  "actual": 4,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · RISE vs LYNX",
+  "player": "woMy",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 10.5
+ },
+ {
+  "match": "DOTA · TY vs 1W",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 13,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 13.5
+ },
+ {
+  "match": "DOTA · AUR vs YeS",
+  "player": "Vazya",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 9
+ },
+ {
+  "match": "DOTA · GL vs Nem",
+  "player": "JaCkky",
+  "market": "Maps 1-2 Kills",
+  "actual": 13,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 13.5
+ },
+ {
+  "match": "DOTA · TT vs TR",
+  "player": "Erika",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 16.5
+ },
+ {
+  "match": "DOTA · HULIGANI vs LEGION",
+  "player": "TA2000",
+  "market": "Maps 1-2 Kills",
+  "actual": 6,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 14.5
+ },
+ {
+  "match": "DOTA · Xtreme vs CH",
+  "player": "Ainkrad",
+  "market": "Maps 1-2 Kills",
+  "actual": 10,
+  "source": "builder OpenDota (settled_2026-12-07.psv)",
+  "reason": "own OpenDota pull did not match handle (alias/roster); builder route 2 agrees",
+  "line": 14.5
+ }
+]

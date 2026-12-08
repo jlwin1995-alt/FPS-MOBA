@@ -1,0 +1,42 @@
+[
+ {
+  "match": "CS2 \u00b7 VP vs JS",
+  "player": "b1st",
+  "market": "Maps 1-2 HS",
+  "actual": 15,
+  "source": "builder HLTV map-stats (settled_2026-12-07.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 14,
+  "line": 9.5
+ },
+ {
+  "match": "CS2 \u00b7 VP vs JS",
+  "player": "b1st",
+  "market": "Maps 1-2 Kills",
+  "actual": 40,
+  "source": "builder HLTV map-stats (settled_2026-12-07.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 39,
+  "line": 32
+ },
+ {
+  "match": "CS2 \u00b7 VP vs JS",
+  "player": "tO0RO",
+  "market": "Maps 1-2 HS",
+  "actual": 23,
+  "source": "builder HLTV map-stats (settled_2026-12-07.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 22,
+  "line": 17
+ },
+ {
+  "match": "CS2 \u00b7 VP vs JS",
+  "player": "tO0RO",
+  "market": "Maps 1-2 Kills",
+  "actual": 40,
+  "source": "builder HLTV map-stats (settled_2026-12-07.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 39,
+  "line": 29
+ }
+]

@@ -240,5 +240,148 @@
   }
  ],
  "h18": [],
- "all_legs": 150
+ "all_legs": 150,
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 VP vs JS",
+     "mir",
+     "Maps 1-2 HS",
+     16
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 NEM vs IC.A",
+     "tex1y",
+     "Maps 1-2 HS",
+     17
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 GL vs Nem",
+     "Jabz",
+     "Maps 1-2 Kills",
+     8.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 AUR vs YeS",
+     "mrls",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 AUR vs YeS",
+     "Rincyq",
+     "Maps 1-2 Kills",
+     13.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 OG vs TS",
+     "Larl",
+     "Maps 1-2 Kills",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "DOTA \u00b7 GL vs Nem",
+     "Yuma",
+     "Maps 1-2 Kills",
+     16.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 Xtreme vs CH",
+     "Xm",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 GL vs Nem",
+     "Jabz",
+     "Maps 1-2 Kills",
+     8.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 AUR vs YeS",
+     "mrls",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 AUR vs YeS",
+     "Rincyq",
+     "Maps 1-2 Kills",
+     13.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 OG vs TS",
+     "Larl",
+     "Maps 1-2 Kills",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "h18": [],
+  "all_legs": {
+   "hits": 74,
+   "n": 149
+  }
+ }
 }
