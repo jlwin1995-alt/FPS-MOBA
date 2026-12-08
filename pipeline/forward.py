@@ -117,7 +117,8 @@ V3_FROM = "2026-12-09"          # the one-leg-per-match 5-pick variant (docs/for
 
 
 def one_per_match(ranked, n=5):
-    """the variant slip: walk the ranking, keep a leg only if neither its player nor its match is already on the slip (can come back short on a thin slate)"""
+    """the variant slip: first pass keeps a leg only if neither its player nor its match is already on the slip; if that leaves the slip short, a second
+    pass fills the open places with the best-ranked remaining legs (one per player, at most two per match). The final list is in ranking order."""
     seen_p, seen_m, out = set(), set(), []
     for c in ranked:
         if c["player"] in seen_p or c["match"] in seen_m:
@@ -125,8 +126,17 @@ def one_per_match(ranked, n=5):
         seen_p.add(c["player"]); seen_m.add(c["match"])
         out.append(c)
         if len(out) == n:
+            return out
+    per_m = {m: 1 for m in seen_m}
+    for c in ranked:
+        if len(out) == n:
             break
-    return out
+        if c["player"] in seen_p or per_m.get(c["match"], 0) >= 2:
+            continue
+        seen_p.add(c["player"]); per_m[c["match"]] = per_m.get(c["match"], 0) + 1
+        out.append(c)
+    order = {id(c): k for k, c in enumerate(ranked)}
+    return sorted(out, key=lambda c: order[id(c)])
 
 
 def key(c):
