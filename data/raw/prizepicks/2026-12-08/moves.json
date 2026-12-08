@@ -1,0 +1,731 @@
+{
+ "captured_utc": "2026-12-08T03:19:42+00:00",
+ "counts": {
+  "same": 79,
+  "moved": 1,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "JamYoung",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "JamYoung",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "Jee",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "Jee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "L1haNg",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "L1haNg",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "Mercury",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "Mercury",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "zero",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 AVG vs TYLOO",
+   "player": "zero",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "chuzhongT",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "chuzhongT",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "expSasiKi",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "expSasiKi",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "rage",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 15.5,
+   "status": "moved",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "rage",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "SPine",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "SPine",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "suki",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 [NO MARKET] \u00b7 KG vs WXM",
+   "player": "suki",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "blood",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "blood",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "dangeR",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "dangeR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "dpr",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "dpr",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Forleks",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Forleks",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "vinhy",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "vinhy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "apocdud",
+   "market": "Maps 1-2 HS",
+   "frozen": 10,
+   "board": 10.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "apocdud",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Omichella",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Omichella",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Sliimey",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "Sliimey",
+   "market": "Maps 1-2 Kills",
+   "frozen": 35.5,
+   "board": 35.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "tucks",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "tucks",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27,
+   "board": 27.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "vvision",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Abyssal vs GZ",
+   "player": "vvision",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "kyuubii",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "kyuubii",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": 29.0,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "ScrunK",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "ScrunK",
+   "market": "Maps 1-2 Kills",
+   "frozen": 21.5,
+   "board": 21.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "sl3nd",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": 11.0,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "sl3nd",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "volt",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 INF vs ACE",
+   "player": "volt",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "BRACE",
+   "market": "Maps 1-2 HS",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "BRACE",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "micalis",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "micalis",
+   "market": "Maps 1-2 Kills",
+   "frozen": 22.5,
+   "board": 22.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "pz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "Roflko",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "Roflko",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "yourwombat",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "chelleos",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": 11.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "chelleos",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31,
+   "board": 31.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "foggers",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "foggers",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "Hatz",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "Hatz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "rekonz",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "rekonz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "SkulL",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 RSTR vs MandL",
+   "player": "SkulL",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "abizz",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "abizz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "ivz",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": 11.0,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "ivz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "naz",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "naz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "tom1jed",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "tom1jed",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "biguzera",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "biguzera",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "Rkzinho",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "Rkzinho",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "saffee",
+   "market": "Maps 1-2 HS",
+   "frozen": 9,
+   "board": 9.0,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs paiN",
+   "player": "saffee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-08T22:00:00+00:00"
+  }
+ ]
+}
