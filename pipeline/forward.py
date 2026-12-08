@@ -113,6 +113,22 @@ def one_per_player(ranked, n=6):
     return out
 
 
+V3_FROM = "2026-12-09"          # the one-leg-per-match 5-pick variant (docs/forward-test-1pm.md) is frozen from this slate on; today's and earlier files are never touched
+
+
+def one_per_match(ranked, n=5):
+    """the variant slip: walk the ranking, keep a leg only if neither its player nor its match is already on the slip (can come back short on a thin slate)"""
+    seen_p, seen_m, out = set(), set(), []
+    for c in ranked:
+        if c["player"] in seen_p or c["match"] in seen_m:
+            continue
+        seen_p.add(c["player"]); seen_m.add(c["match"])
+        out.append(c)
+        if len(out) == n:
+            break
+    return out
+
+
 def key(c):
     return (c["match"], c["player"], c["market"], c["line"])
 
@@ -136,6 +152,8 @@ def freeze(s, hist=None, log=LOG, plays=PLAYS, fwd=FWD, now=None, dry=False):
     counted = not dry                                       # --dry: a trial, never counted
     rec = dict(slate=s, spec=SPEC, frozen_utc=now.isoformat(timespec="seconds"), counted=counted, late_matches=late,
                picks=picks, lean6=lean6, h18=h18, all_legs=len(cand))
+    if s >= V3_FROM:                                        # the one-per-match variant uses the same ranking as the 6-pick picks
+        rec["variant_1pm"] = one_per_match(sorted(cand, key=lambda c: (-c["score"], -c["cell"], -c["lean"])))
     os.makedirs(fwd, exist_ok=True)
     json.dump(rec, open(path, "w"), indent=1)
     return rec
@@ -155,6 +173,8 @@ def score(s, log=LOG, plays=PLAYS, fwd=FWD):
     all_hits = [outcome(x.get("Result"), "OVER" if x["P(over)"] >= .5 else "UNDER") for x in L if x.get("P(over)") is not None]
     g = [h for h in all_hits if h in (0, 1)]
     rec["results"] = dict(picks=mark(rec["picks"]), lean6=mark(rec["lean6"]), h18=mark(rec["h18"]), all_legs=dict(hits=sum(g), n=len(g)))
+    if "variant_1pm" in rec:
+        rec["results"]["variant_1pm"] = mark(rec["variant_1pm"])
     json.dump(rec, open(path, "w"), indent=1)
     return rec
 
@@ -188,6 +208,7 @@ def tally(fwd=FWD):
     agg = {k: [0, 0] for k in ("picks", "lean6", "h18", "all_legs")}
     agg5, pay5, pay6 = [0, 0], [], []
     pending = 0
+    agg3, pay3, short3 = [0, 0], [], 0
     for f in sorted(glob.glob(f"{fwd}/20*.json")):
         r = json.load(open(f))
         if "results" not in r:
@@ -210,6 +231,17 @@ def tally(fwd=FWD):
                 pay5.append(row["slip5"][2])
         if counted and row["slip6"][2] is not None:
             pay6.append(row["slip6"][2])
+        if counted and "variant_1pm" in r["results"]:
+            o3 = [m["outcome"] for m in r["results"]["variant_1pm"]]
+            g3 = [x for x in o3 if x in (0, 1)]
+            agg3[0] += sum(g3); agg3[1] += len(g3)
+            if len(o3) < 5:
+                short3 += 1
+            else:
+                sl = slip(o3, 5, PAY[5])
+                row["slip_1pm"] = sl
+                if sl[2] is not None:
+                    pay3.append(sl[2])
         a = r["results"]["all_legs"]
         row["all_legs"] = [a["hits"], a["n"]]
         if counted:
@@ -219,6 +251,8 @@ def tally(fwd=FWD):
                total={k: dict(hits=v[0], n=v[1], rate=(round(v[0] / v[1], 3) if v[1] else None), ci95=wilson(*v)) for k, v in agg.items()},
                v2_five_pick=dict(from_slate=V2_FROM, hits=agg5[0], n=agg5[1], rate=(round(agg5[0] / agg5[1], 3) if agg5[1] else None), ci95=wilson(*agg5),
                                  slips=len(pay5), mean_payout=(round(sum(pay5) / len(pay5), 3) if pay5 else None)),
+               variant_1pm=dict(from_slate=V3_FROM, hits=agg3[0], n=agg3[1], rate=(round(agg3[0] / agg3[1], 3) if agg3[1] else None), ci95=wilson(*agg3),
+                                slips=len(pay3), short_nights=short3, mean_payout=(round(sum(pay3) / len(pay3), 3) if pay3 else None)),
                six_pick_slips=dict(slips=len(pay6), mean_payout=(round(sum(pay6) / len(pay6), 3) if pay6 else None)))
     os.makedirs("site/data", exist_ok=True)
     json.dump(out, open("site/data/forward.json", "w"), indent=1)
@@ -236,6 +270,8 @@ def main():
     if a.freeze:
         r = freeze(a.slate, dry=a.dry)
         print(f"forward: {a.slate} frozen at {r['frozen_utc']}; " + ("COUNTED" if r["counted"] else "DRY RUN, not counted"))
+        for c in r.get("variant_1pm", []):
+            print(f"  1pm {c['score']} {c['match'][6:]:14}|{c['player']:11}|{c['market'].replace('Maps 1-2 ', 'M12 '):9}|{c['line']:5}|{c['side'][0]}")
         for c in r["picks"]:
             print(f"  {c['score']} {c['match'][6:]:14}|{c['player']:11}|{c['market'].replace('Maps 1-2 ', 'M12 '):9}|{c['line']:5}|{c['side'][0]}|{c['p_over']*100:.0f}/{c['p_adj']*100:.0f}|{','.join(c['rules'])}")
     if a.score:

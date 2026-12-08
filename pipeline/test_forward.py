@@ -52,6 +52,12 @@ class Forward(unittest.TestCase):
         out = F.one_per_player(ranked)
         self.assertEqual([(c["player"], c["market"]) for c in out], [("a", "K"), ("b", "K")])
 
+    def test_one_leg_per_match(self):
+        r = [dict(player="a", match="M1"), dict(player="b", match="M1"), dict(player="c", match="M2"), dict(player="a", match="M3"), dict(player="d", match="M3")]
+        out = F.one_per_match(r, n=5)
+        self.assertEqual([c["player"] for c in out], ["a", "c", "d"])      # b shares M1 with a; the second a is the same player; d takes M3
+        self.assertEqual(len(F.one_per_match(r, n=2)), 2)
+
     def test_slip_payouts(self):
         self.assertEqual(F.slip([1, 1, 1, 0, 1, 0], 5, F.PAY[5]), (4, 5, 2))
         self.assertEqual(F.slip([1, 1, 1, 1, 1, 0], 5, F.PAY[5]), (5, 5, 10))
