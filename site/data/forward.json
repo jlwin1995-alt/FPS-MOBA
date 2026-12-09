@@ -1,7 +1,7 @@
 {
  "spec": "1.2",
  "breakeven": 0.5425,
- "pending": 2,
+ "pending": 3,
  "slates": [
   {
    "slate": "2026-12-04",
@@ -162,70 +162,110 @@
     40,
     76
    ]
+  },
+  {
+   "slate": "2026-12-09",
+   "counted": true,
+   "frozen_utc": "2026-12-09T01:54:07+00:00",
+   "picks": [
+    4,
+    6
+   ],
+   "lean6": [
+    4,
+    5
+   ],
+   "h18": [
+    5,
+    7
+   ],
+   "slip6": [
+    4,
+    6,
+    0.4
+   ],
+   "slip5": [
+    4,
+    5,
+    2
+   ],
+   "v2": true,
+   "slip_1pm": [
+    3,
+    4,
+    null
+   ],
+   "all_legs": [
+    39,
+    75
+   ]
   }
  ],
  "total": {
   "picks": {
-   "hits": 15,
-   "n": 23,
-   "rate": 0.652,
+   "hits": 19,
+   "n": 29,
+   "rate": 0.655,
    "ci95": [
-    0.449,
-    0.812
+    0.473,
+    0.801
    ]
   },
   "lean6": {
-   "hits": 14,
-   "n": 23,
-   "rate": 0.609,
+   "hits": 18,
+   "n": 28,
+   "rate": 0.643,
    "ci95": [
-    0.408,
-    0.778
+    0.458,
+    0.793
    ]
   },
   "h18": {
-   "hits": 17,
-   "n": 26,
-   "rate": 0.654,
+   "hits": 22,
+   "n": 33,
+   "rate": 0.667,
    "ci95": [
-    0.462,
-    0.806
+    0.496,
+    0.802
    ]
   },
   "all_legs": {
-   "hits": 397,
-   "n": 782,
-   "rate": 0.508,
+   "hits": 436,
+   "n": 857,
+   "rate": 0.509,
    "ci95": [
-    0.473,
-    0.543
+    0.475,
+    0.542
    ]
   }
  },
  "v2_five_pick": {
   "from_slate": "2026-12-07",
-  "hits": 5,
-  "n": 9,
-  "rate": 0.556,
+  "hits": 9,
+  "n": 14,
+  "rate": 0.643,
   "ci95": [
-   0.267,
-   0.811
+   0.388,
+   0.837
   ],
-  "slips": 2,
-  "mean_payout": 1.0
+  "slips": 3,
+  "mean_payout": 1.333
  },
  "variant_1pm": {
   "from_slate": "2026-12-09",
-  "hits": 0,
-  "n": 0,
-  "rate": null,
-  "ci95": null,
+  "hits": 3,
+  "n": 4,
+  "rate": 0.75,
+  "ci95": [
+   0.301,
+   0.954
+  ],
   "slips": 0,
   "short_nights": 0,
   "mean_payout": null
  },
  "six_pick_slips": {
-  "slips": 4,
-  "mean_payout": 0.7
+  "slips": 5,
+  "mean_payout": 0.64
  }
 }

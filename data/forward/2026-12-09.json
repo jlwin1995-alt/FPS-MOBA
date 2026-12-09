@@ -427,5 +427,283 @@
    "score": 2,
    "cell": 0.5135
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "Georggyyy",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "deviceHP",
+     "Maps 1-2 Kills",
+     29.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "tENZY",
+     "Maps 1-2 Kills",
+     31.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "Raijin",
+     "Maps 1-2 HS",
+     16
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "lattykk",
+     "Maps 1-2 HS",
+     12.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 M&M vs SPE",
+     "Kadoom",
+     "Maps 1-2 Kills",
+     33.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "Georggyyy",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "deviceHP",
+     "Maps 1-2 Kills",
+     29.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 M&M vs SPE",
+     "Kadoom",
+     "Maps 1-2 Kills",
+     33.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "lattykk",
+     "Maps 1-2 HS",
+     12.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 Na`Vi vs TS",
+     "Larl",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "tENZY",
+     "Maps 1-2 Kills",
+     31.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "Georggyyy",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 M&M vs SPE",
+     "Kadoom",
+     "Maps 1-2 Kills",
+     33.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 M&M vs SPE",
+     "Apinya",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "lattykk",
+     "Maps 1-2 HS",
+     12.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "deviceHP",
+     "Maps 1-2 Kills",
+     29.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WBT.A vs NEM",
+     "r3salt",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "tENZY",
+     "Maps 1-2 Kills",
+     31.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "all_legs": {
+   "hits": 39,
+   "n": 75
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "VAL \u00b7 FCY vs JL",
+     "Georggyyy",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 MGC vs 33",
+     "tENZY",
+     "Maps 1-2 Kills",
+     31.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 M&M vs SPE",
+     "Kadoom",
+     "Maps 1-2 Kills",
+     33.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WBT.A vs NEM",
+     "r3salt",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 Na`Vi vs TS",
+     "Larl",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": null,
+    "outcome": null
+   }
+  ]
+ }
 }
