@@ -16,5 +16,113 @@
   "source": "PrizePicks app final (user screenshot 2026-12-09)",
   "reason": "bo3.gg has no player stats for this match; provisional until the builder's HLTV settlement",
   "line": 17.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "Rkzinho",
+  "market": "Maps 1-2 HS",
+  "actual": 22,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 17
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "Rkzinho",
+  "market": "Maps 1-2 Kills",
+  "actual": 28,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "abizz",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 17
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "abizz",
+  "market": "Maps 1-2 Kills",
+  "actual": 34,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "biguzera",
+  "market": "Maps 1-2 HS",
+  "actual": 6,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "biguzera",
+  "market": "Maps 1-2 Kills",
+  "actual": 16,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "ivz",
+  "market": "Maps 1-2 HS",
+  "actual": 14,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 11
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "ivz",
+  "market": "Maps 1-2 Kills",
+  "actual": 42,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "naz",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "naz",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "saffee",
+  "market": "Maps 1-2 Kills",
+  "actual": 17,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v paiN; builder HLTV map-stats",
+  "line": 28.5
  }
 ]

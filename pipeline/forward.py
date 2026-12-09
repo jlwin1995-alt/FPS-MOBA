@@ -203,14 +203,21 @@ V2_FROM = "2026-12-07"          # the 5-pick version (docs/forward-test-5pick.md
 
 
 def slip(outcomes, k, pay):
-    """first k picks of a night -> (hits, graded, payout or None); the payout needs all k graded (a push or a pending leg leaves it open)"""
+    """first k picks of a night -> (hits, graded, payout or None).
+    Amendment 2.1 (2026-12-09): a push is a VOID. The slip shrinks to the legs that are left and pays on that smaller flex table (PAY[n]);
+    a pending leg still leaves the payout open, and so does a size with no table."""
     o = outcomes[:k]
     g = [x for x in o if x in (0, 1)]
     h = sum(g)
-    return h, len(g), (pay.get(h, 0) if len(g) == k and not any(x == "push" for x in o) else None)
+    if any(x is None for x in o):
+        return h, len(g), None
+    n = len(g)                                               # legs left after the voids
+    table = pay if n == k else PAY.get(n)
+    return h, n, (table.get(h, 0) if table else None)
 
 
-PAY = {5: {5: 10, 4: 2, 3: 0.4}, 6: {6: 25, 5: 2, 4: 0.4}}
+PAY = {5: {5: 10, 4: 2, 3: 0.4}, 6: {6: 25, 5: 2, 4: 0.4},
+       4: {4: None, 3: 2}}        # size 4 exists only after a void; 3 of 4 = 2x is the user's stated payout (2026-12-09); 4 of 4 is not given, so that slip stays open (None)
 
 
 def tally(fwd=FWD):

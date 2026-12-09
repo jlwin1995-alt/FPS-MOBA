@@ -63,7 +63,10 @@ class Forward(unittest.TestCase):
         self.assertEqual(F.slip([1, 1, 1, 1, 1, 0], 5, F.PAY[5]), (5, 5, 10))
         self.assertEqual(F.slip([1, 1, 1, 0, 1, 0], 6, F.PAY[6]), (4, 6, 0.4))
         self.assertEqual(F.slip([1, 1, None, 1, 1, 1], 5, F.PAY[5])[2], None)       # a pending leg leaves the payout open
-        self.assertEqual(F.slip([1, 1, "push", 1, 1], 5, F.PAY[5])[2], None)
+        self.assertEqual(F.slip([1, 0, "push", 1, 0, 1], 6, F.PAY[6]), (3, 5, 0.4))     # a push voids: 6 shrinks to a 5-pick, 3 of 5 pays 0.4
+        self.assertEqual(F.slip([1, 1, 1, "push", 0, 1], 6, F.PAY[6]), (4, 5, 2))       # 12-08: 4 of the 5 left -> 2x
+        self.assertEqual(F.slip([1, 1, 1, "push", 0], 5, F.PAY[5]), (3, 4, 2))        # 5 shrinks to a 4-pick; 3 of 4 = 2x (stated payout)
+        self.assertEqual(F.slip([1, 1, 1, "push", 1], 5, F.PAY[5]), (4, 4, None))      # 4 of 4 has no stated payout: left open
 
     def test_freeze_never_rewrites_and_score_marks_results(self):
         fwd = f"{self.t}/fwd"

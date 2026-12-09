@@ -1,0 +1,12 @@
+[
+ {
+  "match": "CS2 \u00b7 RSTR vs MandL",
+  "player": "foggers",
+  "market": "Maps 1-2 Kills",
+  "actual": 31,
+  "source": "builder HLTV map-stats (settled_2026-12-08.psv)",
+  "reason": "bo3.gg 30 vs HLTV 31 (kill matrix confirms 31); HLTV is the CS2 convention; flips UNDER to OVER vs line 30.5",
+  "was": 30,
+  "line": 30.5
+ }
+]

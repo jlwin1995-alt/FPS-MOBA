@@ -416,8 +416,8 @@
      28.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 1
    },
    {
     "key": [
@@ -473,8 +473,8 @@
      28.5
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 1
    },
    {
     "key": [
@@ -533,8 +533,8 @@
    }
   ],
   "all_legs": {
-   "hits": 36,
-   "n": 64
+   "hits": 40,
+   "n": 76
   }
  }
 }

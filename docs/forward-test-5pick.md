@@ -28,3 +28,8 @@ Nights whose picks were frozen and still unscored when this spec was declared: *
 
 ## What it does not do
 It feeds no Log, play, registered rule or evaluation. No spec edit once the first counted night under this version has been scored.
+
+## Amendment 2.1 (2026-12-09): a push is a void
+Declared after the first push (12-08 tucks HS 15, a whole-number line), before any rule or pick changed. A pushed leg no longer leaves the slip open: it is **voided**, and the slip is paid as the **smaller flex** of the legs that are left, as the app does. A pending leg still leaves the slip open. Pick-level hit rates (G1) are unchanged: pushes were already dropped from them.
+* Payout tables (`PAY` in `pipeline/forward.py`): 6-pick 25 / 2 / 0.4 for 6 / 5 / 4 hits; 5-pick 10 / 2 / 0.4 for 5 / 4 / 3; **4-pick: 3 of 4 pays 2x** (stated by the user from the app on 2026-12-09). 4 of 4 and any size below 4 have no stated payout, so those slips stay open until one is given.
+* Effect on the record: 12-08's first five (3 hits, 1 push, 1 miss) is a 4-pick at 3 of 4 = **2x**; the six (4 hits, 1 push, 1 miss) is a 5-pick at 4 of 5 = **2x**. Both were open before this amendment. Applies to all three slip tests (this one, spec 1.2, spec 3.0).
