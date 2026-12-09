@@ -1,0 +1,20 @@
+[
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "saffee",
+  "market": "Maps 1-2 HS",
+  "actual": 4,
+  "source": "PrizePicks app final (user screenshot 2026-12-09)",
+  "reason": "bo3.gg has no player stats for this match; provisional until the builder's HLTV settlement",
+  "line": 9
+ },
+ {
+  "match": "CS2 · SHIN vs paiN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "PrizePicks app final (user screenshot 2026-12-09)",
+  "reason": "bo3.gg has no player stats for this match; provisional until the builder's HLTV settlement",
+  "line": 17.5
+ }
+]
