@@ -315,5 +315,226 @@
    "side": "UNDER"
   }
  ],
- "all_legs": 60
+ "all_legs": 60,
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 SHIN vs paiN",
+     "saffee",
+     "Maps 1-2 HS",
+     9
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 SHIN vs paiN",
+     "tom1jed",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "pz",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "tucks",
+     "Maps 1-2 HS",
+     15
+    ],
+    "side": "UNDER",
+    "result": "PUSH",
+    "outcome": "push"
+   },
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "apocdud",
+     "Maps 1-2 HS",
+     10
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 INF vs ACE",
+     "sl3nd",
+     "Maps 1-2 HS",
+     11
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "tucks",
+     "Maps 1-2 Kills",
+     27
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "pz",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 SHIN vs paiN",
+     "tom1jed",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "apocdud",
+     "Maps 1-2 HS",
+     10
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "micalis",
+     "Maps 1-2 Kills",
+     22.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "Hatz",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "tucks",
+     "Maps 1-2 Kills",
+     27
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 SHIN vs paiN",
+     "tom1jed",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "pz",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 RSTR vs MandL",
+     "Hatz",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 Abyssal vs GZ",
+     "apocdud",
+     "Maps 1-2 HS",
+     10
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 SHIN vs paiN",
+     "saffee",
+     "Maps 1-2 HS",
+     9
+    ],
+    "side": "UNDER",
+    "result": null,
+    "outcome": null
+   },
+   {
+    "key": [
+     "CS2 \u00b7 INF vs ACE",
+     "sl3nd",
+     "Maps 1-2 HS",
+     11
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "all_legs": {
+   "hits": 34,
+   "n": 62
+  }
+ }
 }
