@@ -1,0 +1,479 @@
+{
+ "slate": "2026-12-10",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-10T03:29:15+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "CS2 \u00b7 GZ vs Abyssal",
+   "player": "blood",
+   "market": "Maps 1-2 HS",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.6774,
+   "p_adj": 0.6389,
+   "lean": 17.7,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5965
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "Aleksib",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER",
+   "p_over": 0.2431,
+   "p_adj": 0.2186,
+   "lean": 25.7,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5479
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "makazze",
+   "market": "Maps 1-2 HS",
+   "line": 15,
+   "side": "UNDER",
+   "p_over": 0.0191,
+   "p_adj": 0.0149,
+   "lean": 48.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5611
+  },
+  {
+   "match": "CS2 \u00b7 ENVY vs JS",
+   "player": "Bsover",
+   "market": "Maps 1-2 HS",
+   "line": 14,
+   "side": "UNDER",
+   "p_over": 0.106,
+   "p_adj": 0.0864,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5611
+  },
+  {
+   "match": "CS2 \u00b7 G2 vs NIP",
+   "player": "stavn",
+   "market": "Maps 1-2 HS",
+   "line": 9,
+   "side": "UNDER",
+   "p_over": 0.1751,
+   "p_adj": 0.1597,
+   "lean": 32.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5479
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs DEN",
+   "player": "tom1jed",
+   "market": "Maps 1-2 HS",
+   "line": 17,
+   "side": "UNDER",
+   "p_over": 0.2991,
+   "p_adj": 0.2586,
+   "lean": 20.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5479
+  }
+ ],
+ "lean6": [
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "makazze",
+   "market": "Maps 1-2 HS",
+   "line": 15,
+   "side": "UNDER",
+   "p_over": 0.0191,
+   "p_adj": 0.0149,
+   "lean": 48.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5611
+  },
+  {
+   "match": "CS2 \u00b7 ENVY vs JS",
+   "player": "Bsover",
+   "market": "Maps 1-2 HS",
+   "line": 14,
+   "side": "UNDER",
+   "p_over": 0.106,
+   "p_adj": 0.0864,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5611
+  },
+  {
+   "match": "VAL \u00b7 JL vs GODX",
+   "player": "Mojer",
+   "market": "Maps 1-2 Kills",
+   "line": 33.5,
+   "side": "UNDER",
+   "p_over": 0.1639,
+   "p_adj": 0.1639,
+   "lean": 33.6,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5314
+  },
+  {
+   "match": "CS2 \u00b7 G2 vs NIP",
+   "player": "stavn",
+   "market": "Maps 1-2 HS",
+   "line": 9,
+   "side": "UNDER",
+   "p_over": 0.1751,
+   "p_adj": 0.1597,
+   "lean": 32.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5479
+  },
+  {
+   "match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "player": "Demho",
+   "market": "Maps 1-2 HS",
+   "line": 13,
+   "side": "UNDER",
+   "p_over": 0.2284,
+   "p_adj": 0.2698,
+   "lean": 27.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5427
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "Aleksib",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER",
+   "p_over": 0.2431,
+   "p_adj": 0.2186,
+   "lean": 25.7,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5479
+  }
+ ],
+ "h18": [
+  {
+   "match": "VAL \u00b7 JL vs GODX",
+   "player": "Mojer",
+   "market": "Maps 1-2 Kills",
+   "line": 33.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 G2 vs NIP",
+   "player": "stavn",
+   "market": "Maps 1-2 HS",
+   "line": 9,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 G2 vs NIP",
+   "player": "MATYS",
+   "market": "Maps 1-2 Kills",
+   "line": 28.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "player": "Demho",
+   "market": "Maps 1-2 Kills",
+   "line": 29.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "Aleksib",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "player": "Prism",
+   "market": "Maps 1-2 Kills",
+   "line": 29.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Abyssal",
+   "player": "Sliimey",
+   "market": "Maps 1-2 Kills",
+   "line": 36,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "xfl0ud",
+   "market": "Maps 1-2 HS",
+   "line": 16,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 OAS vs SPE",
+   "player": "Kadoom",
+   "market": "Maps 1-2 Kills",
+   "line": 32,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs DEN",
+   "player": "tom1jed",
+   "market": "Maps 1-2 HS",
+   "line": 17,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 JL vs GODX",
+   "player": "Georggyyy",
+   "market": "Maps 1-2 Kills",
+   "line": 29.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Abyssal",
+   "player": "blood",
+   "market": "Maps 1-2 HS",
+   "line": 11.5,
+   "side": "OVER"
+  }
+ ],
+ "all_legs": 139,
+ "variant_1pm": [
+  {
+   "match": "CS2 \u00b7 GZ vs Abyssal",
+   "player": "blood",
+   "market": "Maps 1-2 HS",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.6774,
+   "p_adj": 0.6389,
+   "lean": 17.7,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5965
+  },
+  {
+   "match": "CS2 \u00b7 FUT vs NAVI",
+   "player": "Aleksib",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER",
+   "p_over": 0.2431,
+   "p_adj": 0.2186,
+   "lean": 25.7,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5479
+  },
+  {
+   "match": "CS2 \u00b7 ENVY vs JS",
+   "player": "Bsover",
+   "market": "Maps 1-2 HS",
+   "line": 14,
+   "side": "UNDER",
+   "p_over": 0.106,
+   "p_adj": 0.0864,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5611
+  },
+  {
+   "match": "CS2 \u00b7 G2 vs NIP",
+   "player": "stavn",
+   "market": "Maps 1-2 HS",
+   "line": 9,
+   "side": "UNDER",
+   "p_over": 0.1751,
+   "p_adj": 0.1597,
+   "lean": 32.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5479
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs DEN",
+   "player": "tom1jed",
+   "market": "Maps 1-2 HS",
+   "line": 17,
+   "side": "UNDER",
+   "p_over": 0.2991,
+   "p_adj": 0.2586,
+   "lean": 20.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5479
+  }
+ ]
+}

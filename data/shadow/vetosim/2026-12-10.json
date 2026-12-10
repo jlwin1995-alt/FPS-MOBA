@@ -1,0 +1,1401 @@
+{
+ "slate": "2026-12-10",
+ "variant": "vetosim",
+ "registered": false,
+ "source": "FPS_Player_Model_2026-12-10_vetosim_SHADOW.xlsx",
+ "built": "2026-12-10 03:06",
+ "matches": {
+  "CS2 \u00b7 G2 vs NIP": {
+   "maps": [
+    "Mirage",
+    "Inferno",
+    "Ancient"
+   ],
+   "pick1": "Mirage 54%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 GZ vs Abyssal": {
+   "maps": [
+    "Ancient",
+    "Inferno",
+    "Dust2"
+   ],
+   "pick1": "Ancient 53%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 FUT vs NAVI": {
+   "maps": [
+    "Ancient",
+    "Cache",
+    "Mirage"
+   ],
+   "pick1": "Ancient 73%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 TYLOO vs AVG": {
+   "maps": [
+    "Mirage",
+    "Anubis",
+    "Inferno"
+   ],
+   "pick1": "Mirage 82%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 ENVY vs JS": {
+   "maps": [
+    "Inferno",
+    "Ancient",
+    "Dust2"
+   ],
+   "pick1": "Inferno 88%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 APG vs ex-ASTRAL": {
+   "maps": [
+    "Nuke",
+    "Ancient",
+    "Mirage"
+   ],
+   "pick1": "Nuke 48%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 SHIN vs DEN": {
+   "maps": [
+    "Nuke",
+    "Inferno",
+    "Mirage"
+   ],
+   "pick1": "Nuke 70%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "VAL \u00b7 JL vs GODX": {
+   "maps": [
+    "Haven",
+    "Bind",
+    "Lotus"
+   ],
+   "pick1": "Haven 20%",
+   "picks_from": "most-played by both rosters (no Map Picks)"
+  },
+  "VAL \u00b7 OAS vs SPE": {
+   "maps": [
+    "Haven",
+    "Sunset",
+    "Summit"
+   ],
+   "pick1": "Haven 22%",
+   "picks_from": "most-played by both rosters (no Map Picks)"
+  }
+ },
+ "rows": [
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Demho",
+   "Market": "Maps 1-2 HS",
+   "Line": 13,
+   "Proj": 11.5,
+   "P(over)": 0.2923,
+   "P(over) adj": 0.3334,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Demho",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 27.64,
+   "P(over)": 0.3822,
+   "P(over) adj": 0.4457,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Ex1st",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 15.13,
+   "P(over)": 0.2905,
+   "P(over) adj": 0.3398,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Ex1st",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 28.32,
+   "P(over)": 0.3069,
+   "P(over) adj": 0.3703,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Prism",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 13.91,
+   "P(over)": 0.4432,
+   "P(over) adj": 0.4912,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Prism",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 26.16,
+   "P(over)": 0.2904,
+   "P(over) adj": 0.3495,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Qlocuu",
+   "Market": "Maps 1-2 HS",
+   "Line": 16,
+   "Proj": 14.91,
+   "P(over)": 0.3549,
+   "P(over) adj": 0.4053,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 APG vs ex-ASTRAL",
+   "Player": "Qlocuu",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 27.48,
+   "P(over)": 0.3131,
+   "P(over) adj": 0.3759,
+   "Maps used": "Nuke / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Graviti",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 18.29,
+   "P(over)": 0.4823,
+   "P(over) adj": 0.5323,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Graviti",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29,
+   "Proj": 29.46,
+   "P(over)": 0.4974,
+   "P(over) adj": 0.5583,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Kursy",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 18.87,
+   "P(over)": 0.5302,
+   "P(over) adj": 0.5795,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Kursy",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 30.39,
+   "P(over)": 0.4932,
+   "P(over) adj": 0.5553,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Lucky",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 12.05,
+   "P(over)": 0.2572,
+   "P(over) adj": 0.2983,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Lucky",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 27.66,
+   "P(over)": 0.324,
+   "P(over) adj": 0.3827,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Maka",
+   "Market": "Maps 1-2 HS",
+   "Line": 12.5,
+   "Proj": 11.19,
+   "P(over)": 0.3579,
+   "P(over) adj": 0.3996,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Maka",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 28.53,
+   "P(over)": 0.3776,
+   "P(over) adj": 0.4372,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Misutaaa",
+   "Market": "Maps 1-2 HS",
+   "Line": 17.5,
+   "Proj": 17.49,
+   "P(over)": 0.4991,
+   "P(over) adj": 0.5499,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Misutaaa",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 29.18,
+   "P(over)": 0.5425,
+   "P(over) adj": 0.6017,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Bsover",
+   "Market": "Maps 1-2 HS",
+   "Line": 14,
+   "Proj": 9.6,
+   "P(over)": 0.069,
+   "P(over) adj": 0.0704,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Bsover",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 28.46,
+   "P(over)": 0.5605,
+   "P(over) adj": 0.5656,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "dex",
+   "Market": "Maps 1-2 HS",
+   "Line": 15,
+   "Proj": 16.19,
+   "P(over)": 0.5617,
+   "P(over) adj": 0.5663,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "dex",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 28.42,
+   "P(over)": 0.6194,
+   "P(over) adj": 0.6261,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "draken",
+   "Market": "Maps 1-2 HS",
+   "Line": 10.5,
+   "Proj": 11.63,
+   "P(over)": 0.6214,
+   "P(over) adj": 0.6271,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "draken",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 31.95,
+   "P(over)": 0.6971,
+   "P(over) adj": 0.7021,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "hampus",
+   "Market": "Maps 1-2 HS",
+   "Line": 9,
+   "Proj": 9.61,
+   "P(over)": 0.5134,
+   "P(over) adj": 0.5165,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "hampus",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23.5,
+   "Proj": 25.11,
+   "P(over)": 0.607,
+   "P(over) adj": 0.6131,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Svedjehed",
+   "Market": "Maps 1-2 HS",
+   "Line": 12.5,
+   "Proj": 12.82,
+   "P(over)": 0.5323,
+   "P(over) adj": 0.5354,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 ENVY vs JS",
+   "Player": "Svedjehed",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23.5,
+   "Proj": 25.02,
+   "P(over)": 0.6013,
+   "P(over) adj": 0.6066,
+   "Maps used": "Inferno / Ancient",
+   "Rounds used": "21.1 / 21.1"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Dem0N",
+   "Market": "Maps 1-2 HS",
+   "Line": 20.5,
+   "Proj": 21.14,
+   "P(over)": 0.5494,
+   "P(over) adj": 0.4565,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Dem0N",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 32.73,
+   "P(over)": 0.572,
+   "P(over) adj": 0.4631,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "dziugss",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 14.91,
+   "P(over)": 0.5379,
+   "P(over) adj": 0.4587,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "dziugss",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 27.94,
+   "P(over)": 0.5279,
+   "P(over) adj": 0.4258,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Krabeni",
+   "Market": "Maps 1-2 HS",
+   "Line": 16,
+   "Proj": 18.27,
+   "P(over)": 0.6453,
+   "P(over) adj": 0.5646,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Krabeni",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 30.31,
+   "P(over)": 0.5498,
+   "P(over) adj": 0.4455,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "SunPayus",
+   "Market": "Maps 1-2 HS",
+   "Line": 9.5,
+   "Proj": 10.45,
+   "P(over)": 0.6087,
+   "P(over) adj": 0.5428,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "SunPayus",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 29.58,
+   "P(over)": 0.5052,
+   "P(over) adj": 0.4003,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "xfl0ud",
+   "Market": "Maps 1-2 HS",
+   "Line": 16,
+   "Proj": 15.61,
+   "P(over)": 0.4197,
+   "P(over) adj": 0.3387,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "xfl0ud",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29,
+   "Proj": 27.19,
+   "P(over)": 0.3543,
+   "P(over) adj": 0.2612,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Aleksib",
+   "Market": "Maps 1-2 HS",
+   "Line": 10.5,
+   "Proj": 9.7,
+   "P(over)": 0.4062,
+   "P(over) adj": 0.4076,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "Aleksib",
+   "Market": "Maps 1-2 Kills",
+   "Line": 22.5,
+   "Proj": 23.12,
+   "P(over)": 0.5435,
+   "P(over) adj": 0.5446,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "b1t",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 20.51,
+   "P(over)": 0.6551,
+   "P(over) adj": 0.656,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "b1t",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 34.13,
+   "P(over)": 0.6483,
+   "P(over) adj": 0.6494,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "iM",
+   "Market": "Maps 1-2 HS",
+   "Line": 13.5,
+   "Proj": 11.85,
+   "P(over)": 0.3292,
+   "P(over) adj": 0.3311,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "iM",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 26.25,
+   "P(over)": 0.3551,
+   "P(over) adj": 0.3576,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "makazze",
+   "Market": "Maps 1-2 HS",
+   "Line": 15,
+   "Proj": 10.45,
+   "P(over)": 0.072,
+   "P(over) adj": 0.0727,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "makazze",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 29.58,
+   "P(over)": 0.4434,
+   "P(over) adj": 0.4454,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "w0nderful",
+   "Market": "Maps 1-2 HS",
+   "Line": 12.5,
+   "Proj": 13.95,
+   "P(over)": 0.6404,
+   "P(over) adj": 0.6422,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 FUT vs NAVI",
+   "Player": "w0nderful",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32.5,
+   "Proj": 34.64,
+   "P(over)": 0.6208,
+   "P(over) adj": 0.6224,
+   "Maps used": "Ancient / Cache",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "HeavyGod",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 16.89,
+   "P(over)": 0.447,
+   "P(over) adj": 0.4571,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "HeavyGod",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31,
+   "Proj": 28.16,
+   "P(over)": 0.2974,
+   "P(over) adj": 0.3085,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "huNter-",
+   "Market": "Maps 1-2 HS",
+   "Line": 15,
+   "Proj": 14.19,
+   "P(over)": 0.3772,
+   "P(over) adj": 0.3864,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "huNter-",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 25.11,
+   "P(over)": 0.3435,
+   "P(over) adj": 0.3546,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "MATYS",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 17.83,
+   "P(over)": 0.5276,
+   "P(over) adj": 0.5373,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "MATYS",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.7,
+   "P(over)": 0.4486,
+   "P(over) adj": 0.4606,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "NertZ",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 14.92,
+   "P(over)": 0.3564,
+   "P(over) adj": 0.3661,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "NertZ",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31,
+   "Proj": 26.26,
+   "P(over)": 0.1937,
+   "P(over) adj": 0.203,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "r1nkle",
+   "Market": "Maps 1-2 HS",
+   "Line": 9.5,
+   "Proj": 9.6,
+   "P(over)": 0.5122,
+   "P(over) adj": 0.52,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "r1nkle",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 26.05,
+   "P(over)": 0.3424,
+   "P(over) adj": 0.3539,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "Adamb",
+   "Market": "Maps 1-2 HS",
+   "Line": 16,
+   "Proj": 16.65,
+   "P(over)": 0.5127,
+   "P(over) adj": 0.4754,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "Adamb",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 27.17,
+   "P(over)": 0.4785,
+   "P(over) adj": 0.4334,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "Krimbo",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 14.29,
+   "P(over)": 0.4797,
+   "P(over) adj": 0.4448,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "Krimbo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 24.33,
+   "P(over)": 0.355,
+   "P(over) adj": 0.3142,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "sjuush",
+   "Market": "Maps 1-2 HS",
+   "Line": 15,
+   "Proj": 15.03,
+   "P(over)": 0.4557,
+   "P(over) adj": 0.4194,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "sjuush",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 28.89,
+   "P(over)": 0.5247,
+   "P(over) adj": 0.4785,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "stavn",
+   "Market": "Maps 1-2 HS",
+   "Line": 9,
+   "Proj": 7.86,
+   "P(over)": 0.2889,
+   "P(over) adj": 0.264,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "stavn",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 29.04,
+   "P(over)": 0.4712,
+   "P(over) adj": 0.4247,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "xKacpersky",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 15.15,
+   "P(over)": 0.4671,
+   "P(over) adj": 0.4303,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 G2 vs NIP",
+   "Player": "xKacpersky",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 28.03,
+   "P(over)": 0.4702,
+   "P(over) adj": 0.4239,
+   "Maps used": "Mirage / Inferno",
+   "Rounds used": "21.5 / 21.4"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "blood",
+   "Market": "Maps 1-2 HS",
+   "Line": 11.5,
+   "Proj": 13.48,
+   "P(over)": 0.6919,
+   "P(over) adj": 0.626,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "blood",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 33.58,
+   "P(over)": 0.7239,
+   "P(over) adj": 0.6311,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "dangeR",
+   "Market": "Maps 1-2 HS",
+   "Line": 13.5,
+   "Proj": 11.42,
+   "P(over)": 0.2871,
+   "P(over) adj": 0.2266,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "dangeR",
+   "Market": "Maps 1-2 Kills",
+   "Line": 25.5,
+   "Proj": 22.45,
+   "P(over)": 0.2933,
+   "P(over) adj": 0.2174,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Forleks",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.24,
+   "P(over)": 0.5655,
+   "P(over) adj": 0.4824,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Forleks",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 28.26,
+   "P(over)": 0.5484,
+   "P(over) adj": 0.4454,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "vinhy",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 17.91,
+   "P(over)": 0.618,
+   "P(over) adj": 0.5344,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "vinhy",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 30.09,
+   "P(over)": 0.5968,
+   "P(over) adj": 0.4923,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "apocdud",
+   "Market": "Maps 1-2 HS",
+   "Line": 9.5,
+   "Proj": 9.25,
+   "P(over)": 0.4694,
+   "P(over) adj": 0.5365,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "apocdud",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.91,
+   "P(over)": 0.4623,
+   "P(over) adj": 0.5626,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Omichella",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 15.83,
+   "P(over)": 0.5301,
+   "P(over) adj": 0.6097,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Omichella",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 26.91,
+   "P(over)": 0.4617,
+   "P(over) adj": 0.5592,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Sliimey",
+   "Market": "Maps 1-2 HS",
+   "Line": 19.5,
+   "Proj": 20.01,
+   "P(over)": 0.5415,
+   "P(over) adj": 0.634,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "Sliimey",
+   "Market": "Maps 1-2 Kills",
+   "Line": 36,
+   "Proj": 36.7,
+   "P(over)": 0.5113,
+   "P(over) adj": 0.63,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "vvision",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 18.35,
+   "P(over)": 0.5703,
+   "P(over) adj": 0.6478,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GZ vs Abyssal",
+   "Player": "vvision",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 30.11,
+   "P(over)": 0.5977,
+   "P(over) adj": 0.6886,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.4 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "doc",
+   "Market": "Maps 1-2 HS",
+   "Line": 17.5,
+   "Proj": 15.64,
+   "P(over)": 0.3342,
+   "P(over) adj": 0.3216,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "doc",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 30.96,
+   "P(over)": 0.3498,
+   "P(over) adj": 0.3341,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "Gafolo",
+   "Market": "Maps 1-2 HS",
+   "Line": 11.5,
+   "Proj": 11.17,
+   "P(over)": 0.464,
+   "P(over) adj": 0.4526,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "Gafolo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 23.48,
+   "P(over)": 0.4292,
+   "P(over) adj": 0.4134,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "koala",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 15.6,
+   "P(over)": 0.6008,
+   "P(over) adj": 0.5864,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "koala",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 31.46,
+   "P(over)": 0.4974,
+   "P(over) adj": 0.4792,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "maxxkor",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 24.97,
+   "P(over)": 0.3979,
+   "P(over) adj": 0.3831,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "rdnzao",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 17.58,
+   "P(over)": 0.5926,
+   "P(over) adj": 0.5778,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "rdnzao",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 31.84,
+   "P(over)": 0.5796,
+   "P(over) adj": 0.5611,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "abizz",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.77,
+   "P(over)": 0.6105,
+   "P(over) adj": 0.5657,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "abizz",
+   "Market": "Map 1 Kills",
+   "Line": 13.5,
+   "Proj": 15.38,
+   "P(over)": 0.6571,
+   "P(over) adj": 0.6342,
+   "Maps used": "Nuke",
+   "Rounds used": "21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "abizz",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 29.44,
+   "P(over)": 0.6763,
+   "P(over) adj": 0.6242,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "ivz",
+   "Market": "Maps 1-2 HS",
+   "Line": 10.5,
+   "Proj": 11.12,
+   "P(over)": 0.5687,
+   "P(over) adj": 0.532,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "ivz",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 30.53,
+   "P(over)": 0.5624,
+   "P(over) adj": 0.5049,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "naz",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 14.81,
+   "P(over)": 0.3481,
+   "P(over) adj": 0.3056,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "naz",
+   "Market": "Map 1 Kills",
+   "Line": 12.5,
+   "Proj": 11.73,
+   "P(over)": 0.4243,
+   "P(over) adj": 0.4012,
+   "Maps used": "Nuke",
+   "Rounds used": "21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "naz",
+   "Market": "Maps 1-2 Kills",
+   "Line": 25.5,
+   "Proj": 23.01,
+   "P(over)": 0.3303,
+   "P(over) adj": 0.2814,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "tom1jed",
+   "Market": "Map 1 HS",
+   "Line": 8.5,
+   "Proj": 7.78,
+   "P(over)": 0.4082,
+   "P(over) adj": 0.3882,
+   "Maps used": "Nuke",
+   "Rounds used": "21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "tom1jed",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 15.11,
+   "P(over)": 0.2915,
+   "P(over) adj": 0.251,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "tom1jed",
+   "Market": "Map 1 Kills",
+   "Line": 12.5,
+   "Proj": 12.67,
+   "P(over)": 0.5164,
+   "P(over) adj": 0.4928,
+   "Maps used": "Nuke",
+   "Rounds used": "21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 SHIN vs DEN",
+   "Player": "tom1jed",
+   "Market": "Maps 1-2 Kills",
+   "Line": 25.5,
+   "Proj": 24.36,
+   "P(over)": 0.4227,
+   "P(over) adj": 0.3694,
+   "Maps used": "Nuke / Inferno",
+   "Rounds used": "21.2 / 21.2"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "JamYoung",
+   "Market": "Maps 1-2 HS",
+   "Line": 19.5,
+   "Proj": 19.58,
+   "P(over)": 0.5063,
+   "P(over) adj": 0.6411,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "JamYoung",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 31,
+   "P(over)": 0.4695,
+   "P(over) adj": 0.6338,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "Jee",
+   "Market": "Maps 1-2 HS",
+   "Line": 9,
+   "Proj": 8.39,
+   "P(over)": 0.3581,
+   "P(over) adj": 0.4586,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "Jee",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 28.32,
+   "P(over)": 0.4257,
+   "P(over) adj": 0.5864,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "L1haNg",
+   "Market": "Maps 1-2 HS",
+   "Line": 17.5,
+   "Proj": 18.19,
+   "P(over)": 0.5577,
+   "P(over) adj": 0.6845,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "L1haNg",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32,
+   "Proj": 31.08,
+   "P(over)": 0.4145,
+   "P(over) adj": 0.5851,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "Mercury",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 15.57,
+   "P(over)": 0.4171,
+   "P(over) adj": 0.5471,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "Mercury",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 23,
+   "P(over)": 0.269,
+   "P(over) adj": 0.4127,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "zero",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 15.88,
+   "P(over)": 0.4446,
+   "P(over) adj": 0.5749,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 TYLOO vs AVG",
+   "Player": "zero",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 26.84,
+   "P(over)": 0.3932,
+   "P(over) adj": 0.5522,
+   "Maps used": "Mirage / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "VAL \u00b7 JL vs GODX",
+   "Player": "Georggyyy",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 32.82,
+   "P(over)": 0.688,
+   "P(over) adj": 0.688,
+   "Maps used": "Haven / Bind",
+   "Rounds used": "21.3 / 21.3"
+  },
+  {
+   "Match": "VAL \u00b7 JL vs GODX",
+   "Player": "Mojer",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 27.43,
+   "P(over)": 0.1639,
+   "P(over) adj": 0.1639,
+   "Maps used": "Haven / Bind",
+   "Rounds used": "21.3 / 21.3"
+  },
+  {
+   "Match": "VAL \u00b7 OAS vs SPE",
+   "Player": "Kadoom",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32,
+   "Proj": 29.61,
+   "P(over)": 0.3265,
+   "P(over) adj": 0.3265,
+   "Maps used": "Haven / Sunset",
+   "Rounds used": "21.3 / 21.2"
+  },
+  {
+   "Match": "VAL \u00b7 OAS vs SPE",
+   "Player": "PTC",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 28.62,
+   "P(over)": 0.4448,
+   "P(over) adj": 0.4448,
+   "Maps used": "Haven / Sunset",
+   "Rounds used": "21.3 / 21.2"
+  }
+ ]
+}
