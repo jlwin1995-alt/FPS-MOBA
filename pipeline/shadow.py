@@ -3,7 +3,7 @@ A shadow file (data/shadow/<variant>/<slate>.json) is a frozen copy of the proje
 It is NOT a rule and never feeds plays, the site or the evaluation. Per slate and pooled, on the graded legs, live vs shadow:
   Brier score of P(over) (lower is better), hit rate on the model's own side (P(over) >= 0.5 = over), and the legs where the two sides differ (who was right).
 The map assignment each used is listed so the veto simulation can be checked against the maps actually played."""
-import argparse, glob, json, os
+import argparse, math, glob, json, os
 
 LOG = "site/data/log"
 
@@ -62,6 +62,25 @@ def freeze(variant, slate, xlsx, shadow_dir="data/shadow"):
     return path, len(out["rows"])
 
 
+def switch_status(cmp, need=300, rate_bar=0.58):
+    """pooled read against the pre-registered switch criterion (docs/shadow-switch-criterion.md): flipped legs on slates whose shadow was frozen before play"""
+    r = {k: v for k, v in cmp.items() if v.get("live")}
+    d = sum(v["differ"] for v in r.values())
+    s = sum(v["differ_shadow_right"] for v in r.values())
+    n = sum(v["live"]["n"] for v in r.values())
+    w = lambda x: sum(v[x]["brier"] * v[x]["n"] for v in r.values()) / n if n else None
+    ci = None
+    if d:
+        p = s / d; z = 1.96
+        c = (p + z * z / (2 * d)) / (1 + z * z / d)
+        h = z * math.sqrt(p * (1 - p) / d + z * z / (4 * d * d)) / (1 + z * z / d)
+        ci = [round(c - h, 3), round(c + h, 3)]
+    ok = bool(d >= need and ci and ci[0] > 0.5 and s / d >= rate_bar and w("shadow") < w("live"))
+    return dict(slates=len(r), legs=n, flipped=d, shadow_right=s, rate=(round(s / d, 3) if d else None), wilson=ci,
+                brier_live=(round(w("live"), 4) if n else None), brier_shadow=(round(w("shadow"), 4) if n else None),
+                needed=need, rate_bar=rate_bar, criterion_met=ok)
+
+
 def site_data(variant="vetosim", shadow_dir="data/shadow", log_dir=LOG):
     """the slim file the Shadow tab reads: every shadow leg next to the live frozen leg, with the result once settled, plus the comparison per slate"""
     cmp = compare(variant, shadow_dir, log_dir)
@@ -106,6 +125,9 @@ def main():
         print(s, "live", t["live"], "| shadow", t["shadow"], f"| sides differ on {t['differ']}: live right {t['differ_live_right']}, shadow right {t['differ_shadow_right']}")
     if not rep:
         print("no settled slate with a shadow file yet")
+    else:
+        t = switch_status(rep)
+        print(f"switch criterion: {t['flipped']}/{t['needed']} flipped legs, shadow right {t['shadow_right']} ({t['rate']}), Wilson {t['wilson']}, Brier live {t['brier_live']} / shadow {t['brier_shadow']}; met: {t['criterion_met']}")
 
 
 if __name__ == "__main__":
