@@ -550,8 +550,8 @@
      14.5
     ],
     "side": "OVER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 0
    },
    {
     "key": [
@@ -645,8 +645,8 @@
    }
   ],
   "all_legs": {
-   "hits": 39,
-   "n": 75
+   "hits": 42,
+   "n": 85
   },
   "variant_1pm": [
    {
@@ -701,8 +701,8 @@
      14.5
     ],
     "side": "OVER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 0
    }
   ]
  }

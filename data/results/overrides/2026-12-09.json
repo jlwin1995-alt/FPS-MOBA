@@ -1,0 +1,32 @@
+[
+ {
+  "match": "CS2 \u00b7 MGC vs 33",
+  "player": "AW",
+  "market": "Maps 1-2 Kills",
+  "actual": 21,
+  "source": "builder HLTV/OpenDota (settled_2026-12-09.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 20,
+  "line": 28.5
+ },
+ {
+  "match": "CS2 \u00b7 MGC vs 33",
+  "player": "shg",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "builder HLTV/OpenDota (settled_2026-12-09.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 11,
+  "line": 16
+ },
+ {
+  "match": "CS2 \u00b7 MGC vs 33",
+  "player": "shg",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "builder HLTV/OpenDota (settled_2026-12-09.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 24,
+  "line": 28.5
+ }
+]

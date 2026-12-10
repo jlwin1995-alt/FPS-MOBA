@@ -1,0 +1,11 @@
+[
+ {
+  "match": "DOTA · TY vs KONCA",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 22,
+  "source": "builder HLTV/OpenDota (settled_2026-12-09.psv)",
+  "reason": "own OpenDota pull did not match handle ATF; builder route 2 agrees",
+  "line": 14.5
+ }
+]
