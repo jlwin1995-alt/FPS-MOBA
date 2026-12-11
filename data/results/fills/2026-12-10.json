@@ -1,0 +1,209 @@
+[
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "Gafolo",
+  "market": "Maps 1-2 HS",
+  "actual": 8,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 11.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "Gafolo",
+  "market": "Maps 1-2 Kills",
+  "actual": 21,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "abizz",
+  "market": "Map 1 Kills",
+  "actual": 21,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "abizz",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "abizz",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "doc",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "doc",
+  "market": "Maps 1-2 Kills",
+  "actual": 31,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 33.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "ivz",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "ivz",
+  "market": "Maps 1-2 Kills",
+  "actual": 33,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "koala",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "koala",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 31.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "maxxkor",
+  "market": "Maps 1-2 Kills",
+  "actual": 38,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "naz",
+  "market": "Map 1 Kills",
+  "actual": 15,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 12.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "naz",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "naz",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "rdnzao",
+  "market": "Maps 1-2 HS",
+  "actual": 21,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "rdnzao",
+  "market": "Maps 1-2 Kills",
+  "actual": 38,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "tom1jed",
+  "market": "Map 1 HS",
+  "actual": 9,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 8.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "tom1jed",
+  "market": "Map 1 Kills",
+  "actual": 10,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 12.5
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 HS",
+  "actual": 18,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 17
+ },
+ {
+  "match": "CS2 · SHIN vs DEN",
+  "player": "tom1jed",
+  "market": "Maps 1-2 Kills",
+  "actual": 23,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg has no player stats for SHIN v DEN; builder HLTV map-stats",
+  "line": 25.5
+ },
+ {
+  "match": "DOTA · Liquid vs LGD",
+  "player": "miCKe",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "own OpenDota pull did not match the handle; builder route 2 agrees",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · TY vs 1W",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 13,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "own OpenDota pull did not match the handle; builder route 2 agrees",
+  "line": 14
+ }
+]

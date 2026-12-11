@@ -1,0 +1,52 @@
+[
+ {
+  "match": "CS2 \u00b7 APG vs ex-ASTRAL",
+  "player": "Ex1st",
+  "market": "Maps 1-2 HS",
+  "actual": 22,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 21,
+  "line": 17
+ },
+ {
+  "match": "CS2 \u00b7 APG vs ex-ASTRAL",
+  "player": "Ex1st",
+  "market": "Maps 1-2 Kills",
+  "actual": 34,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 33,
+  "line": 31.5
+ },
+ {
+  "match": "CS2 \u00b7 FUT vs NAVI",
+  "player": "dziugss",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 9,
+  "line": 14.5
+ },
+ {
+  "match": "CS2 \u00b7 FUT vs NAVI",
+  "player": "dziugss",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 24,
+  "line": 27.5
+ },
+ {
+  "match": "CS2 \u00b7 TYLOO vs AVG",
+  "player": "Mercury",
+  "market": "Maps 1-2 Kills",
+  "actual": 28,
+  "source": "builder HLTV/OpenDota (settled_2026-12-10.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 27,
+  "line": 26.5
+ }
+]
