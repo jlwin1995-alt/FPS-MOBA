@@ -402,5 +402,261 @@
    "score": 2,
    "cell": 0.6481
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "KEN",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "crashies",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "Xeppaa",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "Zander",
+     "Maps 1-2 Kills",
+     30
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 MRG vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "stax",
+     "Maps 1-2 Kills",
+     24.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "crashies",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "Xeppaa",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "stax",
+     "Maps 1-2 Kills",
+     24.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "KEN",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "Zander",
+     "Maps 1-2 Kills",
+     30
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 MRG vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "crashies",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "Xeppaa",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "KEN",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "Zander",
+     "Maps 1-2 Kills",
+     30
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 MRG vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "all_legs": {
+   "hits": 9,
+   "n": 17
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "KEN",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "crashies",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 NV vs T1",
+     "Xeppaa",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SRB vs ZETA",
+     "Zander",
+     "Maps 1-2 Kills",
+     30
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 MRG vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     28.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ]
+ }
 }

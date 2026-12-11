@@ -1,0 +1,42 @@
+[
+ {
+  "match": "CS2 \u00b7 MZP vs DNT",
+  "player": "Plopski",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "builder HLTV map-stats (settled_2026-12-11.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 12,
+  "line": 15
+ },
+ {
+  "match": "CS2 \u00b7 MZP vs DNT",
+  "player": "Plopski",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "builder HLTV map-stats (settled_2026-12-11.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 24,
+  "line": 30.5
+ },
+ {
+  "match": "CS2 \u00b7 UNiTY vs PHA",
+  "player": "KEi",
+  "market": "Maps 1-2 Kills",
+  "actual": 34,
+  "source": "builder HLTV map-stats (settled_2026-12-11.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 33,
+  "line": 29.5
+ },
+ {
+  "match": "CS2 \u00b7 UNiTY vs PHA",
+  "player": "Kylar",
+  "market": "Maps 1-2 Kills",
+  "actual": 35,
+  "source": "builder HLTV map-stats (settled_2026-12-11.psv)",
+  "reason": "bo3.gg differs by 1 from HLTV; same result; HLTV is the CS2 convention",
+  "was": 34,
+  "line": 26.5
+ }
+]
