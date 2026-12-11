@@ -1,0 +1,147 @@
+{
+ "captured_utc": "2026-12-11T04:01:05+00:00",
+ "counts": {
+  "same": 0,
+  "moved": 0,
+  "off_board": 17,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "VAL \u00b7 MRG vs QTD",
+   "player": "Kippei",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 MRG vs QTD",
+   "player": "Meteor",
+   "market": "Maps 1-2 Kills",
+   "frozen": 35,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "v1c",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "Xeppaa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "BuZz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "crashies",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "stax",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 NV vs T1",
+   "player": "TenZ",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "Boni",
+   "market": "Maps 1-2 Kills",
+   "frozen": 34.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "Kyu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "NiSMO",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "Smoke",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "Zander",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "Absol",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "eKo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "KEN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": null,
+   "status": "off board"
+  },
+  {
+   "match": "VAL \u00b7 SRB vs ZETA",
+   "player": "SyouTa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": null,
+   "status": "off board"
+  }
+ ]
+}
