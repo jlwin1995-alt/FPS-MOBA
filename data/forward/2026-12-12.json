@@ -1,0 +1,21 @@
+{
+ "slate": "2026-12-12",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-12T22:30:29+00:00",
+ "counted": false,
+ "late_matches": [
+  "CS2 \u00b7 APG vs ex-RUSTEC",
+  "CS2 \u00b7 ENVY vs UNiTY",
+  "CS2 \u00b7 G2 vs NAVI",
+  "CS2 \u00b7 ONE vs FURIA",
+  "DOTA \u00b7 1W vs TS",
+  "DOTA \u00b7 TY vs Liquid",
+  "VAL \u00b7 LEV vs AG"
+ ],
+ "picks": [],
+ "lean6": [],
+ "h18": [],
+ "all_legs": 0,
+ "variant_1pm": [],
+ "note": "corrected 2026-12-12 after the freeze: no pick could be made because every match had already started when the workbooks arrived (22:29 UTC), so the night is not counted; the tool now sets counted=false when there are no picks"
+}

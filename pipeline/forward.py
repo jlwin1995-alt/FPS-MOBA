@@ -159,7 +159,7 @@ def freeze(s, hist=None, log=LOG, plays=PLAYS, fwd=FWD, now=None, dry=False):
     lean6 = one_per_player(sorted(cand, key=lambda c: -c["lean"]))
     h18 = [dict(match=l["match"], player=l["player"], market=l["market"], line=l["line"], side=l["side"]) for l in P["rules"].get("top12", {}).get("legs", [])
            if "[NO MARKET]" not in l["match"] and l["match"] not in late]
-    counted = not dry                                       # --dry: a trial, never counted
+    counted = (not dry) and bool(picks)                     # --dry: a trial, never counted; a night with no pick (every match had already started) has nothing to count
     rec = dict(slate=s, spec=SPEC, frozen_utc=now.isoformat(timespec="seconds"), counted=counted, late_matches=late,
                picks=picks, lean6=lean6, h18=h18, all_legs=len(cand))
     if s >= V3_FROM:                                        # the one-per-match variant uses the same ranking as the 6-pick picks
