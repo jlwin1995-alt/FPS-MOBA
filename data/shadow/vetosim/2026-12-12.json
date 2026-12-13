@@ -866,5 +866,7 @@
    "Maps used": "Split / Lotus / Sunset",
    "Rounds used": "21.1 / 21.1 / 21.1"
   }
- ]
+ ],
+ "late": true,
+ "late_note": "frozen 2026-12-12 22:29 UTC after every match had started; excluded from the switch criterion read"
 }

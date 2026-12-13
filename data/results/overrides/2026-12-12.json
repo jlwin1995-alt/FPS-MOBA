@@ -1,0 +1,42 @@
+[
+ {
+  "match": "CS2 \u00b7 ENVY vs UNiTY",
+  "player": "Misutaaa",
+  "market": "Maps 1-2 HS",
+  "actual": 15,
+  "source": "HLTV map-stats (builder settled psv 2026-12-12)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower; side unchanged",
+  "was": 14,
+  "line": 17.5
+ },
+ {
+  "match": "CS2 \u00b7 ENVY vs UNiTY",
+  "player": "Misutaaa",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV map-stats (builder settled psv 2026-12-12)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower; side unchanged",
+  "was": 26,
+  "line": 29
+ },
+ {
+  "match": "CS2 \u00b7 ONE vs FURIA",
+  "player": "BELCHONOKK",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats (builder settled psv 2026-12-12)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower; side unchanged",
+  "was": 12,
+  "line": 13.5
+ },
+ {
+  "match": "CS2 \u00b7 ONE vs FURIA",
+  "player": "BELCHONOKK",
+  "market": "Maps 1-2 Kills",
+  "actual": 22,
+  "source": "HLTV map-stats (builder settled psv 2026-12-12)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower; side unchanged",
+  "was": 21,
+  "line": 25.5
+ }
+]

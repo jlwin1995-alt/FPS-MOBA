@@ -17,5 +17,15 @@
  "h18": [],
  "all_legs": 0,
  "variant_1pm": [],
- "note": "corrected 2026-12-12 after the freeze: no pick could be made because every match had already started when the workbooks arrived (22:29 UTC), so the night is not counted; the tool now sets counted=false when there are no picks"
+ "note": "corrected 2026-12-12 after the freeze: no pick could be made because every match had already started when the workbooks arrived (22:29 UTC), so the night is not counted; the tool now sets counted=false when there are no picks",
+ "results": {
+  "picks": [],
+  "lean6": [],
+  "h18": [],
+  "all_legs": {
+   "hits": 52,
+   "n": 92
+  },
+  "variant_1pm": []
+ }
 }

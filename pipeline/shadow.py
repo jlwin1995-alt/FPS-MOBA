@@ -64,7 +64,12 @@ def freeze(variant, slate, xlsx, shadow_dir="data/shadow"):
 
 def switch_status(cmp, need=300, rate_bar=0.58):
     """pooled read against the pre-registered switch criterion (docs/shadow-switch-criterion.md): flipped legs on slates whose shadow was frozen before play"""
-    r = {k: v for k, v in cmp.items() if v.get("live")}
+    def late(k):  # a shadow frozen after play began is a record, not a test (file carries late=true)
+        try:
+            return bool(json.load(open(f"data/shadow/vetosim/{k}.json")).get("late"))
+        except OSError:
+            return False
+    r = {k: v for k, v in cmp.items() if v.get("live") and not late(k)}
     d = sum(v["differ"] for v in r.values())
     s = sum(v["differ_shadow_right"] for v in r.values())
     n = sum(v["live"]["n"] for v in r.values())

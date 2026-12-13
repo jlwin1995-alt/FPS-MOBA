@@ -1,0 +1,18 @@
+[
+ {
+  "match": "DOTA · TY vs Liquid",
+  "player": "miCKe",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "builder OpenDota games 9137971943,9138220624",
+  "reason": "own OpenDota pull cannot resolve handle"
+ },
+ {
+  "match": "DOTA · TY vs Liquid",
+  "player": "ATF",
+  "market": "Maps 1-2 Kills",
+  "actual": 15,
+  "source": "builder OpenDota games 9137971943,9138220624",
+  "reason": "own OpenDota pull cannot resolve handle"
+ }
+]
