@@ -1,0 +1,52 @@
+[
+ {
+  "match": "CS2 \u00b7 ENVY vs INF",
+  "player": "Maka",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats (builder settled psv 2026-12-13)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower",
+  "was": 12,
+  "line": 12
+ },
+ {
+  "match": "CS2 \u00b7 ENVY vs INF",
+  "player": "Maka",
+  "market": "Maps 1-2 Kills",
+  "actual": 38,
+  "source": "HLTV map-stats (builder settled psv 2026-12-13)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower",
+  "was": 37,
+  "line": 30.5
+ },
+ {
+  "match": "CS2 \u00b7 NAVI vs FURIA",
+  "player": "makazze",
+  "market": "Maps 1-3 Kills",
+  "actual": 49,
+  "source": "HLTV map-stats (builder settled psv 2026-12-13)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower",
+  "was": 48,
+  "line": 45
+ },
+ {
+  "match": "CS2 \u00b7 NAVI vs FURIA",
+  "player": "yuurih",
+  "market": "Maps 1-3 HS",
+  "actual": 16,
+  "source": "HLTV map-stats (builder settled psv 2026-12-13)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower",
+  "was": 15,
+  "line": 19
+ },
+ {
+  "match": "CS2 \u00b7 NAVI vs FURIA",
+  "player": "yuurih",
+  "market": "Maps 1-3 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats (builder settled psv 2026-12-13)",
+  "reason": "CS2 settles on HLTV; own bo3.gg pull is 1 lower",
+  "was": 31,
+  "line": 38.5
+ }
+]
