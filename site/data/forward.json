@@ -439,6 +439,16 @@
   "short_nights": 0,
   "mean_payout": 0.133
  },
+ "variant_conf": {
+  "from_slate": "2026-12-16",
+  "hits": 0,
+  "n": 0,
+  "rate": null,
+  "ci95": null,
+  "slips": 0,
+  "short_nights": 0,
+  "mean_payout": null
+ },
  "six_pick_slips": {
   "slips": 7,
   "mean_payout": 0.457

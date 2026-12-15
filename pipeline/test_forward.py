@@ -81,6 +81,13 @@ class Forward(unittest.TestCase):
         self.assertEqual(F.wilson(0, 0), None)
         self.assertEqual(len(F.wilson(31, 49)), 2)
 
+    def test_conf_picks_rank_by_lean_only_and_spread(self):
+        mk = lambda p, m, lean, score=0: dict(player=p, match=m, lean=lean, score=score)
+        cand = [mk("a", "M1", 30, 0), mk("b", "M1", 28, 4), mk("c", "M2", 20), mk("d", "M3", 16), mk("e", "M4", 15), mk("f", "M5", 14.9, 4), mk("g", "M6", 40)]
+        out = F.conf_picks(cand)
+        self.assertEqual([c["player"] for c in out], ["g", "a", "c", "d", "e"])   # lean order, one per match, f is under the 15 floor, score is ignored
+        self.assertEqual([c["player"] for c in F.conf_picks(cand[:3])], ["a", "b", "c"])  # short: the second leg of M1 only fills, listed in ranking order
+
 
 if __name__ == "__main__":
     unittest.main()
