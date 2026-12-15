@@ -1,0 +1,466 @@
+{
+ "slate": "2026-12-15",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-15T04:15:49+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 HS",
+   "line": 18.5,
+   "side": "UNDER",
+   "p_over": 0.2689,
+   "p_adj": 0.2812,
+   "lean": 23.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5402
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sm3t",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER",
+   "p_over": 0.3201,
+   "p_adj": 0.3906,
+   "lean": 18.0,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5321
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Smash",
+   "market": "Map 1 HS",
+   "line": 6.5,
+   "side": "OVER",
+   "p_over": 0.6217,
+   "p_adj": 0.529,
+   "lean": 12.2,
+   "rules": [
+    "hs_side",
+    "l10_hs_over",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5872
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER",
+   "p_over": 0.7452,
+   "p_adj": 0.7429,
+   "lean": 24.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5645
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "st0m4k",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER",
+   "p_over": 0.7154,
+   "p_adj": 0.7154,
+   "lean": 21.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5645
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "CYPHER",
+   "market": "Map 1 Kills",
+   "line": 13,
+   "side": "OVER",
+   "p_over": 0.6953,
+   "p_adj": 0.6953,
+   "lean": 19.5,
+   "rules": [
+    "agree10"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5492
+  }
+ ],
+ "lean6": [
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "Mercury",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "UNDER",
+   "p_over": 0.2229,
+   "p_adj": 0.4305,
+   "lean": 27.7,
+   "rules": [
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5207
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Leakz",
+   "market": "Map 1 Kills",
+   "line": 16,
+   "side": "UNDER",
+   "p_over": 0.2422,
+   "p_adj": 0.3267,
+   "lean": 25.8,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5321
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER",
+   "p_over": 0.7452,
+   "p_adj": 0.7429,
+   "lean": 24.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5645
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "AZUWU",
+   "market": "Map 1 Kills",
+   "line": 14,
+   "side": "UNDER",
+   "p_over": 0.2615,
+   "p_adj": 0.309,
+   "lean": 23.8,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5321
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 HS",
+   "line": 18.5,
+   "side": "UNDER",
+   "p_over": 0.2689,
+   "p_adj": 0.2812,
+   "lean": 23.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5402
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "DemQQ",
+   "market": "Map 1 HS",
+   "line": 9,
+   "side": "UNDER",
+   "p_over": 0.2703,
+   "p_adj": 0.2703,
+   "lean": 23.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5402
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "st0m4k",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Leakz",
+   "market": "Map 1 Kills",
+   "line": 16,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "AZUWU",
+   "market": "Map 1 Kills",
+   "line": 14,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "MistR",
+   "market": "Map 1 Kills",
+   "line": 14,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 HS",
+   "line": 18.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "DemQQ",
+   "market": "Map 1 HS",
+   "line": 9,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "Psycho",
+   "market": "Map 1 HS",
+   "line": 7,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "Something",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sm3t",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "Cizzx",
+   "market": "Maps 1-2 HS",
+   "line": 14,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "tucks",
+   "market": "Maps 1-2 Kills",
+   "line": 25,
+   "side": "UNDER"
+  }
+ ],
+ "all_legs": 162,
+ "variant_1pm": [
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 HS",
+   "line": 18.5,
+   "side": "UNDER",
+   "p_over": 0.2689,
+   "p_adj": 0.2812,
+   "lean": 23.1,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5402
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sm3t",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER",
+   "p_over": 0.3201,
+   "p_adj": 0.3906,
+   "lean": 18.0,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5321
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Smash",
+   "market": "Map 1 HS",
+   "line": 6.5,
+   "side": "OVER",
+   "p_over": 0.6217,
+   "p_adj": 0.529,
+   "lean": 12.2,
+   "rules": [
+    "hs_side",
+    "l10_hs_over",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5872
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER",
+   "p_over": 0.7452,
+   "p_adj": 0.7429,
+   "lean": 24.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5645
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "st0m4k",
+   "market": "Map 1 HS",
+   "line": 7.5,
+   "side": "OVER",
+   "p_over": 0.7154,
+   "p_adj": 0.7154,
+   "lean": 21.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5645
+  }
+ ]
+}

@@ -1,0 +1,1573 @@
+{
+ "captured_utc": "2026-12-15T03:53:43+00:00",
+ "counts": {
+  "same": 110,
+  "moved": 0,
+  "off_board": 0,
+  "ambiguous": 52
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "DemQQ",
+   "market": "Map 1 HS",
+   "frozen": 9,
+   "board": 9.0,
+   "status": "same",
+   "start": "2026-12-15T13:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "DemQQ",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": [
+    13.5,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "Psycho",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": [
+    6.0,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "Psycho",
+   "market": "Map 1 Kills",
+   "frozen": 12.5,
+   "board": [
+    11.0,
+    12.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "s4ltovsk1yy",
+   "market": "Map 1 Kills",
+   "frozen": 15,
+   "board": [
+    13.5,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "Smash",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": [
+    6.5,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "Smash",
+   "market": "Map 1 Kills",
+   "frozen": 14.5,
+   "board": [
+    13.0,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "tyr1k-",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": [
+    6.5,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 AA vs WBT",
+   "player": "tyr1k-",
+   "market": "Map 1 Kills",
+   "frozen": 15,
+   "board": [
+    13.0,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "IceBerg",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": 7.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "IceBerg",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "Leakz",
+   "market": "Map 1 HS",
+   "frozen": 8.5,
+   "board": [
+    8.0,
+    8.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "Leakz",
+   "market": "Map 1 Kills",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "MistR",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "MistR",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "NickyB",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "NickyB",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs AA",
+   "player": "salazar",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": [
+    14.0,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "IceBerg",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": 7.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "IceBerg",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Leakz",
+   "market": "Map 1 HS",
+   "frozen": 8,
+   "board": [
+    8.0,
+    8.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Leakz",
+   "market": "Map 1 Kills",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "MistR",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "MistR",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "NickyB",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "NickyB",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "salazar",
+   "market": "Map 1 Kills",
+   "frozen": 14.5,
+   "board": [
+    14.0,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "DemQQ",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": [
+    13.5,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Psycho",
+   "market": "Map 1 HS",
+   "frozen": 6,
+   "board": [
+    6.0,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Psycho",
+   "market": "Map 1 Kills",
+   "frozen": 11,
+   "board": [
+    11.0,
+    12.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "s4ltovsk1yy",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": [
+    13.5,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Smash",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": [
+    6.5,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "Smash",
+   "market": "Map 1 Kills",
+   "frozen": 13,
+   "board": [
+    13.0,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "tyr1k-",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": [
+    6.5,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 BBL vs WBT",
+   "player": "tyr1k-",
+   "market": "Map 1 Kills",
+   "frozen": 13,
+   "board": [
+    13.0,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "adeX",
+   "market": "Maps 1-2 HS",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "adeX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "Bloody",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "Bloody",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "laxiee",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "laxiee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "PokemoN",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "PokemoN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "shadiy",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs Alter Ego",
+   "player": "shadiy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "apocdud",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "apocdud",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "Omichella",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "Omichella",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "Sliimey",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "Sliimey",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "tucks",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "tucks",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25,
+   "board": 25.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "vvision",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GZ vs ex-Alter Ego",
+   "player": "vvision",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": [
+    7.0,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": [
+    13.5,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "ScrunK",
+   "market": "Map 1 HS",
+   "frozen": 5,
+   "board": [
+    5.0,
+    5.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "ScrunK",
+   "market": "Map 1 Kills",
+   "frozen": 10.5,
+   "board": [
+    10.5,
+    11.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "sl3nd",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": [
+    15.5,
+    16.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "volt",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": [
+    6.5,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "volt",
+   "market": "Map 1 Kills",
+   "frozen": 12.5,
+   "board": [
+    12.5,
+    13.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "afro",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "AZUWU",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "AZUWU",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "lux",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "lux",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "Rainwaker",
+   "market": "Map 1 HS",
+   "frozen": 6,
+   "board": 6.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "Rainwaker",
+   "market": "Map 1 Kills",
+   "frozen": 14.5,
+   "board": [
+    14.5,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "Yxngstxr",
+   "market": "Map 1 HS",
+   "frozen": 8.5,
+   "board": 8.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs INF",
+   "player": "Yxngstxr",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "afro",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "AZUWU",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "AZUWU",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "lux",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "lux",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "Rainwaker",
+   "market": "Map 1 HS",
+   "frozen": 6,
+   "board": 6.0,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "Rainwaker",
+   "market": "Map 1 Kills",
+   "frozen": 15,
+   "board": [
+    14.5,
+    15.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "Yxngstxr",
+   "market": "Map 1 HS",
+   "frozen": 8.5,
+   "board": 8.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "Yxngstxr",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "br0",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": [
+    7.0,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "br0",
+   "market": "Map 1 Kills",
+   "frozen": 12.5,
+   "board": [
+    12.5,
+    13.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "CYPHER",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "CYPHER",
+   "market": "Map 1 Kills",
+   "frozen": 13,
+   "board": [
+    13.0,
+    14.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "mantuu",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": [
+    14.0,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "sdy",
+   "market": "Map 1 HS",
+   "frozen": 6.5,
+   "board": [
+    6.5,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "sdy",
+   "market": "Map 1 Kills",
+   "frozen": 13.5,
+   "board": [
+    13.5,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "st0m4k",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": [
+    7.5,
+    8.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 LG vs MNTE",
+   "player": "st0m4k",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": [
+    14.0,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": [
+    7.0,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "kyuubii",
+   "market": "Map 1 Kills",
+   "frozen": 14.5,
+   "board": [
+    13.5,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "ScrunK",
+   "market": "Map 1 HS",
+   "frozen": 5.5,
+   "board": [
+    5.0,
+    5.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "ScrunK",
+   "market": "Map 1 Kills",
+   "frozen": 11,
+   "board": [
+    10.5,
+    11.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "sl3nd",
+   "market": "Map 1 Kills",
+   "frozen": 16,
+   "board": [
+    15.5,
+    16.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "volt",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": [
+    6.5,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "volt",
+   "market": "Map 1 Kills",
+   "frozen": 13,
+   "board": [
+    12.5,
+    13.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "br0",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": [
+    7.0,
+    7.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "br0",
+   "market": "Map 1 Kills",
+   "frozen": 13,
+   "board": [
+    12.5,
+    13.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "CYPHER",
+   "market": "Map 1 HS",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-15T11:45:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "CYPHER",
+   "market": "Map 1 Kills",
+   "frozen": 14,
+   "board": [
+    13.0,
+    14.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "mantuu",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": [
+    14.0,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "sdy",
+   "market": "Map 1 HS",
+   "frozen": 7,
+   "board": [
+    6.5,
+    7.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "sdy",
+   "market": "Map 1 Kills",
+   "frozen": 14.5,
+   "board": [
+    13.5,
+    14.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "st0m4k",
+   "market": "Map 1 HS",
+   "frozen": 8,
+   "board": [
+    7.5,
+    8.0
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MNTE vs INF",
+   "player": "st0m4k",
+   "market": "Map 1 Kills",
+   "frozen": 15.5,
+   "board": [
+    14.0,
+    15.5
+   ],
+   "status": "ambiguous"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "Cizzx",
+   "market": "Maps 1-2 HS",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "Cizzx",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "Quality",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "Quality",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "xEternaLxx",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "zemix",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "zemix",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "zer0UKY",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MOUZ.N vs FF",
+   "player": "zer0UKY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "JamYoung",
+   "market": "Maps 1-2 HS",
+   "frozen": 19,
+   "board": 19.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "JamYoung",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "Jee",
+   "market": "Maps 1-2 HS",
+   "frozen": 8.5,
+   "board": 8.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "Jee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "L1haNg",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "L1haNg",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "Mercury",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "Mercury",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "zero",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 MandL vs TYLOO",
+   "player": "zero",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "ChildKing",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "ChildKing",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "lan",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "ProKiller",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "ProKiller",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "Roninbaby",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "Roninbaby",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "erkaSt",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "erkaSt",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "MiQ",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "MiQ",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "rate",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "rate",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "xerolte",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "xerolte",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "zesta",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 NEXVOID vs AVG",
+   "player": "zesta",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "H1te",
+   "market": "Maps 1-2 HS",
+   "frozen": 9,
+   "board": 9.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "H1te",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sm3t",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sm3t",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "Something",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "Something",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sstiNiX",
+   "market": "Maps 1-2 HS",
+   "frozen": 19,
+   "board": 19.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "sstiNiX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": 32.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "Temny Prince",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VLQ vs XMETA",
+   "player": "Temny Prince",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "anber",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "anber",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "bekker",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "bekker",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "Golle",
+   "market": "Maps 1-2 HS",
+   "frozen": 13,
+   "board": 13.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "Golle",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "Skejs",
+   "market": "Maps 1-2 HS",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "Skejs",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "sSen",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Y.TigeRES vs SPE",
+   "player": "sSen",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-15T14:00:00+00:00"
+  }
+ ]
+}
