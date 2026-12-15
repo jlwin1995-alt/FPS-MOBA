@@ -1,0 +1,82 @@
+[
+ {
+  "match": "CS2 \u00b7 BBL vs WBT",
+  "player": "salazar",
+  "market": "Map 1 Kills",
+  "actual": 20,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 19",
+  "was": 19,
+  "line": 14.5
+ },
+ {
+  "match": "CS2 \u00b7 GZ vs Alter Ego",
+  "player": "Bloody",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 31",
+  "was": 31,
+  "line": 28.5
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "Cizzx",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 11",
+  "was": 11,
+  "line": 14
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "Cizzx",
+  "market": "Maps 1-2 Kills",
+  "actual": 18,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 20",
+  "was": 20,
+  "line": 26.5
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "Quality",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 13",
+  "was": 13,
+  "line": 18.5
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "Quality",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 25",
+  "was": 25,
+  "line": 31.5
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "zer0UKY",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 12",
+  "was": 12,
+  "line": 9.5
+ },
+ {
+  "match": "CS2 \u00b7 MOUZ.N vs FF",
+  "player": "zer0UKY",
+  "market": "Maps 1-2 Kills",
+  "actual": 21,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 22",
+  "was": 22,
+  "line": 28.5
+ }
+]
