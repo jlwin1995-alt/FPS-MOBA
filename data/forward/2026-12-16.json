@@ -1,0 +1,579 @@
+{
+ "slate": "2026-12-16",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-16T00:29:29+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "CS2 \u00b7 NEM vs MGC",
+   "player": "tENZY",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER",
+   "p_over": 0.7585,
+   "p_adj": 0.7428,
+   "lean": 25.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "l10_over",
+    "lean25_l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.6613
+  },
+  {
+   "match": "CS2 \u00b7 B8 vs HT",
+   "player": "Dragon",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "OVER",
+   "p_over": 0.7541,
+   "p_adj": 0.6655,
+   "lean": 25.4,
+   "rules": [
+    "agree10",
+    "l10_over",
+    "lean25_l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.6613
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs 9INE",
+   "player": "raalz",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "OVER",
+   "p_over": 0.7012,
+   "p_adj": 0.6666,
+   "lean": 20.1,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "l10_hs_over",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5818
+  },
+  {
+   "match": "CS2 \u00b7 EF vs STA",
+   "player": "Altekz",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.6846,
+   "p_adj": 0.5985,
+   "lean": 18.5,
+   "rules": [
+    "hs_side",
+    "l10_hs_over",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5818
+  },
+  {
+   "match": "CS2 \u00b7 B8 vs HT",
+   "player": "kensizor",
+   "market": "Maps 1-2 HS",
+   "line": 18,
+   "side": "UNDER",
+   "p_over": 0.2406,
+   "p_adj": 0.3163,
+   "lean": 25.9,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5495
+  },
+  {
+   "match": "CS2 \u00b7 MZP vs FNC",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "line": 23.5,
+   "side": "UNDER",
+   "p_over": 0.2148,
+   "p_adj": 0.2172,
+   "lean": 28.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5385
+  }
+ ],
+ "lean6": [
+  {
+   "match": "CS2 \u00b7 ICE vs ILLYR",
+   "player": "Dawy",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "UNDER",
+   "p_over": 0.1816,
+   "p_adj": 0.3508,
+   "lean": 31.8,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs TdP",
+   "player": "doc",
+   "market": "Maps 1-2 HS",
+   "line": 17.5,
+   "side": "UNDER",
+   "p_over": 0.1902,
+   "p_adj": 0.2213,
+   "lean": 31.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5376
+  },
+  {
+   "match": "CS2 \u00b7 JS vs LILMIX",
+   "player": "hampus",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "UNDER",
+   "p_over": 0.2093,
+   "p_adj": 0.3551,
+   "lean": 29.1,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 MZP vs FNC",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "line": 23.5,
+   "side": "UNDER",
+   "p_over": 0.2148,
+   "p_adj": 0.2172,
+   "lean": 28.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 JS vs LILMIX",
+   "player": "dex",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "UNDER",
+   "p_over": 0.2181,
+   "p_adj": 0.3779,
+   "lean": 28.2,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs ex-Alter Ego",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 10,
+   "side": "UNDER",
+   "p_over": 0.2222,
+   "p_adj": 0.2092,
+   "lean": 27.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5376
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 HOTU vs 9INE",
+   "player": "raalz",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 EF vs STA",
+   "player": "Altekz",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 B8 vs HT",
+   "player": "Dragon",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs MGC",
+   "player": "tENZY",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs ILLYR",
+   "player": "Dawy",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs TdP",
+   "player": "doc",
+   "market": "Maps 1-2 Kills",
+   "line": 33.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 MZP vs FNC",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "line": 23.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 JS vs LILMIX",
+   "player": "dex",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 ENVY vs BAL",
+   "player": "Lucky",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 JS vs LILMIX",
+   "player": "hampus",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 B8 vs HT",
+   "player": "kensizor",
+   "market": "Maps 1-2 HS",
+   "line": 18,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 ENVY vs BAL",
+   "player": "Kursy",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "UNDER"
+  }
+ ],
+ "all_legs": 202,
+ "variant_1pm": [
+  {
+   "match": "CS2 \u00b7 NEM vs MGC",
+   "player": "tENZY",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER",
+   "p_over": 0.7585,
+   "p_adj": 0.7428,
+   "lean": 25.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "l10_over",
+    "lean25_l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.6613
+  },
+  {
+   "match": "CS2 \u00b7 B8 vs HT",
+   "player": "Dragon",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "OVER",
+   "p_over": 0.7541,
+   "p_adj": 0.6655,
+   "lean": 25.4,
+   "rules": [
+    "agree10",
+    "l10_over",
+    "lean25_l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.6613
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs 9INE",
+   "player": "raalz",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "OVER",
+   "p_over": 0.7012,
+   "p_adj": 0.6666,
+   "lean": 20.1,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "l10_hs_over",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5818
+  },
+  {
+   "match": "CS2 \u00b7 EF vs STA",
+   "player": "Altekz",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.6846,
+   "p_adj": 0.5985,
+   "lean": 18.5,
+   "rules": [
+    "hs_side",
+    "l10_hs_over",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5818
+  },
+  {
+   "match": "CS2 \u00b7 MZP vs FNC",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "line": 23.5,
+   "side": "UNDER",
+   "p_over": 0.2148,
+   "p_adj": 0.2172,
+   "lean": 28.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5385
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "CS2 \u00b7 ICE vs ILLYR",
+   "player": "Dawy",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "UNDER",
+   "p_over": 0.1816,
+   "p_adj": 0.3508,
+   "lean": 31.8,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs TdP",
+   "player": "doc",
+   "market": "Maps 1-2 HS",
+   "line": 17.5,
+   "side": "UNDER",
+   "p_over": 0.1902,
+   "p_adj": 0.2213,
+   "lean": 31.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5376
+  },
+  {
+   "match": "CS2 \u00b7 JS vs LILMIX",
+   "player": "hampus",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "UNDER",
+   "p_over": 0.2093,
+   "p_adj": 0.3551,
+   "lean": 29.1,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 MZP vs FNC",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "line": 23.5,
+   "side": "UNDER",
+   "p_over": 0.2148,
+   "p_adj": 0.2172,
+   "lean": 28.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5385
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs ex-Alter Ego",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 10,
+   "side": "UNDER",
+   "p_over": 0.2222,
+   "p_adj": 0.2092,
+   "lean": 27.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5376
+  }
+ ]
+}
