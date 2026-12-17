@@ -135,7 +135,9 @@ def pull_lol(slate, moba, imports="data/imports"):
             if sr["played"]:
                 cands.append(dict(id=sr["id"], t1=[sr["teams"][0]], t2=[sr["teams"][1]], start=dt.datetime.fromisoformat(sr["date"]) + dt.timedelta(hours=18), ref=dict(sr, tournament=tr)))
     ap = f"{imports}/{slate}/lol_aliases.json"                   # {"gol.gg team name": "board name"} for a team the two spell differently ('Los Grandes' / 'LOS')
-    alias = json.load(open(ap, encoding="utf-8")) if os.path.exists(ap) else {}
+    alias = json.load(open("data/dota_aliases.json", encoding="utf-8")) if os.path.exists("data/dota_aliases.json") else {}   # standing aliases (OpenDota spellings)
+    if os.path.exists(ap):
+        alias.update(json.load(open(ap, encoding="utf-8")))     # a slate's own file wins
     for c in cands:
         c["t1"], c["t2"] = [alias.get(x, x) for x in c["t1"]], [alias.get(x, x) for x in c["t2"]]
     links = link_matches(slate, board, cands, None)
@@ -162,7 +164,9 @@ def pull_dota(slate, moba, imports="data/imports"):
              for sr in opendota.pro_series(int((d0 - dt.timedelta(hours=6)).timestamp()))]
     links = link_matches(slate, board, cands, None)
     ap = f"{imports}/{slate}/dota_aliases.json"                  # {"board name": "OpenDota name"} for a handle the two spell differently
-    alias = json.load(open(ap, encoding="utf-8")) if os.path.exists(ap) else {}
+    alias = json.load(open("data/dota_aliases.json", encoding="utf-8")) if os.path.exists("data/dota_aliases.json") else {}   # standing aliases (OpenDota spellings)
+    if os.path.exists(ap):
+        alias.update(json.load(open(ap, encoding="utf-8")))     # a slate's own file wins
     out = {}
     for b in board:
         L = links.get(b["id"])
