@@ -1,0 +1,15 @@
+{
+  "slate": "2026-12-17",
+  "kind": "played slip, recorded by the user (not a forward-test spec; not counted in any tally)",
+  "source": "PrizePicks screenshot, Dec 17 2026 2:35 PM; built from the 12-17 ranked list",
+  "entry": 50, "paid": 500, "multiple": 10.0, "result": "win",
+  "note": "Entered as a 6-pick flex; lake DNP voided, so it graded as a 5-pick flex at 5 of 5 = 10x, the same rule as amendment 2.1 (a void leaves the remaining legs on that size's table).",
+  "legs": [
+    {"match": "NEXVOID vs TYLOO", "player": "Mercury", "market": "Maps 1-2 Kills", "line": 27, "side": "UNDER", "actual": 20, "result": "hit", "specs": ["4.0"]},
+    {"match": "M80 vs ZOTIX", "player": "lake", "market": "Maps 1-2 HS", "line": 14, "side": "UNDER", "actual": 0, "result": "void (DNP)", "specs": ["2.0", "3.0"]},
+    {"match": "SAW vs ABT", "player": "ewjerkz", "market": "Maps 1-2 Kills", "line": 29.5, "side": "UNDER", "actual": 19, "result": "hit", "specs": ["2.0", "3.0"]},
+    {"match": "FNC vs MGC", "player": "Jambo", "market": "Maps 1-2 HS", "line": 11.5, "side": "UNDER", "actual": 8, "result": "hit", "specs": [], "note": "the frozen spec 4.0 pick was Jambo OVER 11.5 (a miss); the slip took the other side"},
+    {"match": "ILLYR vs 9INE", "player": "Beccie", "market": "Maps 1-2 Kills", "line": 28.5, "side": "UNDER", "actual": 28, "result": "hit", "specs": ["4.0"]},
+    {"match": "HOTU vs PURE", "player": "kade0", "market": "Maps 1-2 Kills", "line": 25.5, "side": "UNDER", "actual": 20, "result": "hit", "specs": ["2.0", "3.0", "4.0"]}
+  ]
+}
