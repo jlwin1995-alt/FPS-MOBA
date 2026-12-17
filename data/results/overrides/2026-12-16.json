@@ -1,0 +1,32 @@
+[
+ {
+  "match": "CS2 \u00b7 FORZE.R vs TLPR",
+  "player": "YumsaN",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 31",
+  "was": 31,
+  "line": 30.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs 9INE",
+  "player": "Dwushka",
+  "market": "Maps 1-2 Kills",
+  "actual": 35,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 34",
+  "was": 34,
+  "line": 30.5
+ },
+ {
+  "match": "CS2 \u00b7 LVG vs ex-Alter Ego",
+  "player": "EmiliaQAQ",
+  "market": "Maps 1-2 Kills",
+  "actual": 41,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "HLTV is the settlement convention; own bo3.gg pull read 40",
+  "was": 40,
+  "line": 29.5
+ }
+]

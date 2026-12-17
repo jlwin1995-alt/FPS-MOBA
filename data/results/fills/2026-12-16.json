@@ -1,0 +1,245 @@
+[
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Gafolo",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 11.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Gafolo",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Nardes",
+  "market": "Map 1 Kills",
+  "actual": 16,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Nardes",
+  "market": "Maps 1-2 HS",
+  "actual": 9,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 9.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Nardes",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Tuurtle",
+  "market": "Map 1 Kills",
+  "actual": 13,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 12.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Tuurtle",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 14
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "Tuurtle",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "doc",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "doc",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 33.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "koala",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "koala",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 32.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "matios",
+  "market": "Map 1 HS",
+  "actual": 5,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 6.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "matios",
+  "market": "Maps 1-2 HS",
+  "actual": 8,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "matios",
+  "market": "Maps 1-2 Kills",
+  "actual": 18,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "maxxkor",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 8.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "maxxkor",
+  "market": "Maps 1-2 Kills",
+  "actual": 31,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "naitte",
+  "market": "Map 1 HS",
+  "actual": 7,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 7
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "naitte",
+  "market": "Maps 1-2 HS",
+  "actual": 14,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "naitte",
+  "market": "Maps 1-2 Kills",
+  "actual": 23,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "pesadelo",
+  "market": "Map 1 Kills",
+  "actual": 21,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 12.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "pesadelo",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "pesadelo",
+  "market": "Maps 1-2 Kills",
+  "actual": 32,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "rdnzao",
+  "market": "Maps 1-2 HS",
+  "actual": 23,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · DEN vs TdP",
+  "player": "rdnzao",
+  "market": "Maps 1-2 Kills",
+  "actual": 37,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · HOTU vs 9INE",
+  "player": "Bielany",
+  "market": "Maps 1-2 HS",
+  "actual": 8,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · HOTU vs 9INE",
+  "player": "Bielany",
+  "market": "Maps 1-2 Kills",
+  "actual": 15,
+  "source": "HLTV map-stats (builder settled psv)",
+  "reason": "own pull could not settle; builder HLTV value",
+  "line": 26.5
+ }
+]

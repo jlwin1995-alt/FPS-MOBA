@@ -411,83 +411,128 @@
     69,
     154
    ]
+  },
+  {
+   "slate": "2026-12-16",
+   "counted": true,
+   "frozen_utc": "2026-12-16T00:29:29+00:00",
+   "picks": [
+    3,
+    6
+   ],
+   "lean6": [
+    4,
+    6
+   ],
+   "h18": [
+    9,
+    12
+   ],
+   "slip6": [
+    3,
+    6,
+    0
+   ],
+   "slip5": [
+    3,
+    5,
+    0.4
+   ],
+   "v2": true,
+   "slip_1pm": [
+    2,
+    5,
+    0
+   ],
+   "slip_conf": [
+    3,
+    5,
+    0.4
+   ],
+   "all_legs": [
+    102,
+    200
+   ]
   }
  ],
  "total": {
   "picks": {
-   "hits": 30,
-   "n": 50,
-   "rate": 0.6,
+   "hits": 33,
+   "n": 56,
+   "rate": 0.589,
    "ci95": [
-    0.462,
-    0.724
+    0.459,
+    0.708
    ]
   },
   "lean6": {
-   "hits": 33,
-   "n": 50,
-   "rate": 0.66,
+   "hits": 37,
+   "n": 56,
+   "rate": 0.661,
    "ci95": [
-    0.522,
-    0.776
+    0.53,
+    0.771
    ]
   },
   "h18": {
-   "hits": 43,
-   "n": 73,
-   "rate": 0.589,
+   "hits": 52,
+   "n": 85,
+   "rate": 0.612,
    "ci95": [
-    0.474,
-    0.695
+    0.505,
+    0.708
    ]
   },
   "all_legs": {
-   "hits": 664,
-   "n": 1329,
-   "rate": 0.5,
+   "hits": 766,
+   "n": 1529,
+   "rate": 0.501,
    "ci95": [
-    0.473,
+    0.476,
     0.526
    ]
   }
  },
  "v2_five_pick": {
   "from_slate": "2026-12-07",
-  "hits": 17,
-  "n": 31,
-  "rate": 0.548,
+  "hits": 20,
+  "n": 36,
+  "rate": 0.556,
   "ci95": [
-   0.378,
-   0.708
+   0.396,
+   0.705
   ],
-  "slips": 6,
-  "mean_payout": 0.733
+  "slips": 7,
+  "mean_payout": 0.686
  },
  "variant_1pm": {
   "from_slate": "2026-12-09",
-  "hits": 11,
-  "n": 23,
-  "rate": 0.478,
+  "hits": 13,
+  "n": 28,
+  "rate": 0.464,
   "ci95": [
-   0.292,
-   0.67
+   0.295,
+   0.642
   ],
-  "slips": 4,
+  "slips": 5,
   "short_nights": 0,
-  "mean_payout": 0.2
+  "mean_payout": 0.16
  },
  "variant_conf": {
   "from_slate": "2026-12-16",
-  "hits": 0,
-  "n": 0,
-  "rate": null,
-  "ci95": null,
-  "slips": 0,
+  "hits": 3,
+  "n": 5,
+  "rate": 0.6,
+  "ci95": [
+   0.231,
+   0.882
+  ],
+  "slips": 1,
   "short_nights": 0,
-  "mean_payout": null
+  "mean_payout": 0.4
  },
  "six_pick_slips": {
-  "slips": 8,
-  "mean_payout": 0.45
+  "slips": 9,
+  "mean_payout": 0.4
  }
 }
