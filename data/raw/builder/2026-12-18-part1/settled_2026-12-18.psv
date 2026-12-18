@@ -1,0 +1,153 @@
+part|title|match|player|team|market|line|proj|proj_adj|proj_mf|naive|actual|res|registered|source
+-|CS2|CS2 · 9INE vs ENVY|Zyphon|9INE|Maps 1-2 HS|16|16.51|16.06|16.64||7|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|JamYoung|TYLOO|Map 1 HS|9.5|10.18|10.85|10.09||7|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|JamYoung|TYLOO|Map 1 Kills|15.5|15.53|16.56|15.62||16|O|yes|HLTV map-stats · kill matrix 16
+-|CS2|CS2 · CW vs TYLOO|Jee|TYLOO|Map 1 Kills|14.5|12.85|13.70|14.35||14|U|yes|HLTV map-stats · kill matrix 14
+-|CS2|CS2 · CW vs TYLOO|L1haNg|TYLOO|Map 1 HS|8.5|8.81|9.40|8.81||15|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|L1haNg|TYLOO|Map 1 Kills|15.5|15.62|16.66|15.62||17|O|yes|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · CW vs TYLOO|Mercury|TYLOO|Map 1 HS|8.5|7.51|8.01|8.05||7|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|Mercury|TYLOO|Map 1 Kills|13.5|12.13|12.93|12.03||13|U|yes|HLTV map-stats · kill matrix 13
+-|CS2|CS2 · CW vs TYLOO|ROUX|CW|Map 1 HS|6.5|7.52|6.92|7.99||9|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|ROUX|CW|Map 1 Kills|12.5|13.31|12.25|13.72||10|U|yes|HLTV map-stats · kill matrix 10
+-|CS2|CS2 · CW vs TYLOO|cool4st|CW|Map 1 Kills|13.5|14.42|13.27|14.14||13|U|yes|HLTV map-stats · kill matrix 13
+-|CS2|CS2 · CW vs TYLOO|fury5k|CW|Map 1 HS|6.5|6.74|6.20|7.35||10|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|fury5k|CW|Map 1 Kills|11.5|11.76|10.82|12.03||12|O|yes|HLTV map-stats · kill matrix 12
+-|CS2|CS2 · CW vs TYLOO|sk0R|CW|Map 1 HS|7.5|8.08|7.43|8.65||3|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|sk0R|CW|Map 1 Kills|14.5|15.77|14.52|16.04||5|U|yes|HLTV map-stats · kill matrix 5
+-|CS2|CS2 · CW vs TYLOO|tikuak|CW|Map 1 HS|8|9.38|8.63|9.36||5|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|tikuak|CW|Map 1 Kills|14.5|16.24|14.95|15.83||10|U|yes|HLTV map-stats · kill matrix 10
+-|CS2|CS2 · CW vs TYLOO|zero|TYLOO|Map 1 HS|8.5|10.54|11.24|8.46||5|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · CW vs TYLOO|zero|TYLOO|Map 1 Kills|14.5|15.86|16.91|13.51||9|U|yes|HLTV map-stats · kill matrix 9
+-|CS2|CS2 · FLY vs Stallions|INS|FLY|Map 1 HS|6|6.04|5.96|6.62||12|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FLY vs Stallions|INS|FLY|Map 1 Kills|13.5|14.33|14.14|14.83||22|O|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · FLY vs Stallions|Vexite|FLY|Map 1 HS|9.5|8.59|8.47|9.53||10|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FLY vs Stallions|Vexite|FLY|Map 1 Kills|16.5|15.46|15.25|16.34||17|O|yes|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · FLY vs Stallions|aliStair|FLY|Map 1 Kills|13.5|14.33|14.14|13.33||12|U|yes|HLTV map-stats · kill matrix 12
+-|CS2|CS2 · FLY vs Stallions|jks|FLY|Map 1 HS|8.5|7.68|7.58|8.37||4|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FLY vs Stallions|jks|FLY|Map 1 Kills|14.5|13.69|13.50|14.19||6|U|yes|HLTV map-stats · kill matrix 6
+-|CS2|CS2 · FLY vs Stallions|nettik|FLY|Map 1 HS|8|7.61|7.51|7.91||5|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FLY vs Stallions|nettik|FLY|Map 1 Kills|15.5|14.76|14.56|15.26||13|U|yes|HLTV map-stats · kill matrix 13
+-|CS2|CS2 · HOTU vs LG|AZUWU|LG|Maps 1-2 HS|14.5|15.14|15.10|14.01||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|AZUWU|LG|Maps 1-2 Kills|27.5|27.86|27.78|26.23||28|O|yes|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · HOTU vs LG|Dwushka|HOTU|Maps 1-2 HS|18.5|20.43|19.67|19.16||29|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|Dwushka|HOTU|Maps 1-2 Kills|30|33.31|32.07|31.82||39|O|yes|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · HOTU vs LG|Rainwaker|LG|Maps 1-2 HS|12.5|10.81|10.79|11.15||9|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|Rainwaker|LG|Maps 1-2 Kills|28.5|27.88|27.81|28.38||24|U|yes|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · HOTU vs LG|Yxngstxr|LG|Maps 1-2 HS|17.5|17.99|17.93|17.59||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|Yxngstxr|LG|Maps 1-2 Kills|31.5|30.55|30.46|30.96||34|O|yes|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · HOTU vs LG|afro|LG|Maps 1-2 HS|10.5|10.37|10.34|9.88||5|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|afro|LG|Maps 1-2 Kills|30.5|29.53|29.44|29.24||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · HOTU vs LG|frontales|HOTU|Maps 1-2 HS|10|11.39|10.97|10.57||14|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|frontales|HOTU|Maps 1-2 Kills|30.5|31.40|30.24|30.10||34|O|yes|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · HOTU vs LG|kade0|HOTU|Maps 1-2 HS|13.5|12.54|12.08|12.40||12|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|kade0|HOTU|Maps 1-2 Kills|25.5|22.88|22.04|23.22||25|U|yes|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · HOTU vs LG|lux|LG|Maps 1-2 HS|13|14.24|14.20|12.87||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|lux|LG|Maps 1-2 Kills|27.5|28.36|28.28|25.80||36|O|yes|HLTV map-stats · kill matrix 36
+-|CS2|CS2 · HOTU vs LG|mizu|HOTU|Maps 1-2 HS|15.5|16.15|15.56|15.41||19|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|mizu|HOTU|Maps 1-2 Kills|29.5|30.11|29.00|30.10||36|O|yes|HLTV map-stats · kill matrix 36
+-|CS2|CS2 · HOTU vs LG|n0rb3r7|HOTU|Maps 1-2 HS|16.5|16.65|16.03|17.69||30|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs LG|n0rb3r7|HOTU|Maps 1-2 Kills|29.5|31.03|29.87|31.82||47|O|yes|HLTV map-stats · kill matrix 47
+-|CS2|CS2 · HT vs WBT|Cjoffo|HT|Maps 1-2 HS|17.5|15.04|14.80|16.33||24|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|Cjoffo|HT|Maps 1-2 Kills|27|30.15|29.60|30.53||35|O|yes|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · HT vs WBT|DemQQ|WBT|Maps 1-2 HS|18|17.49|17.14|17.43||29|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|DemQQ|WBT|Maps 1-2 Kills|29.5|29.57|28.97|30.53||45|O|yes|HLTV map-stats · kill matrix 45
+-|CS2|CS2 · HT vs WBT|Dragon|HT|Maps 1-2 HS|15|15.51|15.21|15.69||15|P|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|Dragon|HT|Maps 1-2 Kills|31.5|32.37|31.72|31.82||30|U|yes|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · HT vs WBT|Kind0|HT|Maps 1-2 HS|13.5|14.39|14.13|13.46||12|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|Kind0|HT|Maps 1-2 Kills|27.5|27.14|26.61|26.23||29|O|yes|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · HT vs WBT|Psycho|WBT|Maps 1-2 HS|13|12.83|12.56|12.91||19|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|Psycho|WBT|Maps 1-2 Kills|24.5|22.84|22.35|23.65||33|O|yes|HLTV map-stats · kill matrix 33
+-|CS2|CS2 · HT vs WBT|Smash|WBT|Maps 1-2 HS|14|14.22|13.92|14.06||18|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|Smash|WBT|Maps 1-2 Kills|29.5|28.52|27.92|29.24||35|O|yes|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · HT vs WBT|VLDN|HT|Maps 1-2 HS|15.5|14.50|14.20|14.49||23|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|VLDN|HT|Maps 1-2 Kills|28.5|27.65|27.08|27.09||39|O|yes|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · HT vs WBT|brutmonster|HT|Maps 1-2 HS|9.5|10.02|9.80|9.78||16|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|brutmonster|HT|Maps 1-2 Kills|29.5|30.82|30.27|30.10||41|O|yes|HLTV map-stats · kill matrix 41
+-|CS2|CS2 · HT vs WBT|s4ltovsk1yy|WBT|Maps 1-2 HS|10.5|11.52|11.26|11.71||8|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|s4ltovsk1yy|WBT|Maps 1-2 Kills|30.5|30.53|29.87|30.10||33|O|yes|HLTV map-stats · kill matrix 33
+-|CS2|CS2 · HT vs WBT|tyr1k-|WBT|Maps 1-2 HS|15.5|15.04|14.68|16.33||18|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HT vs WBT|tyr1k-|WBT|Maps 1-2 Kills|29.5|30.15|29.48|30.53||43|O|yes|HLTV map-stats · kill matrix 43
+-|CS2|CS2 · MGC vs FNC|AW|MGC|Maps 1-3 HS|24.5|26.85|25.98|26.66||23|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|AW|MGC|Maps 1-3 Kills|41.5|45.53|44.07|44.50||40|U|yes|HLTV map-stats · kill matrix 40
+-|CS2|CS2 · MGC vs FNC|Jambo|FNC|Maps 1-3 HS|17.5|19.74|19.29|18.92||13|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|Jambo|FNC|Maps 1-3 Kills|47.5|51.15|49.93|49.02||42|U|yes|HLTV map-stats · kill matrix 42
+-|CS2|CS2 · MGC vs FNC|MaSvAl|MGC|Maps 1-3 HS|21.5|18.49|17.91|20.55||9|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|MaSvAl|MGC|Maps 1-3 Kills|38.5|36.84|35.66|38.70||29|U|yes|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · MGC vs FNC|cairne|FNC|Maps 1-3 HS|24.5|25.79|25.12|25.49||22|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|cairne|FNC|Maps 1-3 Kills|48.5|48.02|46.84|47.73||40|U|yes|HLTV map-stats · kill matrix 40
+-|CS2|CS2 · MGC vs FNC|fear|FNC|Maps 1-3 HS|16.5|15.12|14.73|14.61||16|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|fear|FNC|Maps 1-3 Kills|34.5|33.55|32.69|32.25||37|O|yes|HLTV map-stats · kill matrix 37
+-|CS2|CS2 · MGC vs FNC|jackasmo|FNC|Maps 1-3 HS|24.5|||||35|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|jackasmo|FNC|Maps 1-3 Kills|43.5|0.00|0.00|||53|O|yes|HLTV map-stats · kill matrix 53
+-|CS2|CS2 · MGC vs FNC|lattykk|MGC|Maps 1-3 HS|17|15.71|15.22|16.67||10|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|lattykk|MGC|Maps 1-3 Kills|43.5|42.47|41.13|45.79||27|U|yes|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · MGC vs FNC|mazay|FNC|Maps 1-3 HS|24.5|26.87|26.20|26.41||26|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|mazay|FNC|Maps 1-3 Kills|44.5|47.51|46.34|47.09||47|O|yes|HLTV map-stats · kill matrix 47
+-|CS2|CS2 · MGC vs FNC|sFade8|MGC|Maps 1-3 HS|25.5|28.08|27.19|27.89||21|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|sFade8|MGC|Maps 1-3 Kills|44.5|50.16|48.59|49.02||35|U|yes|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · MGC vs FNC|tENZY|MGC|Maps 1-3 HS|28.5|32.27|31.27|31.66||34|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · MGC vs FNC|tENZY|MGC|Maps 1-3 Kills|46.5|53.93|52.26|52.25||53|O|yes|HLTV map-stats · kill matrix 53
+-|CS2|CS2 · WaR vs MARS|Brehze|WaR|Maps 1-2 HS|19|21.23|19.38|20.48|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|Brehze|WaR|Maps 1-2 Kills|30.5|32.79|29.94|31.27|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|Grizz|MARS|Maps 1-2 HS|18.5|19.11|18.20|19.40|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|Grizz|MARS|Maps 1-2 Kills|32.5|34.27|32.65|34.27|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|Stewie2K|WaR|Maps 1-2 HS|16|15.91|14.52|15.49|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|Stewie2K|WaR|Maps 1-2 Kills|26.5|27.09|24.73|25.28|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|autimatic|WaR|Maps 1-2 HS|13.5|13.61|12.42|13.30|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|autimatic|WaR|Maps 1-2 Kills|27.5|28.69|26.20|27.42|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|freshie|MARS|Maps 1-2 HS|14.5|14.53|13.83|14.30|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|freshie|MARS|Maps 1-2 Kills|28.5|28.60|27.24|29.13|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|nicx|MARS|Maps 1-2 HS|18|19.80|18.86|18.16|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|nicx|MARS|Maps 1-2 Kills|29.5|31.47|29.97|30.42|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|oSee|WaR|Maps 1-2 HS|10.5|10.78|9.84|11.10|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|oSee|WaR|Maps 1-2 Kills|30.5|29.90|27.30|31.27|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|ogwizard|MARS|Maps 1-2 HS|9|8.30|7.91|8.68|||PEND|yes|HLTV · match not finished at capture
+-|CS2|CS2 · WaR vs MARS|ogwizard|MARS|Maps 1-2 Kills|28.5|27.42|26.13|29.13|||PEND|yes|HLTV · match not finished at capture
+-|VAL|VAL · BBL vs M8|Alfajer|M8|Maps 1-2 Kills|33.5|31.25|31.25|34.81||27|U|yes|vlr.gg maps 14+13 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|Boaster|M8|Maps 1-2 Kills|22|22.25|22.25|23.20||21|U|yes|vlr.gg maps 7+14 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|ComeBack|BBL|Maps 1-2 Kills|34.5|33.46|33.46|33.52||26|U|yes|vlr.gg maps 14+12 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|Lar0k|BBL|Maps 1-2 Kills|31.5|34.29|34.29|35.24||23|U|yes|vlr.gg maps 8+15 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|Loita|BBL|Maps 1-2 Kills|28.5|31.40|31.40|29.65||25|U|yes|vlr.gg maps 16+9 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|MAGNUM|M8|Maps 1-2 Kills|28|31.28|31.28|32.66||24|U|yes|vlr.gg maps 14+10 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|Rose|BBL|Maps 1-2 Kills|24.5|25.18|25.18|23.63||17|U|yes|vlr.gg maps 8+9 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|Ruxic|M8|Maps 1-2 Kills|30|32.49|32.49|33.09||40|O|yes|vlr.gg maps 24+16 (t+ct and all-tab identities)
+-|VAL|VAL · BBL vs M8|kozzy|M8|Maps 1-2 Kills|34.5|36.88|36.88|39.53||45|O|yes|vlr.gg maps 23+22 (t+ct and all-tab identities)
+-|VAL|VAL · CGN vs TL|Samed|CGN|Maps 1-2 Kills|32.5|37.59|37.59|36.22||40|O|yes|vlr.gg maps 16+24 (t+ct and all-tab identities)
+-|VAL|VAL · CGN vs TL|Serial|CGN|Maps 1-2 Kills|29.5|31.29|31.29|31.96||34|O|yes|vlr.gg maps 23+11 (t+ct and all-tab identities)
+-|VAL|VAL · CGN vs TL|Vince|CGN|Maps 1-2 Kills|24.5|25.17|25.17|24.29||28|O|yes|vlr.gg maps 18+10 (t+ct and all-tab identities)
+-|VAL|VAL · CGN vs TL|Wolfen|CGN|Maps 1-2 Kills|26.5|30.88|30.88|30.25||31|O|yes|vlr.gg maps 16+15 (t+ct and all-tab identities)
+-|VAL|VAL · CGN vs TL|shinnok|CGN|Maps 1-2 Kills|31.5|36.74|36.74|35.79||38|O|yes|vlr.gg maps 21+17 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|BatuJnAX|FUT|Maps 1-2 Kills|24|25.36|25.36|25.75||23|U|yes|vlr.gg maps 9+14 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|Boo|Aurora Gaming|Maps 1-2 Kills|22.5|24.66|24.66|26.18||18|U|yes|vlr.gg maps 8+10 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|Derke|Aurora Gaming|Maps 1-2 Kills|33.5|33.04|33.04|33.05||31|U|yes|vlr.gg maps 19+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|Rarga|Aurora Gaming|Maps 1-2 Kills|30.5|30.36|30.36|30.47|||VOID|yes|vlr.gg · not in map roster
+-|VAL|VAL · FUT vs Aurora Gaming|Wo0t|FUT|Maps 1-2 Kills|33.5|36.89|36.89|36.05||51|O|yes|vlr.gg maps 23+28 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|aspas|FUT|Maps 1-2 Kills|35|35.47|35.47|34.77||39|O|yes|vlr.gg maps 21+18 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|hezacoil|FUT|Maps 1-2 Kills|28.5|30.30|30.30|29.61||24|U|yes|vlr.gg maps 13+11 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|mepeezy|Aurora Gaming|Maps 1-2 Kills|25.5|34.12|34.12|32.62||14|U|yes|vlr.gg maps 6+8 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|trexx|Aurora Gaming|Maps 1-2 Kills|28.5|30.50|30.50|30.47||27|U|yes|vlr.gg maps 15+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs Aurora Gaming|yetujey|FUT|Maps 1-2 Kills|30.5|29.84|29.84|30.47||24|U|yes|vlr.gg maps 13+11 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|Fizzy|SGE|Maps 1-2 Kills|30.5|27.87|27.87|29.81||36|O|yes|vlr.gg maps 19+17 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|MiniBoo|MDR|Maps 1-2 Kills|33|35.32|35.32|34.99||38|O|yes|vlr.gg maps 20+18 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|Veqaj|MDR|Maps 1-2 Kills|29|29.78|29.78|30.67||28|U|yes|vlr.gg maps 19+9 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|azury|SGE|Maps 1-2 Kills|26|30.45|30.45|28.94||29|O|yes|vlr.gg maps 14+15 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|musashi|SGE|Maps 1-2 Kills|25|25.79|25.79|25.92||19|U|yes|vlr.gg maps 9+10 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|runneR|MDR|Maps 1-2 Kills|28|30.29|30.29|29.38||21|U|yes|vlr.gg maps 13+8 (t+ct and all-tab identities)
+-|VAL|VAL · SGE vs MDR|starxo|MDR|Maps 1-2 Kills|27.5|25.23|25.23|26.78||15|U|yes|vlr.gg maps 8+7 (t+ct and all-tab identities)
+-|DOTA|DOTA · CH vs HULIGANI|Ainkrad|CH|Maps 1-2 Kills|15.5|17.02|||17.00|21|O|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|Htrd|CH|Maps 1-2 Kills|6.5|8.41|||8.40|8|O|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|WoE|CH|Maps 1-2 Kills|15|15.62|||15.60|26|O|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|bb3px|CH|Maps 1-2 Kills|9.5|8.81|||8.80|12|O|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|Mirage`|HULIGANI|Maps 1-2 Kills|15.5|15.61|||16.00|13|U|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|Rein|HULIGANI|Maps 1-2 Kills|6.5|7.39|||7.40|5|U|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|TA2000|HULIGANI|Maps 1-2 Kills|15|14.38|||14.40|12|U|yes|OpenDota games 9152582040,9152745101 · route 2 player history agrees
+-|DOTA|DOTA · CH vs HULIGANI|queezy|HULIGANI|Maps 1-2 Kills|7.5|8.00|||8.20||VOID|yes|OpenDota games 9152582040,9152745101
+-|DOTA|DOTA · LYNX vs Z10|QBFY|LYNX|Maps 1-2 Kills|7.5|8.94|||8.00||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|V1olent|LYNX|Maps 1-2 Kills|17.5|19.37|||18.40||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|kreker|LYNX|Maps 1-2 Kills|7|10.11|||9.60||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|mellojul|LYNX|Maps 1-2 Kills|16.5|21.00|||20.40||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|Hduo|Z10|Maps 1-2 Kills|6|6.41|||6.60||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|Nesfeer|Z10|Maps 1-2 Kills|17.5|17.69|||18.20||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|laise|Z10|Maps 1-2 Kills|10.5|10.69|||11.00||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|niche|Z10|Maps 1-2 Kills|14.5|17.30|||17.80||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs Z10|rare gods|Z10|Maps 1-2 Kills|10.5|11.66|||12.00||PEND|yes|OpenDota · series not finished at capture · route 2 player history agrees
