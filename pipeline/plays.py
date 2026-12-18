@@ -16,9 +16,9 @@ def select(log_rows):
         for r in log_rows:
             po, poa = r.get("P(over)"), r.get("P(over) adj")
             if rule["test"](po, poa, line=r.get("Line"), market=r.get("Market"), pf=r.get("PF L10")):
-                side = "UNDER" if rule.get("side") == "under" else "OVER" if rule.get("side") == "over" else "OVER" if po >= 0.5 else "UNDER"
+                side = "UNDER" if rule.get("side") == "under" else "OVER" if rule.get("side") == "over" else "OVER" if (po is not None and po >= 0.5) else "UNDER"
                 legs.append(dict(match=r["Match"], player=r["Player"], market=r["Market"], line=r["Line"], side=side, p_over=po, p_over_adj=poa))
-        legs.sort(key=lambda l: (l["match"], -abs(l["p_over"] - 0.5)))
+        legs.sort(key=lambda l: (l["match"], -abs((l["p_over"] if l["p_over"] is not None else 0.5) - 0.5)))   # a rule that needs no model value (H12) can pick a leg with no P(over); it sorts last
         out[rid] = dict(name=rule["name"], n=len(legs), legs=legs)
     for rid, rule in SLATE_RULES.items():       # slate rules pick from the whole board (H18 top12); the legs are kept in score order with their score and rules
         picked = rule["select"](log_rows)
@@ -64,7 +64,7 @@ def select_moba(moba_rows):
             po = r.get("P(over)")
             if po is not None and rule["test"](po):
                 legs.append(dict(match=r["Match"], player=r["Player"], market=r["Market"], line=r["Line"], side="OVER" if po >= 0.5 else "UNDER", p_over=po))
-        legs.sort(key=lambda l: (l["match"], -abs(l["p_over"] - 0.5)))
+        legs.sort(key=lambda l: (l["match"], -abs((l["p_over"] if l["p_over"] is not None else 0.5) - 0.5)))   # a rule that needs no model value (H12) can pick a leg with no P(over); it sorts last
         out[rid] = dict(name=rule["name"], n=len(legs), legs=legs)
     return out
 

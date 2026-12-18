@@ -1,0 +1,558 @@
+{
+ "slate": "2026-12-18",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-18T02:49:34+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "VAL \u00b7 FUT vs Aurora Gaming",
+   "player": "mepeezy",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.8937,
+   "p_adj": 0.8937,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "tENZY",
+   "market": "Maps 1-3 Kills",
+   "line": 46.5,
+   "side": "OVER",
+   "p_over": 0.8038,
+   "p_adj": 0.7498,
+   "lean": 30.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "shinnok",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "OVER",
+   "p_over": 0.7676,
+   "p_adj": 0.7676,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "Samed",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER",
+   "p_over": 0.7586,
+   "p_adj": 0.7586,
+   "lean": 25.9,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 SGE vs MDR",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 26,
+   "side": "OVER",
+   "p_over": 0.7275,
+   "p_adj": 0.7275,
+   "lean": 22.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs LG",
+   "player": "kade0",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "UNDER",
+   "p_over": 0.3218,
+   "p_adj": 0.2664,
+   "lean": 17.8,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5726
+  }
+ ],
+ "lean6": [
+  {
+   "match": "VAL \u00b7 FUT vs Aurora Gaming",
+   "player": "mepeezy",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.8937,
+   "p_adj": 0.8937,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "tENZY",
+   "market": "Maps 1-3 Kills",
+   "line": 46.5,
+   "side": "OVER",
+   "p_over": 0.8038,
+   "p_adj": 0.7498,
+   "lean": 30.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "shinnok",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "OVER",
+   "p_over": 0.7676,
+   "p_adj": 0.7676,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "Samed",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER",
+   "p_over": 0.7586,
+   "p_adj": 0.7586,
+   "lean": 25.9,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "sFade8",
+   "market": "Maps 1-3 Kills",
+   "line": 44.5,
+   "side": "OVER",
+   "p_over": 0.7505,
+   "p_adj": 0.69,
+   "lean": 25.0,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "Wolfen",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7476,
+   "p_adj": 0.7476,
+   "lean": 24.8,
+   "rules": [
+    "agree10",
+    "agree20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6044
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 CW vs TYLOO",
+   "player": "zero",
+   "market": "Map 1 HS",
+   "line": 8.5,
+   "side": "OVER"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs Aurora Gaming",
+   "player": "mepeezy",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "tENZY",
+   "market": "Maps 1-3 Kills",
+   "line": 46.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "sFade8",
+   "market": "Maps 1-3 Kills",
+   "line": 44.5,
+   "side": "OVER"
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "shinnok",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "OVER"
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "Samed",
+   "market": "Maps 1-2 Kills",
+   "line": 32.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 HT vs WBT",
+   "player": "Cjoffo",
+   "market": "Maps 1-2 HS",
+   "line": 17.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs LG",
+   "player": "Rainwaker",
+   "market": "Maps 1-2 HS",
+   "line": 12.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 SGE vs MDR",
+   "player": "Fizzy",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs LG",
+   "player": "kade0",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 SGE vs MDR",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 26,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 WaR vs MARS",
+   "player": "ogwizard",
+   "market": "Maps 1-2 HS",
+   "line": 9,
+   "side": "UNDER"
+  }
+ ],
+ "all_legs": 150,
+ "variant_1pm": [
+  {
+   "match": "VAL \u00b7 FUT vs Aurora Gaming",
+   "player": "mepeezy",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.8937,
+   "p_adj": 0.8937,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "tENZY",
+   "market": "Maps 1-3 Kills",
+   "line": 46.5,
+   "side": "OVER",
+   "p_over": 0.8038,
+   "p_adj": 0.7498,
+   "lean": 30.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "shinnok",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "OVER",
+   "p_over": 0.7676,
+   "p_adj": 0.7676,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 SGE vs MDR",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 26,
+   "side": "OVER",
+   "p_over": 0.7275,
+   "p_adj": 0.7275,
+   "lean": 22.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 HOTU vs LG",
+   "player": "kade0",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "UNDER",
+   "p_over": 0.3218,
+   "p_adj": 0.2664,
+   "lean": 17.8,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 1,
+   "score": 3,
+   "cell": 0.5726
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "VAL \u00b7 FUT vs Aurora Gaming",
+   "player": "mepeezy",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.8937,
+   "p_adj": 0.8937,
+   "lean": 39.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "CS2 \u00b7 MGC vs FNC",
+   "player": "tENZY",
+   "market": "Maps 1-3 Kills",
+   "line": 46.5,
+   "side": "OVER",
+   "p_over": 0.8038,
+   "p_adj": 0.7498,
+   "lean": 30.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 CGN vs TL",
+   "player": "shinnok",
+   "market": "Maps 1-2 Kills",
+   "line": 31.5,
+   "side": "OVER",
+   "p_over": 0.7676,
+   "p_adj": 0.7676,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "VAL \u00b7 SGE vs MDR",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 26,
+   "side": "OVER",
+   "p_over": 0.7275,
+   "p_adj": 0.7275,
+   "lean": 22.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6562
+  },
+  {
+   "match": "DOTA \u00b7 LYNX vs Z10",
+   "player": "mellojul",
+   "market": "Maps 1-2 Kills",
+   "line": 16.5,
+   "side": "OVER",
+   "p_over": 0.7274,
+   "p_adj": 0.7274,
+   "lean": 22.7,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4872
+  }
+ ]
+}
