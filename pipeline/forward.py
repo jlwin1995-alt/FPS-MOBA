@@ -182,7 +182,7 @@ def freeze(s, hist=None, log=LOG, plays=PLAYS, fwd=FWD, now=None, dry=False):
 
 
 def outcome(res, side):
-    return None if res not in ("OVER", "UNDER", "PUSH") else ("push" if res == "PUSH" else int(res == side))
+    return None if res not in ("OVER", "UNDER", "PUSH", "VOID") else ("push" if res in ("PUSH", "VOID") else int(res == side))   # a VOID leg (never played) shrinks the slip exactly like a push (amendment 2.1)
 
 
 def score(s, log=LOG, plays=PLAYS, fwd=FWD):

@@ -1,0 +1,12 @@
+[
+ {
+  "match": "CS2 \u00b7 SKR vs IC.A",
+  "player": "Flierax",
+  "market": "Maps 1-2 Kills",
+  "actual": 37,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "builder HLTV/vlr value; own pull read 36",
+  "was": 36,
+  "line": 30.5
+ }
+]

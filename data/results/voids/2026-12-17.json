@@ -1,0 +1,58 @@
+[
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "lake",
+  "market": "Maps 1-2 HS",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 14
+ },
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "lake",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "s1n",
+  "market": "Maps 1-2 HS",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "s1n",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "slaxz-",
+  "market": "Maps 1-2 HS",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 9.5
+ },
+ {
+  "match": "CS2 · M80 vs ZOTIX",
+  "player": "slaxz-",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · not in map roster",
+  "reason": "M80-ZOTIX was a forfeit (ZOTIX won 1-0 by default, no map played) (builder settled file; HLTV/vlr)",
+  "line": 29.5
+ },
+ {
+  "match": "VAL · YFP vs ELE",
+  "player": "flyuh",
+  "market": "Maps 1-2 Kills",
+  "source": "vlr.gg · not in map roster",
+  "reason": "flyuh did not play (saadhak played for YFP on all maps) (builder settled file; HLTV/vlr)",
+  "line": 26.5
+ }
+]

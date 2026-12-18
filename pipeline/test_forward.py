@@ -81,6 +81,11 @@ class Forward(unittest.TestCase):
         self.assertEqual(F.wilson(0, 0), None)
         self.assertEqual(len(F.wilson(31, 49)), 2)
 
+    def test_void_leg_is_a_push_for_the_slip(self):
+        self.assertEqual(F.outcome("VOID", "OVER"), "push")
+        self.assertEqual(F.outcome(None, "OVER"), None)                                  # no result yet is still pending
+        self.assertEqual(F.slip([1, "push", 1, 1, 1, 1], 6, F.PAY[6]), (5, 5, 10))       # 12-17: lake void, 5 of the 5 left on a 6-pick slip pays the 5-pick table: 10x (the user's real slip paid $50 -> $500)
+
     def test_conf_picks_rank_by_lean_only_and_spread(self):
         mk = lambda p, m, lean, score=0: dict(player=p, match=m, lean=lean, score=score)
         cand = [mk("a", "M1", 30, 0), mk("b", "M1", 28, 4), mk("c", "M2", 20), mk("d", "M3", 16), mk("e", "M4", 15), mk("f", "M5", 14.9, 4), mk("g", "M6", 40)]

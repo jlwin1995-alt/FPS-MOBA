@@ -77,6 +77,22 @@ def fill(log, items):
     return done
 
 
+def void(log, items):
+    """Audited void of legs the player or match never played (a forfeit, a did-not-play): Result becomes VOID, Actual stays empty, only rows with no Actual are touched.
+    A void leg is dropped from every hit rate and its slip shrinks (forward amendment 2.1). items: [{match, player, market, source, reason}]."""
+    idx = {(r.get("Match"), r.get("Player"), r.get("Market")): r for r in log}
+    done = []
+    for it in items:
+        r = idx.get((it["match"], it["player"], it["market"]))
+        if r is None or r.get("Actual") is not None:
+            continue
+        r["Result"] = "VOID"
+        r["Source"] = it["source"]
+        r["Note"] = f"void: {it['reason']}"
+        done.append(dict(it, line=r.get("Line")))
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slate", required=True)
@@ -84,7 +100,23 @@ def main():
     ap.add_argument("--results", default="data/results")
     ap.add_argument("--fill", help="JSON file of audited fills ([{match, player, market, actual, source, reason}]) applied only to legs that have no result yet")
     ap.add_argument("--override", help="JSON file of audited overrides ([{match, player, market, actual, source, reason}]) applied to already-settled legs")
+    ap.add_argument("--void", help="JSON file of audited voids ([{match, player, market, source, reason}]): legs never played (forfeit, did not play); Result is set to VOID")
     a = ap.parse_args()
+    if a.void:
+        import os
+        path = f"{a.site}/data/log/{a.slate}.json"
+        log = json.load(open(path))
+        items = json.load(open(a.void))
+        done = void(log["fps"] + log["moba"], items)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(log, f, separators=(",", ":"), ensure_ascii=False)
+            f.write("\n")
+        os.makedirs(f"{a.results}/voids", exist_ok=True)
+        vp = f"{a.results}/voids/{a.slate}.json"
+        prev = json.load(open(vp)) if os.path.exists(vp) else []
+        json.dump(prev + done, open(vp, "w"), indent=1, ensure_ascii=False)
+        print(f"voids applied: {len(done)} of {len(items)} -> {vp}")
+        return
     if a.fill:
         import os
         path = f"{a.site}/data/log/{a.slate}.json"

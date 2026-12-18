@@ -1,0 +1,198 @@
+part|title|match|player|team|market|line|proj_shadow|actual|res|registered|source
+-|CS2|CS2 · ENVY vs EF|Graviti|ENVY|Maps 1-2 HS|17|18.06|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Graviti|ENVY|Maps 1-2 Kills|27.5|27.27|32|O|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · ENVY vs EF|Kursy|ENVY|Maps 1-2 HS|18.5|19.81|14|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Kursy|ENVY|Maps 1-2 Kills|30.5|31.99|21|U|no (shadow)|HLTV map-stats · kill matrix 21
+-|CS2|CS2 · ENVY vs EF|Kvem|EF|Maps 1-2 HS|18.5|19.04|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Kvem|EF|Maps 1-2 Kills|31.5|29.92|29|U|no (shadow)|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · ENVY vs EF|Lucky|ENVY|Maps 1-2 HS|13.5|13.04|7|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Lucky|ENVY|Maps 1-2 Kills|28.5|30.31|18|U|no (shadow)|HLTV map-stats · kill matrix 18
+-|CS2|CS2 · ENVY vs EF|Maka|ENVY|Maps 1-2 HS|11.5|12.42|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Maka|ENVY|Maps 1-2 Kills|29.5|30.44|27|U|no (shadow)|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · ENVY vs EF|MisteM|EF|Maps 1-2 HS|14|14.91|14|P|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|MisteM|EF|Maps 1-2 Kills|25.5|25.32|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · ENVY vs EF|Misutaaa|ENVY|Maps 1-2 HS|16.5|16.08|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Misutaaa|ENVY|Maps 1-2 Kills|28.5|28.14|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · ENVY vs EF|Soulfly|EF|Maps 1-2 HS|15|14.95|19|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|Soulfly|EF|Maps 1-2 Kills|28.5|28.32|39|O|no (shadow)|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · ENVY vs EF|jottAAA|EF|Maps 1-2 HS|19|19.39|14|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|jottAAA|EF|Maps 1-2 Kills|32.5|33.01|25|U|no (shadow)|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · ENVY vs EF|regali|EF|Maps 1-2 HS|10|10.53|6|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ENVY vs EF|regali|EF|Maps 1-2 Kills|30.5|32.16|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · FNC vs MGC|AW|MGC|Maps 1-2 HS|16.5|17.53|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|AW|MGC|Maps 1-2 Kills|27.5|28.84|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · FNC vs MGC|Jambo|FNC|Maps 1-2 HS|11.5|12.47|8|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|Jambo|FNC|Maps 1-2 Kills|31.5|32.60|26|U|no (shadow)|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · FNC vs MGC|MaSvAl|MGC|Maps 1-2 HS|14|15.27|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|MaSvAl|MGC|Maps 1-2 Kills|25.5|27.30|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · FNC vs MGC|cairne|FNC|Maps 1-2 HS|17|16.51|15|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|cairne|FNC|Maps 1-2 Kills|32.5|30.81|30|U|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · FNC vs MGC|fear|FNC|Maps 1-2 Kills|23.5|20.21|12|U|no (shadow)|HLTV map-stats · kill matrix 12
+-|CS2|CS2 · FNC vs MGC|jackasmo|FNC|Maps 1-2 HS|17|16.53|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|jackasmo|FNC|Maps 1-2 Kills|30.5|28.70|29|U|no (shadow)|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · FNC vs MGC|lattykk|MGC|Maps 1-2 HS|11|10.95|13|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|lattykk|MGC|Maps 1-2 Kills|29.5|31.36|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · FNC vs MGC|mazay|FNC|Maps 1-2 HS|16.5|17.33|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|mazay|FNC|Maps 1-2 Kills|29.5|30.25|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · FNC vs MGC|sFade8|MGC|Maps 1-2 HS|16.5|18.05|17|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|sFade8|MGC|Maps 1-2 Kills|28.5|30.61|32|O|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · FNC vs MGC|tENZY|MGC|Maps 1-2 HS|19|19.87|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · FNC vs MGC|tENZY|MGC|Maps 1-2 Kills|31.5|32.84|31|U|no (shadow)|HLTV map-stats · kill matrix 31
+-|CS2|CS2 · HERO vs BBL|Brollan|HERO|Maps 1-2 HS|16.5|17.36|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|Brollan|HERO|Maps 1-2 Kills|30.5|30.48|17|U|no (shadow)|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · HERO vs BBL|Chr1zN|HERO|Maps 1-2 HS|14.5|15.42|11|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|Chr1zN|HERO|Maps 1-2 Kills|26.5|28.78|18|U|no (shadow)|HLTV map-stats · kill matrix 18
+-|CS2|CS2 · HERO vs BBL|IceBerg|BBL|Maps 1-2 HS|14|14.43|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|IceBerg|BBL|Maps 1-2 Kills|25.5|27.28|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · HERO vs BBL|Leakz|BBL|Maps 1-2 HS|16|17.10|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|Leakz|BBL|Maps 1-2 Kills|29.5|31.85|29|U|no (shadow)|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · HERO vs BBL|Martinez|HERO|Maps 1-2 HS|10.5|11.51|17|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|Martinez|HERO|Maps 1-2 Kills|29.5|30.53|36|O|no (shadow)|HLTV map-stats · kill matrix 36
+-|CS2|CS2 · HERO vs BBL|MistR|BBL|Maps 1-2 HS|13.5|13.99|14|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|MistR|BBL|Maps 1-2 Kills|25.5|26.90|28|O|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · HERO vs BBL|NickyB|BBL|Maps 1-2 HS|15.5|15.09|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|NickyB|BBL|Maps 1-2 Kills|30.5|30.82|17|U|no (shadow)|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · HERO vs BBL|nilo|HERO|Maps 1-2 HS|17.5|18.34|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|nilo|HERO|Maps 1-2 Kills|31|31.37|30|U|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · HERO vs BBL|salazar|BBL|Maps 1-2 HS|10.5|10.65|7|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|salazar|BBL|Maps 1-2 Kills|27.5|26.57|25|U|no (shadow)|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · HERO vs BBL|susp|HERO|Maps 1-2 HS|15.5|16.66|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HERO vs BBL|susp|HERO|Maps 1-2 Kills|28|28.84|21|U|no (shadow)|HLTV map-stats · kill matrix 21
+-|CS2|CS2 · HOTU vs PURE|Dwushka|HOTU|Maps 1-2 HS|18|17.86|21|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs PURE|Dwushka|HOTU|Maps 1-2 Kills|30.5|31.49|37|O|no (shadow)|HLTV map-stats · kill matrix 37
+-|CS2|CS2 · HOTU vs PURE|frontales|HOTU|Maps 1-2 HS|9.5|10.27|10|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs PURE|frontales|HOTU|Maps 1-2 Kills|29.5|29.08|30|O|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · HOTU vs PURE|kade0|HOTU|Maps 1-2 HS|13.5|11.85|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs PURE|kade0|HOTU|Maps 1-2 Kills|25.5|23.08|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · HOTU vs PURE|mizu|HOTU|Maps 1-2 HS|16|15.44|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs PURE|mizu|HOTU|Maps 1-2 Kills|30.5|28.23|34|O|no (shadow)|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · HOTU vs PURE|n0rb3r7|HOTU|Maps 1-2 HS|16|16.26|27|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · HOTU vs PURE|n0rb3r7|HOTU|Maps 1-2 Kills|29.5|30.85|40|O|no (shadow)|HLTV map-stats · kill matrix 40
+-|CS2|CS2 · ILLYR vs 9INE|Beccie|9INE|Maps 1-2 HS|15.5|12.91|16|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|Beccie|9INE|Maps 1-2 Kills|28.5|23.04|28|U|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · ILLYR vs 9INE|Bielany|9INE|Maps 1-2 HS|15.5|13.36|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|Bielany|9INE|Maps 1-2 Kills|28.5|25.26|27|U|no (shadow)|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · ILLYR vs 9INE|BledarD|ILLYR|Maps 1-2 HS|10.5|9.68|7|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|BledarD|ILLYR|Maps 1-2 Kills|27.5|26.37|28|O|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · ILLYR vs 9INE|Flayy|9INE|Maps 1-2 HS|11|9.70|22|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|Flayy|9INE|Maps 1-2 Kills|33.5|32.61|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · ILLYR vs 9INE|Lewis|ILLYR|Maps 1-2 HS|15.5|16.08|18|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|Lewis|ILLYR|Maps 1-2 Kills|27.5|28.84|25|U|no (shadow)|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · ILLYR vs 9INE|Zyphon|9INE|Maps 1-2 HS|17|16.04|17|P|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|Zyphon|9INE|Maps 1-2 Kills|30|27.94|28|U|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · ILLYR vs 9INE|ammar|ILLYR|Maps 1-2 HS|16|18.51|15|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|ammar|ILLYR|Maps 1-2 Kills|26.5|28.24|16|U|no (shadow)|HLTV map-stats · kill matrix 16
+-|CS2|CS2 · ILLYR vs 9INE|cerber|ILLYR|Maps 1-2 HS|15.5|15.08|9|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|cerber|ILLYR|Maps 1-2 Kills|27.5|26.23|12|U|no (shadow)|HLTV map-stats · kill matrix 12
+-|CS2|CS2 · ILLYR vs 9INE|raalz|9INE|Maps 1-2 HS|18|17.86|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|raalz|9INE|Maps 1-2 Kills|28.5|28.73|27|U|no (shadow)|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · ILLYR vs 9INE|rosoneriii|ILLYR|Maps 1-2 HS|11.5|10.45|12|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · ILLYR vs 9INE|rosoneriii|ILLYR|Maps 1-2 Kills|23.5|22.91|17|U|no (shadow)|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · LG vs HT|AZUWU|LG|Maps 1-2 HS|15|14.01|14|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|AZUWU|LG|Maps 1-2 Kills|27|26.73|29|O|no (shadow)|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · LG vs HT|Cjoffo|HT|Maps 1-2 HS|15.5|17.56|19|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|Cjoffo|HT|Maps 1-2 Kills|24.5|26.37|34|O|no (shadow)|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · LG vs HT|Dragon|HT|Maps 1-2 HS|14|15.99|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|Dragon|HT|Maps 1-2 Kills|28.5|33.67|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · LG vs HT|Kind0|HT|Maps 1-2 HS|12.5|11.78|11|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|Kind0|HT|Maps 1-2 Kills|24.5|24.87|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · LG vs HT|Rainwaker|LG|Maps 1-2 HS|12|10.49|14|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|Rainwaker|LG|Maps 1-2 Kills|28.5|26.40|34|O|no (shadow)|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · LG vs HT|VLDN|HT|Maps 1-2 HS|14.5|14.38|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|VLDN|HT|Maps 1-2 Kills|26.5|26.44|27|O|no (shadow)|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · LG vs HT|afro|LG|Maps 1-2 HS|10|9.59|11|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|afro|LG|Maps 1-2 Kills|31|29.20|28|U|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · LG vs HT|brutmonster|HT|Maps 1-2 HS|8.5|9.46|8|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|brutmonster|HT|Maps 1-2 Kills|26|27.31|28|O|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · LG vs HT|lux|LG|Maps 1-2 HS|12.5|13.27|18|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LG vs HT|lux|LG|Maps 1-2 Kills|26.5|28.11|28|O|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · M80 vs ZOTIX|lake|M80|Maps 1-2 HS|14|12.49||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · M80 vs ZOTIX|lake|M80|Maps 1-2 Kills|29.5|26.21||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · M80 vs ZOTIX|s1n|M80|Maps 1-2 HS|14.5|14.44||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · M80 vs ZOTIX|s1n|M80|Maps 1-2 Kills|24.5|23.98||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · M80 vs ZOTIX|slaxz-|M80|Maps 1-2 HS|9.5|8.73||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · M80 vs ZOTIX|slaxz-|M80|Maps 1-2 Kills|29.5|26.53||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · NEXVOID vs TYLOO|JamYoung|TYLOO|Maps 1-2 HS|19.5|19.26|34|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|JamYoung|TYLOO|Maps 1-2 Kills|31.5|29.65|48|O|no (shadow)|HLTV map-stats · kill matrix 48
+-|CS2|CS2 · NEXVOID vs TYLOO|Jee|TYLOO|Maps 1-2 Kills|29.5|28.27|30|O|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · NEXVOID vs TYLOO|L1haNg|TYLOO|Maps 1-2 HS|17.5|18.54|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|L1haNg|TYLOO|Maps 1-2 Kills|31|33.16|32|O|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · NEXVOID vs TYLOO|Mercury|TYLOO|Maps 1-2 HS|16.5|16.52|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|Mercury|TYLOO|Maps 1-2 Kills|27|24.55|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · NEXVOID vs TYLOO|MiQ|NEXVOID|Maps 1-2 HS|12.5|14.78|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|MiQ|NEXVOID|Maps 1-2 Kills|28|29.76|30|O|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · NEXVOID vs TYLOO|erkaSt|NEXVOID|Maps 1-2 HS|14|15.18|4|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|erkaSt|NEXVOID|Maps 1-2 Kills|26.5|30.28|19|U|no (shadow)|HLTV map-stats · kill matrix 19
+-|CS2|CS2 · NEXVOID vs TYLOO|xerolte|NEXVOID|Maps 1-2 HS|16|18.85|15|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|xerolte|NEXVOID|Maps 1-2 Kills|28.5|31.04|33|O|no (shadow)|HLTV map-stats · kill matrix 33
+-|CS2|CS2 · NEXVOID vs TYLOO|zero|TYLOO|Maps 1-2 HS|16.5|15.49|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|zero|TYLOO|Maps 1-2 Kills|27.5|26.04|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · NEXVOID vs TYLOO|zesta|NEXVOID|Maps 1-2 HS|18|21.30|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEXVOID vs TYLOO|zesta|NEXVOID|Maps 1-2 Kills|28|32.42|26|U|no (shadow)|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · PHA vs DNT|KEi|PHA|Maps 1-2 HS|16|15.30|18|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · PHA vs DNT|KEi|PHA|Maps 1-2 Kills|30.5|28.27|36|O|no (shadow)|HLTV map-stats · kill matrix 36
+-|CS2|CS2 · PHA vs DNT|Kunai|PHA|Maps 1-2 HS|20.5|20.47|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · PHA vs DNT|Kunai|PHA|Maps 1-2 Kills|32.5|31.79|32|U|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · PHA vs DNT|Kylar|PHA|Maps 1-2 HS|16.5|15.93|19|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · PHA vs DNT|Kylar|PHA|Maps 1-2 Kills|27.5|26.52|30|O|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · PHA vs DNT|TMB|PHA|Maps 1-2 HS|15|15.50|10|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · PHA vs DNT|TMB|PHA|Maps 1-2 Kills|26.5|26.33|28|O|no (shadow)|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · PHA vs DNT|nicoodoz|PHA|Maps 1-2 HS|15.5|16.35|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · PHA vs DNT|nicoodoz|PHA|Maps 1-2 Kills|33.5|33.87|32|U|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · SAW vs ABT|Jayy2s|SAW|Maps 1-2 HS|18|16.98|16|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SAW vs ABT|Jayy2s|SAW|Maps 1-2 Kills|28.5|26.20|23|U|no (shadow)|HLTV map-stats · kill matrix 23
+-|CS2|CS2 · SAW vs ABT|MUTiRiS|SAW|Maps 1-2 HS|12.5|13.11|16|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SAW vs ABT|MUTiRiS|SAW|Maps 1-2 Kills|25.5|23.61|26|O|no (shadow)|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · SAW vs ABT|ewjerkz|SAW|Maps 1-2 HS|15|14.25|11|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SAW vs ABT|ewjerkz|SAW|Maps 1-2 Kills|29.5|27.22|19|U|no (shadow)|HLTV map-stats · kill matrix 19
+-|CS2|CS2 · SAW vs ABT|krazy|SAW|Maps 1-2 HS|16.5|16.04|19|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SAW vs ABT|krazy|SAW|Maps 1-2 Kills|30.5|27.64|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · SAW vs ABT|story|SAW|Maps 1-2 HS|11|10.59|8|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SAW vs ABT|story|SAW|Maps 1-2 Kills|31.5|29.75|29|U|no (shadow)|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · SKR vs IC.A|Flierax|IC.A|Maps 1-2 Kills|30.5|31.26|37|O|no (shadow)|HLTV map-stats · kill matrix 37
+-|CS2|CS2 · SKR vs IC.A|L1seYoung|IC.A|Maps 1-2 HS|19.5|18.77|28|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SKR vs IC.A|L1seYoung|IC.A|Maps 1-2 Kills|33.5|33.01|39|O|no (shadow)|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · SKR vs IC.A|NaYz|IC.A|Maps 1-2 HS|13|13.68|16|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SKR vs IC.A|NaYz|IC.A|Maps 1-2 Kills|25.5|26.49|30|O|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · SKR vs IC.A|deeN|IC.A|Maps 1-2 HS|16|17.17|20|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SKR vs IC.A|deeN|IC.A|Maps 1-2 Kills|28.5|30.76|37|O|no (shadow)|HLTV map-stats · kill matrix 37
+-|CS2|CS2 · SKR vs IC.A|tamefear|IC.A|Maps 1-2 HS|17|16.55|29|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · SKR vs IC.A|tamefear|IC.A|Maps 1-2 Kills|28.5|27.60|45|O|no (shadow)|HLTV map-stats · kill matrix 45
+-|CS2|CS2 · STA vs BAL|Altekz|STA|Maps 1-2 HS|15.5|15.60|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · STA vs BAL|Altekz|STA|Maps 1-2 Kills|31.5|30.35|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · STA vs BAL|Queenix|STA|Maps 1-2 HS|15|15.03|18|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · STA vs BAL|Queenix|STA|Maps 1-2 Kills|27.5|28.36|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · STA vs BAL|Zanto|STA|Maps 1-2 HS|15.5|15.23|11|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · STA vs BAL|Zanto|STA|Maps 1-2 Kills|27.5|27.26|17|U|no (shadow)|HLTV map-stats · kill matrix 17
+-|CS2|CS2 · STA vs BAL|kwezz|STA|Maps 1-2 HS|16|15.89|22|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · STA vs BAL|kwezz|STA|Maps 1-2 Kills|31.5|30.77|41|O|no (shadow)|HLTV map-stats · kill matrix 41
+-|CS2|CS2 · STA vs BAL|sL1m3|STA|Maps 1-2 HS|10.5|9.99|8|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · STA vs BAL|sL1m3|STA|Maps 1-2 Kills|30.5|29.86|30|U|no (shadow)|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · WBT vs ICE|3ippoch|ICE|Maps 1-2 HS|14|15.63|11|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|3ippoch|ICE|Maps 1-2 Kills|25.5|27.52|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · WBT vs ICE|Dawy|ICE|Maps 1-2 HS|17.5|18.20|14|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|Dawy|ICE|Maps 1-2 Kills|31.5|31.71|23|U|no (shadow)|HLTV map-stats · kill matrix 23
+-|CS2|CS2 · WBT vs ICE|DemQQ|WBT|Maps 1-2 HS|16.5|16.90|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|DemQQ|WBT|Maps 1-2 Kills|28.5|28.90|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · WBT vs ICE|Psycho|WBT|Maps 1-2 HS|12.5|12.86|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|Psycho|WBT|Maps 1-2 Kills|23.5|23.59|15|U|no (shadow)|HLTV map-stats · kill matrix 15
+-|CS2|CS2 · WBT vs ICE|Smash|WBT|Maps 1-2 HS|13.5|14.56|6|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|Smash|WBT|Maps 1-2 Kills|28.5|29.88|8|U|no (shadow)|HLTV map-stats · kill matrix 8
+-|CS2|CS2 · WBT vs ICE|cptkurtka023|ICE|Maps 1-2 HS|18|17.26|23|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|cptkurtka023|ICE|Maps 1-2 Kills|29.5|27.08|39|O|no (shadow)|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · WBT vs ICE|headtr1ck|ICE|Maps 1-2 HS|9.5|9.85|11|O|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|headtr1ck|ICE|Maps 1-2 Kills|29.5|29.49|26|U|no (shadow)|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · WBT vs ICE|s4ltovsk1yy|WBT|Maps 1-2 HS|10|12.82|9|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|s4ltovsk1yy|WBT|Maps 1-2 Kills|28.5|31.96|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · WBT vs ICE|tyr1k-|WBT|Maps 1-2 HS|15|16.93|12|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|tyr1k-|WBT|Maps 1-2 Kills|28.5|31.01|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · WBT vs ICE|zeRRoFIX|ICE|Maps 1-2 HS|17.5|17.66|13|U|no (shadow)|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WBT vs ICE|zeRRoFIX|ICE|Maps 1-2 Kills|29.5|29.56|27|U|no (shadow)|HLTV map-stats · kill matrix 27
+-|VAL|VAL · YFP vs ELE|Jerrwin|YFP|Maps 1-2 Kills|36.5|34.89|31|U|no (shadow)|vlr.gg maps 17+14 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|flyuh|YFP|Maps 1-2 Kills|26.5|27.27||VOID|no (shadow)|vlr.gg · not in map roster
+-|VAL|VAL · YFP vs ELE|kon4n|ELE|Maps 1-2 Kills|27.5|28.30|41|O|no (shadow)|vlr.gg maps 22+19 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|maestr0|ELE|Maps 1-2 Kills|35|35.67|26|U|no (shadow)|vlr.gg maps 19+7 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|moose|YFP|Maps 1-2 Kills|28.5|29.35|36|O|no (shadow)|vlr.gg maps 20+16 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|notexxd|YFP|Maps 1-2 Kills|33.5|29.32|35|O|no (shadow)|vlr.gg maps 24+11 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|toozy|YFP|Maps 1-2 Kills|27.5|28.73|33|O|no (shadow)|vlr.gg maps 13+20 (t+ct and all-tab identities)
+-|VAL|VAL · YFP vs ELE|zap|ELE|Maps 1-2 Kills|22.5|27.12|26|O|no (shadow)|vlr.gg maps 18+8 (t+ct and all-tab identities)

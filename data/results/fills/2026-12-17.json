@@ -1,0 +1,380 @@
+[
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Brollan",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Brollan",
+  "market": "Maps 1-2 Kills",
+  "actual": 17,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Chr1zN",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Chr1zN",
+  "market": "Maps 1-2 Kills",
+  "actual": 18,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "IceBerg",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 14
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "IceBerg",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Leakz",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 16
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Leakz",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Martinez",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "Martinez",
+  "market": "Maps 1-2 Kills",
+  "actual": 36,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "MistR",
+  "market": "Maps 1-2 HS",
+  "actual": 14,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "MistR",
+  "market": "Maps 1-2 Kills",
+  "actual": 28,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "NickyB",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "NickyB",
+  "market": "Maps 1-2 Kills",
+  "actual": 17,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "nilo",
+  "market": "Maps 1-2 HS",
+  "actual": 20,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "nilo",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 31
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "salazar",
+  "market": "Maps 1-2 HS",
+  "actual": 7,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "salazar",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "susp",
+  "market": "Maps 1-2 HS",
+  "actual": 10,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · HERO vs BBL",
+  "player": "susp",
+  "market": "Maps 1-2 Kills",
+  "actual": 21,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28
+ },
+ {
+  "match": "CS2 · ILLYR vs 9INE",
+  "player": "Bielany",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · ILLYR vs 9INE",
+  "player": "Bielany",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "3ippoch",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 14
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "3ippoch",
+  "market": "Maps 1-2 Kills",
+  "actual": 24,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Dawy",
+  "market": "Maps 1-2 HS",
+  "actual": 14,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Dawy",
+  "market": "Maps 1-2 Kills",
+  "actual": 23,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 31.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "DemQQ",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "DemQQ",
+  "market": "Maps 1-2 Kills",
+  "actual": 22,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Psycho",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 12.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Psycho",
+  "market": "Maps 1-2 Kills",
+  "actual": 15,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 23.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Smash",
+  "market": "Maps 1-2 HS",
+  "actual": 6,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "Smash",
+  "market": "Maps 1-2 Kills",
+  "actual": 8,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "cptkurtka023",
+  "market": "Maps 1-2 HS",
+  "actual": 23,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 18
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "cptkurtka023",
+  "market": "Maps 1-2 Kills",
+  "actual": 39,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "headtr1ck",
+  "market": "Maps 1-2 HS",
+  "actual": 11,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 9.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "headtr1ck",
+  "market": "Maps 1-2 Kills",
+  "actual": 26,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "s4ltovsk1yy",
+  "market": "Maps 1-2 HS",
+  "actual": 9,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 10
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "s4ltovsk1yy",
+  "market": "Maps 1-2 Kills",
+  "actual": 20,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "tyr1k-",
+  "market": "Maps 1-2 HS",
+  "actual": 12,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 15
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "tyr1k-",
+  "market": "Maps 1-2 Kills",
+  "actual": 22,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "zeRRoFIX",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · WBT vs ICE",
+  "player": "zeRRoFIX",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV map-stats / vlr.gg (builder settled psv)",
+  "reason": "own pull could not settle (match not finished at pull / source); builder value",
+  "line": 29.5
+ }
+]
