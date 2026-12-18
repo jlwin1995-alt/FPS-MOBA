@@ -1,0 +1,52 @@
+[
+ {
+  "match": "CS2 \u00b7 CW vs TYLOO",
+  "player": "sk0R",
+  "market": "Map 1 HS",
+  "actual": 3.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder settles 3.0 (ours 4 via bo3.gg)",
+  "was": 4,
+  "line": 7.5
+ },
+ {
+  "match": "CS2 \u00b7 CW vs TYLOO",
+  "player": "sk0R",
+  "market": "Map 1 Kills",
+  "actual": 5.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 5",
+  "reason": "builder settles 5.0 (ours 6 via bo3.gg)",
+  "was": 6,
+  "line": 14.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs LG",
+  "player": "Dwushka",
+  "market": "Maps 1-2 Kills",
+  "actual": 39.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 39",
+  "reason": "builder settles 39.0 (ours 38 via bo3.gg)",
+  "was": 38,
+  "line": 30
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs LG",
+  "player": "kade0",
+  "market": "Maps 1-2 HS",
+  "actual": 12.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder settles 12.0 (ours 11 via bo3.gg)",
+  "was": 11,
+  "line": 13.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs LG",
+  "player": "kade0",
+  "market": "Maps 1-2 Kills",
+  "actual": 25.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 25",
+  "reason": "builder settles 25.0 (ours 24 via bo3.gg)",
+  "was": 24,
+  "line": 25.5
+ }
+]

@@ -1,7 +1,7 @@
 {
  "spec": "1.2",
  "breakeven": 0.5425,
- "pending": 2,
+ "pending": 3,
  "slates": [
   {
    "slate": "2026-12-04",
@@ -495,86 +495,128 @@
     93,
     188
    ]
+  },
+  {
+   "slate": "2026-12-18",
+   "counted": true,
+   "frozen_utc": "2026-12-18T02:49:34+00:00",
+   "picks": [
+    5,
+    6
+   ],
+   "lean6": [
+    4,
+    6
+   ],
+   "h18": [
+    6,
+    11
+   ],
+   "slip6": [
+    5,
+    6,
+    2
+   ],
+   "slip5": [
+    4,
+    5,
+    2
+   ],
+   "v2": true,
+   "slip_1pm": [
+    4,
+    5,
+    2
+   ],
+   "slip_conf": [
+    3,
+    4,
+    null
+   ],
+   "all_legs": [
+    69,
+    122
+   ]
   }
  ],
  "total": {
   "picks": {
-   "hits": 38,
-   "n": 61,
-   "rate": 0.623,
+   "hits": 43,
+   "n": 67,
+   "rate": 0.642,
    "ci95": [
-    0.497,
-    0.734
+    0.522,
+    0.746
    ]
   },
   "lean6": {
-   "hits": 42,
-   "n": 62,
-   "rate": 0.677,
+   "hits": 46,
+   "n": 68,
+   "rate": 0.676,
    "ci95": [
-    0.554,
-    0.78
+    0.558,
+    0.776
    ]
   },
   "h18": {
-   "hits": 59,
-   "n": 96,
-   "rate": 0.615,
+   "hits": 65,
+   "n": 107,
+   "rate": 0.607,
    "ci95": [
-    0.515,
-    0.706
+    0.513,
+    0.695
    ]
   },
   "all_legs": {
-   "hits": 859,
-   "n": 1717,
-   "rate": 0.5,
+   "hits": 928,
+   "n": 1839,
+   "rate": 0.505,
    "ci95": [
-    0.477,
-    0.524
+    0.482,
+    0.527
    ]
   }
  },
  "v2_five_pick": {
   "from_slate": "2026-12-07",
-  "hits": 24,
-  "n": 40,
-  "rate": 0.6,
+  "hits": 28,
+  "n": 45,
+  "rate": 0.622,
   "ci95": [
-   0.446,
-   0.737
+   0.476,
+   0.749
   ],
-  "slips": 7,
-  "mean_payout": 0.686
+  "slips": 8,
+  "mean_payout": 0.85
  },
  "variant_1pm": {
   "from_slate": "2026-12-09",
-  "hits": 16,
-  "n": 32,
-  "rate": 0.5,
+  "hits": 20,
+  "n": 37,
+  "rate": 0.541,
   "ci95": [
-   0.336,
-   0.664
+   0.384,
+   0.69
   ],
-  "slips": 6,
+  "slips": 7,
   "short_nights": 0,
-  "mean_payout": 0.467
+  "mean_payout": 0.686
  },
  "variant_conf": {
   "from_slate": "2026-12-16",
-  "hits": 7,
-  "n": 10,
-  "rate": 0.7,
+  "hits": 10,
+  "n": 14,
+  "rate": 0.714,
   "ci95": [
-   0.397,
-   0.892
+   0.454,
+   0.883
   ],
   "slips": 2,
   "short_nights": 0,
   "mean_payout": 1.2
  },
  "six_pick_slips": {
-  "slips": 10,
-  "mean_payout": 1.36
+  "slips": 11,
+  "mean_payout": 1.418
  }
 }

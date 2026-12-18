@@ -1,0 +1,200 @@
+[
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "AW",
+  "market": "Maps 1-3 HS",
+  "actual": 23.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "AW",
+  "market": "Maps 1-3 Kills",
+  "actual": 40.0,
+  "source": "builder HLTV map-stats · kill matrix 40",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 41.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "Jambo",
+  "market": "Maps 1-3 HS",
+  "actual": 13.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 17.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "Jambo",
+  "market": "Maps 1-3 Kills",
+  "actual": 42.0,
+  "source": "builder HLTV map-stats · kill matrix 42",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 47.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "MaSvAl",
+  "market": "Maps 1-3 HS",
+  "actual": 9.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 21.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "MaSvAl",
+  "market": "Maps 1-3 Kills",
+  "actual": 29.0,
+  "source": "builder HLTV map-stats · kill matrix 29",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 38.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "cairne",
+  "market": "Maps 1-3 HS",
+  "actual": 22.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "cairne",
+  "market": "Maps 1-3 Kills",
+  "actual": 40.0,
+  "source": "builder HLTV map-stats · kill matrix 40",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 48.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "fear",
+  "market": "Maps 1-3 HS",
+  "actual": 16.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "fear",
+  "market": "Maps 1-3 Kills",
+  "actual": 37.0,
+  "source": "builder HLTV map-stats · kill matrix 37",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 34.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "jackasmo",
+  "market": "Maps 1-3 HS",
+  "actual": 35.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "jackasmo",
+  "market": "Maps 1-3 Kills",
+  "actual": 53.0,
+  "source": "builder HLTV map-stats · kill matrix 53",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 43.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "lattykk",
+  "market": "Maps 1-3 HS",
+  "actual": 10.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 17
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "lattykk",
+  "market": "Maps 1-3 Kills",
+  "actual": 27.0,
+  "source": "builder HLTV map-stats · kill matrix 27",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 43.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "mazay",
+  "market": "Maps 1-3 HS",
+  "actual": 26.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "mazay",
+  "market": "Maps 1-3 Kills",
+  "actual": 47.0,
+  "source": "builder HLTV map-stats · kill matrix 47",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 44.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "sFade8",
+  "market": "Maps 1-3 HS",
+  "actual": 21.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 25.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "sFade8",
+  "market": "Maps 1-3 Kills",
+  "actual": 35.0,
+  "source": "builder HLTV map-stats · kill matrix 35",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 44.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "tENZY",
+  "market": "Maps 1-3 HS",
+  "actual": 34.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · MGC vs FNC",
+  "player": "tENZY",
+  "market": "Maps 1-3 Kills",
+  "actual": 53.0,
+  "source": "builder HLTV map-stats · kill matrix 53",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 46.5
+ },
+ {
+  "match": "DOTA · CH vs HULIGANI",
+  "player": "Ainkrad",
+  "market": "Maps 1-2 Kills",
+  "actual": 21.0,
+  "source": "builder OpenDota games 9152582040,9152745101 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · CH vs HULIGANI",
+  "player": "TA2000",
+  "market": "Maps 1-2 Kills",
+  "actual": 12.0,
+  "source": "builder OpenDota games 9152582040,9152745101 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1",
+  "line": 15
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "match": "VAL · FUT vs Aurora Gaming",
+  "player": "Rarga",
+  "market": "Maps 1-2 Kills",
+  "source": "vlr.gg · not in map roster",
+  "reason": "builder: did not play",
+  "line": 30.5
+ },
+ {
+  "match": "DOTA · CH vs HULIGANI",
+  "player": "queezy",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota games 9152582040,9152745101",
+  "reason": "builder: did not play",
+  "line": 7.5
+ }
+]
