@@ -37,6 +37,7 @@ HS_AFTER = "2026-10-30"             # H15 (the model's side on headshot legs) wa
 HSOVER_AFTER = "2026-11-13"         # H16 (headshot overs where the last-10 hit rate is 0.8+ and the model leans over) was declared 2026-11-14 after a combination sweep over the forward slates of 2026-10-18..11-13, so only slates after 2026-11-13 test it
 LEAN25_AFTER = "2026-11-14"         # H17 (strong-lean overs with last-10 0.8+) was declared 2026-11-15 after reading the settled legs of 2026-10-16..11-14, so only slates after 2026-11-14 test it
 TOP12_AFTER = "2026-11-17"          # H18 (the daily top-12 shortlist) was declared 2026-11-18 after a look at the settled legs and rule records of 2026-10-16..11-17, so only slates after 2026-11-17 test it
+VAL20_AFTER = "2026-12-17"          # H19 (Valorant legs where the model leans >= 20 points) was declared 2026-12-18 after reading the 351 settled VAL legs of 2026-10-16..12-17, so only slates after 2026-12-17 test it
 SIDE_AFTER = "2026-10-17"          # H7 was written after this slate: only later slates can test it
 
 
@@ -85,6 +86,14 @@ def moba_lean20(po, **_):
     """Play rule 'moba_lean20' (H14, declared 2026-10-28; MOBA legs): the model's P(over) is 20 points or more away from 50%; the model's own side is scored. Read off the settled legs of 2026-10-16..26 (28 of 35)."""
     return po is not None and abs(po - 0.5) >= 0.20 - 1e-9
 
+
+def val_lean20(po, title=None, **_):
+    """Play rule 'val_lean20' (H19, declared 2026-12-18; Valorant legs only): the model's P(over) is 20 points or more away from 50%; the model's own side is scored. Read off the settled VAL legs of 2026-10-16..12-17
+    (54 of 85, 63.5%, interval 52.9-73.0%): one cut of five lean buckets on a small, match-clustered sample, so a test and not a finding. It is a rule of its own family (plays file section `val_rules`) and feeds no other rule."""
+    return title == "VAL" and po is not None and abs(po - 0.5) >= 0.20 - 1e-9
+
+
+VAL_RULES = {"val_lean20": dict(name="Valorant: model leans >= 20 pts, model's side", test=val_lean20, after=VAL20_AFTER)}
 
 MOBA_RULES = {"moba_lean20": dict(name="MOBA: model leans >= 20 pts, model's side", test=moba_lean20, after=MOBA20_AFTER)}
 
@@ -197,6 +206,7 @@ HYPOTHESES = [
     dict(id="H14", name="MOBA model-lean 20+ legs clear breakeven", metric="hit rate of the model's side on Dota and LoL legs where P(over) is 20 or more points from 50% - flex breakeven", claim=">0", null=0, after=MOBA20_AFTER),
     dict(id="H15", name="The model's side on headshot legs clears breakeven", metric="hit rate of the base model's side on every headshot leg - flex breakeven", claim=">0", null=0, after=HS_AFTER),
     dict(id="H16", name="Headshot overs with last-10 0.8+ and a model over lean clear breakeven", metric="hit rate of 'over' on headshot legs where P(over) >= 50% and the PrizePicks last-10 hit rate is 0.8 or more - flex breakeven", claim=">0", null=0, after=HSOVER_AFTER),
+    dict(id="H19", name="Valorant model-lean 20+ legs clear breakeven", metric="hit rate of the model's side on Valorant legs where P(over) is 20 or more points from 50% - flex breakeven", claim=">0", null=0, after=VAL20_AFTER),
     dict(id="H17", name="Strong-lean overs with last-10 0.8+ clear breakeven", metric="hit rate of 'over' on legs where P(over) >= 75%, the round-differential model also calls over and the PrizePicks last-10 hit rate is 0.8 or more - flex breakeven", claim=">0", null=0, after=LEAN25_AFTER),
     dict(id="H18", name="The daily top-12 shortlist clears breakeven", metric="hit rate of the shortlist's side (the side all rules on the leg agree on) over the 12 legs a fixed score picks each slate - flex breakeven", claim=">0", null=0, after=TOP12_AFTER),
 ]
@@ -533,6 +543,10 @@ def summarise(rows, mrows, moba=None):
                 hyp["H16"] = (er, len(h), MIN_LEGS // 4)
             if rid == "lean25_l10_over":
                 hyp["H17"] = (er, len(h), MIN_LEGS // 4)
+    vr = val_rules(rows)
+    if "val_lean20" in vr:
+        hyp["H19"] = (vr["val_lean20"]["est"], vr["val_lean20"]["n"], MIN_LEGS // 4)
+        out["val_rules"] = {k: {a: b for a, b in v.items() if a != "est"} for k, v in vr.items()}
     mr = moba_rules(moba) if moba else {}
     if "moba_lean20" in mr:
         hyp["H14"] = (mr["moba_lean20"]["est"], mr["moba_lean20"]["n"], MIN_LEGS // 4)
@@ -570,6 +584,22 @@ def moba_rules(rows):
     return out
 
 
+def val_rules(rows):
+    """-> {rule id: stats + 'est'}: the model's side on settled Valorant legs a VAL rule selects (pushes dropped), clustered by match."""
+    out, be = {}, max(BREAKEVEN.values())
+    for rid, rule in VAL_RULES.items():
+        sel = [r for r in rows if r["act"] != r["line"] and r.get("po") is not None and rule["test"](r["po"], title=r["title"])]
+        if not sel:
+            continue
+        h = [1.0 if (r["po"] >= 0.5) == (r["act"] > r["line"]) else 0.0 for r in sel]
+        c = [r["cluster"] for r in sel]
+        er = est(lambda ix, h=h: sum(h[i] for i in ix) / len(ix) - be, c, len(h))
+        rt = sum(h) / len(h)
+        out[rid] = dict(name=rule["name"], n=len(h), hits=int(sum(h)), rate=round(rt, 4), wilson=wilson(int(sum(h)), len(h)), clustered_ci=None if er["ci"] is None else [round(er["ci"][0] + be, 4), round(er["ci"][1] + be, 4)],
+                        headroom=round(rt - be, 4), legs_to_confirm=None if rt <= be else int((1.96 * 0.5 / (rt - be)) ** 2) + 1, est=er, matches=len(set(c)))
+    return out
+
+
 def summarise_moba(rows):
     n = len(rows)
     out = dict(n_settled=n)
@@ -582,7 +612,7 @@ def summarise_moba(rows):
 
 
 # ----------------------------------------------------------------------------------------------- rolling breakdown by rule
-RULE_ORDER = [("agree10", "H8"), ("all_under", "H10"), ("under_core", "H11"), ("l10_over", "H12"), ("agree20", "H13"), ("hs_side", "H15"), ("l10_hs_over", "H16"), ("lean25_l10_over", "H17"), ("moba_lean20", "H14")]
+RULE_ORDER = [("agree10", "H8"), ("all_under", "H10"), ("under_core", "H11"), ("l10_over", "H12"), ("agree20", "H13"), ("hs_side", "H15"), ("l10_hs_over", "H16"), ("lean25_l10_over", "H17"), ("moba_lean20", "H14"), ("val_lean20", "H19")]
 CUTS = [("All legs", lambda x: True), ("Over calls", lambda x: x["side"] == "OVER"), ("Under calls", lambda x: x["side"] == "UNDER"), ("Kills", lambda x: x["kind"] == "Kills"), ("Headshots", lambda x: x["kind"] == "HS"),
         ("Kills · over", lambda x: x["kind"] == "Kills" and x["side"] == "OVER"), ("Kills · under", lambda x: x["kind"] == "Kills" and x["side"] == "UNDER"),
         ("Headshots · over", lambda x: x["kind"] == "HS" and x["side"] == "OVER"), ("Headshots · under", lambda x: x["kind"] == "HS" and x["side"] == "UNDER")]
@@ -600,6 +630,13 @@ def rule_legs(stored):
                 if rule["test"](r["po"], r["poa"], line=r["line"], market=r["market"], pf=r["l10"]):
                     side = "UNDER" if rule.get("side") == "under" else "OVER" if rule.get("side") == "over" else ("OVER" if r["po"] >= 0.5 else "UNDER")
                     out[rid].append(dict(slate=s, hit=(side == "OVER") == over, side=side, kind="HS" if "HS" in r["market"] else "Kills"))
+        for r in stored[s]["rows"]:
+            if r["act"] == r["line"] or r["po"] is None:
+                continue
+            for rid, rule in VAL_RULES.items():
+                if rule["test"](r["po"], title=r["title"]):
+                    side = "OVER" if r["po"] >= 0.5 else "UNDER"
+                    out[rid].append(dict(slate=s, hit=(side == "OVER") == (r["act"] > r["line"]), side=side, kind="HS" if "HS" in r["market"] else "Kills"))
         for r in stored[s]["moba"]:
             if r["act"] == r["line"] or r.get("po") is None:
                 continue
@@ -614,8 +651,8 @@ def rule_legs(stored):
 def breakdown(stored):
     """Per rule: the hit rate in total and by call side and prop type, over its forward test slates, the last 10 and last 5 of them, and (descriptive) over every slate."""
     legs = rule_legs(stored)
-    afters = {**{rid: rule["after"] for rid, rule in RULES.items()}, **{rid: rule["after"] for rid, rule in MOBA_RULES.items()}}
-    names = {**{rid: rule["name"] for rid, rule in RULES.items()}, **{rid: rule["name"] for rid, rule in MOBA_RULES.items()}}
+    afters = {**{rid: rule["after"] for rid, rule in RULES.items()}, **{rid: rule["after"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["after"] for rid, rule in VAL_RULES.items()}}
+    names = {**{rid: rule["name"] for rid, rule in RULES.items()}, **{rid: rule["name"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["name"] for rid, rule in VAL_RULES.items()}}
     out = []
     for rid, h in RULE_ORDER:
         after = afters[rid]
@@ -681,6 +718,7 @@ def run(slates, site="site", results_dir="data/results", imports="data/imports",
     fwd13 = [s for s in stored if s > LEAN20_AFTER]
     fwd14 = [s for s in stored if s > MOBA20_AFTER]
     fwd15 = [s for s in stored if s > HS_AFTER]
+    fwd19 = [s for s in stored if s > VAL20_AFTER]
     fwd16 = [s for s in stored if s > HSOVER_AFTER]
     fwd17 = [s for s in stored if s > LEAN25_AFTER]
 
@@ -703,6 +741,8 @@ def run(slates, site="site", results_dir="data/results", imports="data/imports",
                             moba_forward=dict(slates=fwd14, summary=(lambda x: x and dict(rules=(x.get("moba") or {}).get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H14"]))(pooled(fwd14))) if fwd14 else None,
                             hsover_forward=dict(slates=fwd16, summary=(lambda x: x and dict(rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H16"]))(pooled(fwd16))) if fwd16 else None, hsover_after=HSOVER_AFTER,
                             lean25_forward=dict(slates=fwd17, summary=(lambda x: x and dict(rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H17"]))(pooled(fwd17))) if fwd17 else None, lean25_after=LEAN25_AFTER,
+                            val_all=(pooled(sorted(stored)) or {}).get("val_rules"),
+                            val_forward=dict(slates=fwd19, summary=(lambda x: x and dict(rules=x.get("val_rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H19"]))(pooled(fwd19))) if fwd19 else None, val_after=VAL20_AFTER,
                             hs_forward=dict(slates=fwd15, summary=(lambda x: x and dict(rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H15"]))(pooled(fwd15))) if fwd15 else None,
                             forward=dict(slates=fwd, summary=(lambda x: x and dict(side=x.get("side"), rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] in ("H7", "H8")]))(pooled(fwd))) if fwd else None))
     report["breakdown"] = breakdown(stored)

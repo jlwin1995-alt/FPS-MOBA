@@ -2569,5 +2569,54 @@
  },
  "moba_frozen_utc": "2026-12-18T02:45:57+00:00",
  "comparison": "every leg on the board (the base model's side)",
- "late_matches": []
+ "late_matches": [],
+ "val_rules": {
+  "val_lean20": {
+   "name": "Valorant: model leans >= 20 pts, model's side",
+   "n": 5,
+   "legs": [
+    {
+     "match": "VAL \u00b7 CGN vs TL",
+     "player": "shinnok",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "OVER",
+     "p_over": 0.7676
+    },
+    {
+     "match": "VAL \u00b7 CGN vs TL",
+     "player": "Samed",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "OVER",
+     "p_over": 0.7586
+    },
+    {
+     "match": "VAL \u00b7 CGN vs TL",
+     "player": "Wolfen",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "OVER",
+     "p_over": 0.7476
+    },
+    {
+     "match": "VAL \u00b7 FUT vs Aurora Gaming",
+     "player": "mepeezy",
+     "market": "Maps 1-2 Kills",
+     "line": 25.5,
+     "side": "OVER",
+     "p_over": 0.8937
+    },
+    {
+     "match": "VAL \u00b7 SGE vs MDR",
+     "player": "azury",
+     "market": "Maps 1-2 Kills",
+     "line": 26,
+     "side": "OVER",
+     "p_over": 0.7275
+    }
+   ]
+  }
+ },
+ "val_frozen_utc": "2026-12-18T06:29:37+00:00"
 }

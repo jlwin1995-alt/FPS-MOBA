@@ -6,7 +6,7 @@ Reads the slate's frozen Log (projections as values at default settings) and app
 its commit time is the record that the selection was made before play. Settling never rewrites it.
 """
 import argparse, datetime as dt, json, os
-from .evaluate import RULES, MOBA_RULES, SLATE_RULES
+from .evaluate import RULES, MOBA_RULES, VAL_RULES, SLATE_RULES
 
 
 def select(log_rows):
@@ -89,6 +89,36 @@ def add_rules(slate, site="site", out="data/plays"):
     return path, {rid: sel[rid]["n"] for rid in missing}
 
 
+def select_val(fps_rows):
+    """The Valorant rules (VAL_RULES) over a slate's FPS log rows: VAL legs only, the model's own side."""
+    out = {}
+    for rid, rule in VAL_RULES.items():
+        legs = []
+        for r in fps_rows:
+            po = r.get("P(over)")
+            if po is not None and rule["test"](po, title=r.get("Title")):
+                legs.append(dict(match=r["Match"], player=r["Player"], market=r["Market"], line=r["Line"], side="OVER" if po >= 0.5 else "UNDER", p_over=po))
+        legs.sort(key=lambda l: (l["match"], -abs(l["p_over"] - 0.5)))
+        out[rid] = dict(name=rule["name"], n=len(legs), legs=legs)
+    return out
+
+
+def add_val(slate, site="site", out="data/plays"):
+    """Add the Valorant rules to a plays file that has none (a slate frozen before they existed; the commit time is the record that the selection preceded the VAL matches). Everything already in the file is left as it is."""
+    path = f"{out}/{slate}.json"
+    with open(path, encoding="utf-8") as f:
+        res = json.load(f)
+    if "val_rules" in res:
+        return path, None
+    with open(f"{site}/data/log/{slate}.json", encoding="utf-8") as f:
+        log = json.load(f)
+    res["val_rules"] = select_val(log["fps"])
+    res["val_frozen_utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(res, f, indent=1)
+    return path, {k: v["n"] for k, v in res["val_rules"].items()}
+
+
 def add_moba(slate, site="site", out="data/plays"):
     """Add the MOBA rules to a plays file that has none (a slate frozen before MOBA rules existed). Everything already in the file is left exactly as it is; the MOBA part carries its own freeze time."""
     path = f"{out}/{slate}.json"
@@ -114,14 +144,14 @@ def freeze(slate, site="site", out="data/plays", force=False):
         full = json.load(f)
     log = full["fps"]
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-    res = dict(slate=slate, frozen_utc=now, rules=select(log), moba_rules=select_moba(full.get("moba", [])), moba_frozen_utc=now, comparison="every leg on the board (the base model's side)",
+    res = dict(slate=slate, frozen_utc=now, rules=select(log), moba_rules=select_moba(full.get("moba", [])), moba_frozen_utc=now, val_rules=select_val(log), val_frozen_utc=now, comparison="every leg on the board (the base model's side)",
                late_matches=late_matches(slate, now, site))
     for m in res["late_matches"]:
         print(f"WARNING {m['match']} started {m['minutes_before_freeze']} min before the freeze ({m['start_utc']} UTC): its plays are not a clean pre-play record")
     os.makedirs(out, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(res, f, indent=1)
-    return path, {k: v["n"] for k, v in {**res["rules"], **res["moba_rules"]}.items()}
+    return path, {k: v["n"] for k, v in {**res["rules"], **res["moba_rules"], **res["val_rules"]}.items()}
 
 
 def main():
@@ -130,6 +160,7 @@ def main():
     ap.add_argument("--site", default="site")
     ap.add_argument("--out", default="data/plays")
     ap.add_argument("--add-moba", action="store_true", help="add the MOBA rules to an existing plays file, leaving what it holds untouched")
+    ap.add_argument("--add-val", action="store_true", help="add the Valorant rules to an existing plays file, leaving what it holds untouched")
     ap.add_argument("--mark-late", action="store_true", help="record in an existing plays file which matches had started before its freeze")
     ap.add_argument("--add-rules", action="store_true", help="add the FPS rules the file lacks, leaving the ones it holds untouched")
     ap.add_argument("--force", action="store_true", help="rewrite an existing file (only to add a rule that did not exist yet; never after the games)")
@@ -141,6 +172,10 @@ def main():
     if a.add_rules:
         path, counts = add_rules(a.slate, a.site, a.out)
         print(path, counts if counts is not None else "no rule missing: left as it is")
+        return
+    if a.add_val:
+        path, counts = add_val(a.slate, a.site, a.out)
+        print(path, counts if counts is not None else "Valorant rules already in the file: left as they are")
         return
     if a.add_moba:
         path, counts = add_moba(a.slate, a.site, a.out)

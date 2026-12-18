@@ -51,7 +51,7 @@ try {
     for (const k of got.keys()) if (!want.has(k)) { bad++; if (bad <= 15) console.error(`RULE top12: site shows ${k}, not in the frozen plays`); }
   }
   for (const rule of RULES.list) {
-    const frozen = (plays.rules && plays.rules[rule.id]) || (plays.moba_rules && plays.moba_rules[rule.id]);
+    const frozen = (plays.rules && plays.rules[rule.id]) || (plays.moba_rules && plays.moba_rules[rule.id]) || (plays.val_rules && plays.val_rules[rule.id]);
     if (!frozen) continue;                                             // a slate frozen before this rule existed
     const want = new Map(frozen.legs.map(l => [key(l.match, l.player, l.market), l.side]));
     const got = new Map(rows.filter(r => rule.scope(r) && rule.test(r)).map(r => [r.k, rule.side(r)]));
