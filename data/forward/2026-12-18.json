@@ -822,13 +822,13 @@
      9
     ],
     "side": "UNDER",
-    "result": null,
-    "outcome": null
+    "result": "OVER",
+    "outcome": 0
    }
   ],
   "all_legs": {
-   "hits": 69,
-   "n": 129
+   "hits": 76,
+   "n": 145
   },
   "variant_1pm": [
    {

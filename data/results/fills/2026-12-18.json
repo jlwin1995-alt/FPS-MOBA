@@ -268,5 +268,149 @@
   "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
   "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
   "line": 10.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Brehze",
+  "market": "Maps 1-2 HS",
+  "actual": 25.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 19
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Brehze",
+  "market": "Maps 1-2 Kills",
+  "actual": 39.0,
+  "source": "builder HLTV map-stats · kill matrix 39",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Grizz",
+  "market": "Maps 1-2 HS",
+  "actual": 18.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 18.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Grizz",
+  "market": "Maps 1-2 Kills",
+  "actual": 32.0,
+  "source": "builder HLTV map-stats · kill matrix 32",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 32.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Stewie2K",
+  "market": "Maps 1-2 HS",
+  "actual": 18.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 16
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "Stewie2K",
+  "market": "Maps 1-2 Kills",
+  "actual": 25.0,
+  "source": "builder HLTV map-stats · kill matrix 25",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "autimatic",
+  "market": "Maps 1-2 HS",
+  "actual": 12.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 13.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "autimatic",
+  "market": "Maps 1-2 Kills",
+  "actual": 27.0,
+  "source": "builder HLTV map-stats · kill matrix 27",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "freshie",
+  "market": "Maps 1-2 HS",
+  "actual": 17.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 14.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "freshie",
+  "market": "Maps 1-2 Kills",
+  "actual": 32.0,
+  "source": "builder HLTV map-stats · kill matrix 32",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "nicx",
+  "market": "Maps 1-2 HS",
+  "actual": 20.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 18
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "nicx",
+  "market": "Maps 1-2 Kills",
+  "actual": 42.0,
+  "source": "builder HLTV map-stats · kill matrix 42",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 29.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "oSee",
+  "market": "Maps 1-2 HS",
+  "actual": 16.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 10.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "oSee",
+  "market": "Maps 1-2 Kills",
+  "actual": 45.0,
+  "source": "builder HLTV map-stats · kill matrix 45",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "ogwizard",
+  "market": "Maps 1-2 HS",
+  "actual": 12.0,
+  "source": "builder HLTV map-stats · CT+T identity",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 9
+ },
+ {
+  "match": "CS2 · WaR vs MARS",
+  "player": "ogwizard",
+  "market": "Maps 1-2 Kills",
+  "actual": 32.0,
+  "source": "builder HLTV map-stats · kill matrix 32",
+  "reason": "builder's final settled psv, 12-18 (WaR-MARS)",
+  "line": 28.5
  }
 ]
