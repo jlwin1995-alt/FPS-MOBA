@@ -1,0 +1,570 @@
+{
+ "slate": "2026-12-19",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-19T02:59:03+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "kamo",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "OVER",
+   "p_over": 0.8523,
+   "p_adj": 0.8523,
+   "lean": 35.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 SGE vs FUT",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.7684,
+   "p_adj": 0.7684,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "MAGNUM",
+   "market": "Maps 1-2 Kills",
+   "line": 27,
+   "side": "OVER",
+   "p_over": 0.768,
+   "p_adj": 0.768,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "yuran",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7503,
+   "p_adj": 0.7503,
+   "lean": 25.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "Kippei",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7428,
+   "p_adj": 0.7428,
+   "lean": 24.3,
+   "rules": [
+    "agree10",
+    "agree20",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "Kicks",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.7248,
+   "p_adj": 0.7248,
+   "lean": 22.5,
+   "rules": [
+    "agree10",
+    "agree20",
+    "l10_over"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6186
+  }
+ ],
+ "lean6": [
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "kamo",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "OVER",
+   "p_over": 0.8523,
+   "p_adj": 0.8523,
+   "lean": 35.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs 100RA",
+   "player": "z4kr",
+   "market": "Map 1 HS",
+   "line": 5,
+   "side": "UNDER",
+   "p_over": 0.231,
+   "p_adj": 0.2284,
+   "lean": 26.9,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5425
+  },
+  {
+   "match": "VAL \u00b7 SGE vs FUT",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.7684,
+   "p_adj": 0.7684,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "MAGNUM",
+   "market": "Maps 1-2 Kills",
+   "line": 27,
+   "side": "OVER",
+   "p_over": 0.768,
+   "p_adj": 0.768,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "CS2 \u00b7 KAPPA vs EYE",
+   "player": "maxster",
+   "market": "Maps 1-2 HS",
+   "line": 19,
+   "side": "UNDER",
+   "p_over": 0.2381,
+   "p_adj": 0.3476,
+   "lean": 26.2,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5521
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "yuran",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7503,
+   "p_adj": 0.7503,
+   "lean": 25.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 HOTU vs B8",
+   "player": "Dwushka",
+   "market": "Maps 1-2 HS",
+   "line": 18.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 HERO vs ICE",
+   "player": "zeRRoFIX",
+   "market": "Maps 1-2 HS",
+   "line": 15,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs 100RA",
+   "player": "z4kr",
+   "market": "Map 1 Kills",
+   "line": 15.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "kamo",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 KAPPA vs EYE",
+   "player": "maxster",
+   "market": "Maps 1-2 HS",
+   "line": 19,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 SGE vs FUT",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER"
+  },
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "MAGNUM",
+   "market": "Maps 1-2 Kills",
+   "line": 27,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs 100RA",
+   "player": "Starry",
+   "market": "Map 1 HS",
+   "line": 10,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 BCG vs 6yuBoJlbl",
+   "player": "mzinho",
+   "market": "Map 1 Kills",
+   "line": 14.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "yuran",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER"
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "Kippei",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 HERO vs ICE",
+   "player": "Chr1zN",
+   "market": "Maps 1-2 Kills",
+   "line": 27.5,
+   "side": "UNDER"
+  }
+ ],
+ "all_legs": 128,
+ "variant_1pm": [
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "kamo",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "OVER",
+   "p_over": 0.8523,
+   "p_adj": 0.8523,
+   "lean": 35.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 SGE vs FUT",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.7684,
+   "p_adj": 0.7684,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "yuran",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7503,
+   "p_adj": 0.7503,
+   "lean": 25.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs 100RA",
+   "player": "z4kr",
+   "market": "Map 1 Kills",
+   "line": 15.5,
+   "side": "UNDER",
+   "p_over": 0.267,
+   "p_adj": 0.2628,
+   "lean": 23.3,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5714
+  },
+  {
+   "match": "CS2 \u00b7 BCG vs 6yuBoJlbl",
+   "player": "mzinho",
+   "market": "Map 1 Kills",
+   "line": 14.5,
+   "side": "UNDER",
+   "p_over": 0.3134,
+   "p_adj": 0.3704,
+   "lean": 18.7,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5714
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "VAL \u00b7 TL vs M8",
+   "player": "kamo",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "OVER",
+   "p_over": 0.8523,
+   "p_adj": 0.8523,
+   "lean": 35.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs 100RA",
+   "player": "z4kr",
+   "market": "Map 1 HS",
+   "line": 5,
+   "side": "UNDER",
+   "p_over": 0.231,
+   "p_adj": 0.2284,
+   "lean": 26.9,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5425
+  },
+  {
+   "match": "VAL \u00b7 SGE vs FUT",
+   "player": "azury",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.7684,
+   "p_adj": 0.7684,
+   "lean": 26.8,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  },
+  {
+   "match": "CS2 \u00b7 KAPPA vs EYE",
+   "player": "maxster",
+   "market": "Maps 1-2 HS",
+   "line": 19,
+   "side": "UNDER",
+   "p_over": 0.2381,
+   "p_adj": 0.3476,
+   "lean": 26.2,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5521
+  },
+  {
+   "match": "VAL \u00b7 Gen.G vs QTD",
+   "player": "yuran",
+   "market": "Maps 1-2 Kills",
+   "line": 26.5,
+   "side": "OVER",
+   "p_over": 0.7503,
+   "p_adj": 0.7503,
+   "lean": 25.0,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.6571
+  }
+ ]
+}
