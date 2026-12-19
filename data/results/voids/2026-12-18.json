@@ -14,5 +14,13 @@
   "source": "OpenDota games 9152582040,9152745101",
   "reason": "builder: did not play",
   "line": 7.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "QBFY",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota games 9153070884,9153198224",
+  "reason": "builder: did not play",
+  "line": 7.5
  }
 ]

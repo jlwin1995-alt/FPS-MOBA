@@ -828,7 +828,7 @@
   ],
   "all_legs": {
    "hits": 69,
-   "n": 122
+   "n": 129
   },
   "variant_1pm": [
    {
@@ -940,8 +940,8 @@
      16.5
     ],
     "side": "OVER",
-    "result": null,
-    "outcome": null
+    "result": "UNDER",
+    "outcome": 0
    }
   ]
  }

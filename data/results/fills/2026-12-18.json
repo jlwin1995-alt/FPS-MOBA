@@ -196,5 +196,77 @@
   "source": "builder OpenDota games 9152582040,9152745101 · route 2 player history agrees",
   "reason": "builder's settled psv, 12-18 part 1",
   "line": 15
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "V1olent",
+  "market": "Maps 1-2 Kills",
+  "actual": 13.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "kreker",
+  "market": "Maps 1-2 Kills",
+  "actual": 3.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 7
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "mellojul",
+  "market": "Maps 1-2 Kills",
+  "actual": 13.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 16.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "Hduo",
+  "market": "Maps 1-2 Kills",
+  "actual": 6.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 6
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "Nesfeer",
+  "market": "Maps 1-2 Kills",
+  "actual": 10.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "laise",
+  "market": "Maps 1-2 Kills",
+  "actual": 7.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 10.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "niche",
+  "market": "Maps 1-2 Kills",
+  "actual": 10.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 14.5
+ },
+ {
+  "match": "DOTA · LYNX vs Z10",
+  "player": "rare gods",
+  "market": "Maps 1-2 Kills",
+  "actual": 7.0,
+  "source": "builder OpenDota games 9153070884,9153198224 · route 2 player history agrees",
+  "reason": "builder's settled psv, 12-18 part 1b (Dota LYNX-Z10)",
+  "line": 10.5
  }
 ]
