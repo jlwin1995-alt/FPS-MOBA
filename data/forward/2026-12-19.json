@@ -566,5 +566,395 @@
    "score": 3,
    "cell": 0.6571
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "kamo",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 SGE vs FUT",
+     "azury",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "MAGNUM",
+     "Maps 1-2 Kills",
+     27
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "yuran",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "Kicks",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "kamo",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LVG vs 100RA",
+     "z4kr",
+     "Map 1 HS",
+     5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SGE vs FUT",
+     "azury",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "MAGNUM",
+     "Maps 1-2 Kills",
+     27
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 KAPPA vs EYE",
+     "maxster",
+     "Maps 1-2 HS",
+     19
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "yuran",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "CS2 \u00b7 HOTU vs B8",
+     "Dwushka",
+     "Maps 1-2 HS",
+     18.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 HERO vs ICE",
+     "zeRRoFIX",
+     "Maps 1-2 HS",
+     15
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LVG vs 100RA",
+     "z4kr",
+     "Map 1 Kills",
+     15.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "kamo",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 KAPPA vs EYE",
+     "maxster",
+     "Maps 1-2 HS",
+     19
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SGE vs FUT",
+     "azury",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "MAGNUM",
+     "Maps 1-2 Kills",
+     27
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LVG vs 100RA",
+     "Starry",
+     "Map 1 HS",
+     10
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs 6yuBoJlbl",
+     "mzinho",
+     "Map 1 Kills",
+     14.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "yuran",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "Kippei",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 HERO vs ICE",
+     "Chr1zN",
+     "Maps 1-2 Kills",
+     27.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ],
+  "all_legs": {
+   "hits": 64,
+   "n": 126
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "kamo",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "VAL \u00b7 SGE vs FUT",
+     "azury",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "yuran",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LVG vs 100RA",
+     "z4kr",
+     "Map 1 Kills",
+     15.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs 6yuBoJlbl",
+     "mzinho",
+     "Map 1 Kills",
+     14.5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "variant_conf": [
+   {
+    "key": [
+     "VAL \u00b7 TL vs M8",
+     "kamo",
+     "Maps 1-2 Kills",
+     30.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LVG vs 100RA",
+     "z4kr",
+     "Map 1 HS",
+     5
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 SGE vs FUT",
+     "azury",
+     "Maps 1-2 Kills",
+     25.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 KAPPA vs EYE",
+     "maxster",
+     "Maps 1-2 HS",
+     19
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 Gen.G vs QTD",
+     "yuran",
+     "Maps 1-2 Kills",
+     26.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ]
+ }
 }

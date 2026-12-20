@@ -1,0 +1,92 @@
+[
+ {
+  "match": "CS2 \u00b7 BCG vs 6yuBoJlbl",
+  "player": "asap",
+  "market": "Map 1 HS",
+  "actual": 8.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 8.0, ours 9 via bo3.gg",
+  "was": 9,
+  "line": 6.5
+ },
+ {
+  "match": "CS2 \u00b7 BCG vs 6yuBoJlbl",
+  "player": "asap",
+  "market": "Map 1 Kills",
+  "actual": 16.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 16",
+  "reason": "builder 16.0, ours 17 via bo3.gg",
+  "was": 17,
+  "line": 12.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "alex666",
+  "market": "Maps 1-2 Kills",
+  "actual": 33.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 33",
+  "reason": "builder 33.0, ours 34 via bo3.gg",
+  "was": 34,
+  "line": 24.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "frontales",
+  "market": "Maps 1-2 Kills",
+  "actual": 30.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 30",
+  "reason": "builder 30.0, ours 31 via bo3.gg",
+  "was": 31,
+  "line": 29.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "kade0",
+  "market": "Maps 1-2 HS",
+  "actual": 29.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 29.0, ours 31 via bo3.gg",
+  "was": 31,
+  "line": 13.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "kade0",
+  "market": "Maps 1-2 Kills",
+  "actual": 44.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 44",
+  "reason": "builder 44.0, ours 48 via bo3.gg",
+  "was": 48,
+  "line": 25.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "kensizor",
+  "market": "Maps 1-2 HS",
+  "actual": 20.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 20.0, ours 21 via bo3.gg",
+  "was": 21,
+  "line": 16
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "kensizor",
+  "market": "Maps 1-2 Kills",
+  "actual": 37.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 37",
+  "reason": "builder 37.0, ours 38 via bo3.gg",
+  "was": 38,
+  "line": 28.5
+ },
+ {
+  "match": "CS2 \u00b7 HOTU vs B8",
+  "player": "npl",
+  "market": "Maps 1-2 HS",
+  "actual": 23.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 23.0, ours 22 via bo3.gg",
+  "was": 22,
+  "line": 18.5
+ }
+]
