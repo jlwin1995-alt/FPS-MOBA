@@ -528,5 +528,340 @@
    "score": 2,
    "cell": 0.6533
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "alex666",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "JamYoung",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "mzinho",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "Mercury",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "Magisk",
+     "Maps 1-2 HS",
+     14
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "nettik",
+     "Maps 1-2 Kills",
+     29.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "Mercury",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "Magisk",
+     "Maps 1-2 HS",
+     14
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "JamYoung",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "alex666",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "mzinho",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 LOUD vs 100T",
+     "tkzin",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "h18": [
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "Mercury",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "Magisk",
+     "Maps 1-2 HS",
+     14
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "JamYoung",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "alex666",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "mzinho",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 LOUD vs 100T",
+     "tkzin",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "zeRRoFIX",
+     "Maps 1-2 Kills",
+     27.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "all_legs": {
+   "hits": 41,
+   "n": 76
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "alex666",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "JamYoung",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "mzinho",
+     "Maps 1-2 Kills",
+     28
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 LOUD vs 100T",
+     "tkzin",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 PHA vs GLT",
+     "TMB",
+     "Maps 1-2 HS",
+     15
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "variant_conf": [
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "Mercury",
+     "Maps 1-2 HS",
+     17.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 BCG vs FLY",
+     "Magisk",
+     "Maps 1-2 HS",
+     14
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 TYLOO vs 100RA",
+     "JamYoung",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ICE vs B8",
+     "alex666",
+     "Maps 1-2 HS",
+     12
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "VAL \u00b7 LOUD vs 100T",
+     "tkzin",
+     "Maps 1-2 Kills",
+     32.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ]
+ }
 }

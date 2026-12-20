@@ -1,0 +1,191 @@
+[
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "alex666",
+  "market": "Maps 1-2 HS",
+  "actual": 8,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 12
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "alex666",
+  "market": "Maps 1-2 Kills",
+  "actual": 28,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 24.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "esenthial",
+  "market": "Maps 1-2 HS",
+  "actual": 19,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 19.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "esenthial",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "kensizor",
+  "market": "Maps 1-2 HS",
+  "actual": 21,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "kensizor",
+  "market": "Maps 1-2 Kills",
+  "actual": 30,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "npl",
+  "market": "Maps 1-2 HS",
+  "actual": 19,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 18.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "npl",
+  "market": "Maps 1-2 Kills",
+  "actual": 31,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 31
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "s1zzi",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 8.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "s1zzi",
+  "market": "Maps 1-2 Kills",
+  "actual": 33,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "3ippoch",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 13
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "3ippoch",
+  "market": "Maps 1-2 Kills",
+  "actual": 29,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 23.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "cptkurtka023",
+  "market": "Maps 1-2 HS",
+  "actual": 17,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 17
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "cptkurtka023",
+  "market": "Maps 1-2 Kills",
+  "actual": 27,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 27.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "Dawy",
+  "market": "Maps 1-2 HS",
+  "actual": 24,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 16.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "Dawy",
+  "market": "Maps 1-2 Kills",
+  "actual": 39,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 30.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "headtr1ck",
+  "market": "Maps 1-2 HS",
+  "actual": 13,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 9.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "headtr1ck",
+  "market": "Maps 1-2 Kills",
+  "actual": 43,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 28.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "zeRRoFIX",
+  "market": "Maps 1-2 HS",
+  "actual": 9,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 15.5
+ },
+ {
+  "match": "CS2 · ICE vs B8",
+  "player": "zeRRoFIX",
+  "market": "Maps 1-2 Kills",
+  "actual": 25,
+  "source": "HLTV capture (hltv_settle_2026-12-20_a.json), maps 1-2",
+  "reason": "match not at bo3.gg",
+  "line": 27.5
+ },
+ {
+  "match": "VAL · SEN vs 100T",
+  "player": "canezera",
+  "market": "Maps 1-2 Kills",
+  "actual": 16,
+  "source": "vlr.gg (canezerra)",
+  "reason": "spelling alias: canezera = canezerra, the only unmatched SEN player",
+  "line": 30
+ }
+]

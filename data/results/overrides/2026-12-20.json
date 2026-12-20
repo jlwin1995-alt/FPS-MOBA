@@ -1,0 +1,12 @@
+[
+ {
+  "match": "CS2 \u00b7 TYLOO vs 100RA",
+  "player": "JamYoung",
+  "market": "Maps 1-2 Kills",
+  "actual": 36,
+  "source": "HLTV capture",
+  "reason": "HLTV 36, ours 35 via bo3.gg",
+  "was": 35,
+  "line": 32.5
+ }
+]
