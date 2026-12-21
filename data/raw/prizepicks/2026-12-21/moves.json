@@ -1,0 +1,389 @@
+{
+ "captured_utc": "2026-12-21T01:50:48+00:00",
+ "counts": {
+  "same": 42,
+  "moved": 0,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "Brillo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "rud",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "shaiK",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "smekk-",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "szejn",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "FAZERY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "Katkame",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "kodak",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "MahaR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 GLT vs NAVI.J",
+   "player": "skizzyee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Nice Try vs FF",
+   "player": "fakerealityy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Nice Try vs FF",
+   "player": "La1roN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Nice Try vs FF",
+   "player": "oNESTLY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32,
+   "board": 32.0,
+   "status": "same",
+   "start": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Nice Try vs FF",
+   "player": "ryuzak1",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 Nice Try vs FF",
+   "player": "ta9z",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "echo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "KROSTALY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "s0pp",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "sociablee",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "BadreX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "Gloomy",
+   "market": "Maps 1-2 Kills",
+   "frozen": 21.5,
+   "board": 21.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "sh0ut",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "sh1ngo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 EF vs PCFIC",
+   "player": "VdekJeNN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-21T17:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "ComeBack",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": 32.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "Lar0k",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33,
+   "board": 33.0,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "Loita",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "Rose",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "aspas",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "BatuJnAX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "hezacoil",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "Wo0t",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "VAL \u00b7 FUT vs BBL",
+   "player": "yetujey",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-21T14:30:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LYNX vs HULIGANI",
+   "player": "kreker",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6,
+   "board": 6.0,
+   "status": "same",
+   "start": "2026-12-21T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LYNX vs HULIGANI",
+   "player": "mellojul",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-21T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LYNX vs HULIGANI",
+   "player": "QBFY",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-21T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LYNX vs HULIGANI",
+   "player": "V1olent",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-21T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs MODUS",
+   "player": "aik",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs MODUS",
+   "player": "mrls",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9,
+   "board": 9.0,
+   "status": "same",
+   "start": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs MODUS",
+   "player": "Rain",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs MODUS",
+   "player": "Rincyq",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs MODUS",
+   "player": "Vazya",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2026-12-21T16:00:00+00:00"
+  }
+ ]
+}

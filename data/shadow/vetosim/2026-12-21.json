@@ -1,0 +1,410 @@
+{
+ "slate": "2026-12-21",
+ "variant": "vetosim",
+ "registered": false,
+ "source": "FPS_Player_Model_2026-12-21_vetosim_SHADOW.xlsx",
+ "built": "2026-12-21 01:48",
+ "matches": {
+  "CS2 \u00b7 Nice Try vs FF": {
+   "maps": [
+    "Anubis",
+    "Mirage",
+    "Dust2"
+   ],
+   "pick1": "Anubis 60%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 GLT vs NAVI.J": {
+   "maps": [
+    "Cache",
+    "Mirage",
+    "Anubis"
+   ],
+   "pick1": "Cache 67%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "VAL \u00b7 FUT vs BBL": {
+   "maps": [
+    "Lotus",
+    "Sunset",
+    "Haven"
+   ],
+   "pick1": "Lotus 20%",
+   "picks_from": "most-played by both rosters (no Map Picks)"
+  },
+  "VAL \u00b7 EF vs PCFIC": {
+   "maps": [
+    "Lotus",
+    "Haven",
+    "Corrode"
+   ],
+   "pick1": "Lotus 21%",
+   "picks_from": "most-played by both rosters (no Map Picks)"
+  }
+ },
+ "rows": [
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "Brillo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23.5,
+   "Proj": 25.16,
+   "P(over)": 0.61,
+   "P(over) adj": 0.4646,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "rud",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 28.52,
+   "P(over)": 0.2152,
+   "P(over) adj": 0.1093,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "shaiK",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 28.41,
+   "P(over)": 0.4314,
+   "P(over) adj": 0.2791,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "smekk-",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 31.78,
+   "P(over)": 0.5165,
+   "P(over) adj": 0.3501,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "szejn",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 30.67,
+   "P(over)": 0.4497,
+   "P(over) adj": 0.2902,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "FAZERY",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 29.84,
+   "P(over)": 0.3984,
+   "P(over) adj": 0.3535,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "Katkame",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 29.32,
+   "P(over)": 0.489,
+   "P(over) adj": 0.4436,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "kodak",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 23.67,
+   "P(over)": 0.4428,
+   "P(over) adj": 0.402,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "MahaR",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 32.14,
+   "P(over)": 0.5383,
+   "P(over) adj": 0.4912,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 GLT vs NAVI.J",
+   "Player": "skizzyee",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 28.71,
+   "P(over)": 0.4504,
+   "P(over) adj": 0.4055,
+   "Maps used": "Cache / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 Nice Try vs FF",
+   "Player": "fakerealityy",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 29.05,
+   "P(over)": 0.4721,
+   "P(over) adj": 0.4583,
+   "Maps used": "Anubis / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 Nice Try vs FF",
+   "Player": "La1roN",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28,
+   "Proj": 27.49,
+   "P(over)": 0.4353,
+   "P(over) adj": 0.4224,
+   "Maps used": "Anubis / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 Nice Try vs FF",
+   "Player": "oNESTLY",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32,
+   "Proj": 29.21,
+   "P(over)": 0.3037,
+   "P(over) adj": 0.2908,
+   "Maps used": "Anubis / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 Nice Try vs FF",
+   "Player": "ryuzak1",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 25.64,
+   "P(over)": 0.5754,
+   "P(over) adj": 0.562,
+   "Maps used": "Anubis / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 Nice Try vs FF",
+   "Player": "ta9z",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 32.7,
+   "P(over)": 0.5705,
+   "P(over) adj": 0.5553,
+   "Maps used": "Anubis / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "echo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 30.41,
+   "P(over)": 0.4337,
+   "P(over) adj": 0.4337,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "KROSTALY",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.74,
+   "P(over)": 0.4515,
+   "P(over) adj": 0.4515,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "s0pp",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 28.14,
+   "P(over)": 0.2964,
+   "P(over) adj": 0.2964,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "sociablee",
+   "Market": "Maps 1-2 Kills",
+   "Line": 26.5,
+   "Proj": 24.3,
+   "P(over)": 0.3533,
+   "P(over) adj": 0.3533,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "BadreX",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 30,
+   "P(over)": 0.5915,
+   "P(over) adj": 0.5915,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "Gloomy",
+   "Market": "Maps 1-2 Kills",
+   "Line": 21.5,
+   "Proj": 22.18,
+   "P(over)": 0.5488,
+   "P(over) adj": 0.5488,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "sh0ut",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.38,
+   "P(over)": 0.4285,
+   "P(over) adj": 0.4285,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "sh1ngo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 32.8,
+   "P(over)": 0.6866,
+   "P(over) adj": 0.6866,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 EF vs PCFIC",
+   "Player": "VdekJeNN",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 29.66,
+   "P(over)": 0.5712,
+   "P(over) adj": 0.5712,
+   "Maps used": "Lotus / Haven",
+   "Rounds used": "20.9 / 20.9"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "ComeBack",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32.5,
+   "Proj": 35.49,
+   "P(over)": 0.6642,
+   "P(over) adj": 0.6642,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "Lar0k",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33,
+   "Proj": 35.48,
+   "P(over)": 0.6104,
+   "P(over) adj": 0.6104,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "Loita",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 29.04,
+   "P(over)": 0.5957,
+   "P(over) adj": 0.5957,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "Rose",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23.5,
+   "Proj": 24.54,
+   "P(over)": 0.5702,
+   "P(over) adj": 0.5702,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "aspas",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 35.59,
+   "P(over)": 0.6163,
+   "P(over) adj": 0.6163,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "BatuJnAX",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23.5,
+   "Proj": 23.24,
+   "P(over)": 0.4815,
+   "P(over) adj": 0.4815,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "hezacoil",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 30.04,
+   "P(over)": 0.6525,
+   "P(over) adj": 0.6525,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "Wo0t",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 35.69,
+   "P(over)": 0.6216,
+   "P(over) adj": 0.6216,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  },
+  {
+   "Match": "VAL \u00b7 FUT vs BBL",
+   "Player": "yetujey",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 32.05,
+   "P(over)": 0.6482,
+   "P(over) adj": 0.6482,
+   "Maps used": "Lotus / Sunset",
+   "Rounds used": "21.4 / 21.4"
+  }
+ ]
+}

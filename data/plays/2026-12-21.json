@@ -1,0 +1,682 @@
+{
+ "slate": "2026-12-21",
+ "frozen_utc": "2026-12-21T01:50:47+00:00",
+ "rules": {
+  "agree10": {
+   "name": "Both models agree, both lean >= 10 pts",
+   "n": 14,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "rud",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.2455,
+     "p_over_adj": 0.1341
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "skizzyee",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.3984,
+     "p_over_adj": 0.3467
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "oNESTLY",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.2303,
+     "p_over_adj": 0.2265
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "La1roN",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.29,
+     "p_over_adj": 0.2866
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "ta9z",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "OVER",
+     "p_over": 0.6169,
+     "p_over_adj": 0.6125
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964,
+     "p_over_adj": 0.2964
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sh1ngo",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.6866,
+     "p_over_adj": 0.6866
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sociablee",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.3533,
+     "p_over_adj": 0.3533
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "ComeBack",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "OVER",
+     "p_over": 0.6642,
+     "p_over_adj": 0.6642
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "hezacoil",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "OVER",
+     "p_over": 0.6525,
+     "p_over_adj": 0.6525
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "yetujey",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.6482,
+     "p_over_adj": 0.6482
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Wo0t",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "OVER",
+     "p_over": 0.6216,
+     "p_over_adj": 0.6216
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "aspas",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "OVER",
+     "p_over": 0.6163,
+     "p_over_adj": 0.6163
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Lar0k",
+     "market": "Maps 1-2 Kills",
+     "line": 33,
+     "side": "OVER",
+     "p_over": 0.6104,
+     "p_over_adj": 0.6104
+    }
+   ]
+  },
+  "all_under": {
+   "name": "Every leg, under",
+   "n": 33,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "rud",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.2455,
+     "p_over_adj": 0.1341
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "Brillo",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.6652,
+     "p_over_adj": 0.5306
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "szejn",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.6032,
+     "p_over_adj": 0.444
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "skizzyee",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.3984,
+     "p_over_adj": 0.3467
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "Katkame",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.42,
+     "p_over_adj": 0.3675
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "shaiK",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.4227,
+     "p_over_adj": 0.2788
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "kodak",
+     "market": "Maps 1-2 Kills",
+     "line": 24.5,
+     "side": "UNDER",
+     "p_over": 0.522,
+     "p_over_adj": 0.4724
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "smekk-",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.4907,
+     "p_over_adj": 0.3344
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "FAZERY",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.5026,
+     "p_over_adj": 0.4461
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "MahaR",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.5025,
+     "p_over_adj": 0.4461
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "oNESTLY",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.2303,
+     "p_over_adj": 0.2265
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "La1roN",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.29,
+     "p_over_adj": 0.2866
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "ta9z",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.6169,
+     "p_over_adj": 0.6125
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "fakerealityy",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.4186,
+     "p_over_adj": 0.415
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "ryuzak1",
+     "market": "Maps 1-2 Kills",
+     "line": 24.5,
+     "side": "UNDER",
+     "p_over": 0.5605,
+     "p_over_adj": 0.5557
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964,
+     "p_over_adj": 0.2964
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sh1ngo",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.6866,
+     "p_over_adj": 0.6866
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sociablee",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.3533,
+     "p_over_adj": 0.3533
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "BadreX",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.5915,
+     "p_over_adj": 0.5915
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sh0ut",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4285,
+     "p_over_adj": 0.4285
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "VdekJeNN",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.5712,
+     "p_over_adj": 0.5712
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "echo",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.4337,
+     "p_over_adj": 0.4337
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "Gloomy",
+     "market": "Maps 1-2 Kills",
+     "line": 21.5,
+     "side": "UNDER",
+     "p_over": 0.5488,
+     "p_over_adj": 0.5488
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "KROSTALY",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4515,
+     "p_over_adj": 0.4515
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "ComeBack",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "UNDER",
+     "p_over": 0.6642,
+     "p_over_adj": 0.6642
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "hezacoil",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.6525,
+     "p_over_adj": 0.6525
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "yetujey",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.6482,
+     "p_over_adj": 0.6482
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Wo0t",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.6216,
+     "p_over_adj": 0.6216
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "aspas",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.6163,
+     "p_over_adj": 0.6163
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Lar0k",
+     "market": "Maps 1-2 Kills",
+     "line": 33,
+     "side": "UNDER",
+     "p_over": 0.6104,
+     "p_over_adj": 0.6104
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Loita",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "UNDER",
+     "p_over": 0.5957,
+     "p_over_adj": 0.5957
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "Rose",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.5702,
+     "p_over_adj": 0.5702
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "BatuJnAX",
+     "market": "Maps 1-2 Kills",
+     "line": 23.5,
+     "side": "UNDER",
+     "p_over": 0.4815,
+     "p_over_adj": 0.4815
+    }
+   ]
+  },
+  "under_core": {
+   "name": "Under shortlist (both models under, P(over) < 40%, line outside 20-25, PF L10 0.3-0.7, no Maps 1-3 kills)",
+   "n": 4,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "skizzyee",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.3984,
+     "p_over_adj": 0.3467
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "La1roN",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.29,
+     "p_over_adj": 0.2866
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964,
+     "p_over_adj": 0.2964
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sociablee",
+     "market": "Maps 1-2 Kills",
+     "line": 26.5,
+     "side": "UNDER",
+     "p_over": 0.3533,
+     "p_over_adj": 0.3533
+    }
+   ]
+  },
+  "agree20": {
+   "name": "Both models agree, both lean >= 20 pts",
+   "n": 4,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "rud",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.2455,
+     "p_over_adj": 0.1341
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "oNESTLY",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.2303,
+     "p_over_adj": 0.2265
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "La1roN",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.29,
+     "p_over_adj": 0.2866
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964,
+     "p_over_adj": 0.2964
+    }
+   ]
+  },
+  "hs_side": {
+   "name": "Headshot legs, the model's side",
+   "n": 0,
+   "legs": []
+  },
+  "l10_over": {
+   "name": "Over where the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "l10_hs_over": {
+   "name": "Headshot over where the model leans over and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "lean25_l10_over": {
+   "name": "Over where the model leans over 25+ pts, both models agree and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "top12": {
+   "name": "Daily top-12 shortlist (H8/H16 legs, all rules agree, lean 15+, scored on frozen cell rates, 2 per match)",
+   "n": 7,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "oNESTLY",
+     "market": "Maps 1-2 Kills",
+     "line": 32,
+     "side": "UNDER",
+     "p_over": 0.2303,
+     "p_over_adj": 0.2265,
+     "lean": 26.97,
+     "score": 35.53,
+     "rules": [
+      "agree10",
+      "agree20"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 GLT vs NAVI.J",
+     "player": "rud",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.2455,
+     "p_over_adj": 0.1341,
+     "lean": 25.45,
+     "score": 34.01,
+     "rules": [
+      "agree10",
+      "agree20"
+     ]
+    },
+    {
+     "match": "CS2 \u00b7 Nice Try vs FF",
+     "player": "La1roN",
+     "market": "Maps 1-2 Kills",
+     "line": 28,
+     "side": "UNDER",
+     "p_over": 0.29,
+     "p_over_adj": 0.2866,
+     "lean": 21.0,
+     "score": 31.99,
+     "rules": [
+      "agree10",
+      "agree20",
+      "under_core"
+     ]
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964,
+     "p_over_adj": 0.2964,
+     "lean": 20.36,
+     "score": 31.35,
+     "rules": [
+      "agree10",
+      "agree20",
+      "under_core"
+     ]
+    },
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "sh1ngo",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "OVER",
+     "p_over": 0.6866,
+     "p_over_adj": 0.6866,
+     "lean": 18.66,
+     "score": 20.99,
+     "rules": [
+      "agree10"
+     ]
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "ComeBack",
+     "market": "Maps 1-2 Kills",
+     "line": 32.5,
+     "side": "OVER",
+     "p_over": 0.6642,
+     "p_over_adj": 0.6642,
+     "lean": 16.42,
+     "score": 18.75,
+     "rules": [
+      "agree10"
+     ]
+    },
+    {
+     "match": "VAL \u00b7 FUT vs BBL",
+     "player": "hezacoil",
+     "market": "Maps 1-2 Kills",
+     "line": 27.5,
+     "side": "OVER",
+     "p_over": 0.6525,
+     "p_over_adj": 0.6525,
+     "lean": 15.25,
+     "score": 17.58,
+     "rules": [
+      "agree10"
+     ]
+    }
+   ]
+  }
+ },
+ "moba_rules": {
+  "moba_lean20": {
+   "name": "MOBA: model leans >= 20 pts, model's side",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "moba_frozen_utc": "2026-12-21T01:50:47+00:00",
+ "val_rules": {
+  "val_lean20": {
+   "name": "Valorant: model leans >= 20 pts, model's side",
+   "n": 1,
+   "legs": [
+    {
+     "match": "VAL \u00b7 EF vs PCFIC",
+     "player": "s0pp",
+     "market": "Maps 1-2 Kills",
+     "line": 31.5,
+     "side": "UNDER",
+     "p_over": 0.2964
+    }
+   ]
+  }
+ },
+ "val_frozen_utc": "2026-12-21T01:50:47+00:00",
+ "comparison": "every leg on the board (the base model's side)",
+ "late_matches": []
+}
