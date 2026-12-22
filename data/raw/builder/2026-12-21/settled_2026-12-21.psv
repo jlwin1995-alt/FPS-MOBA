@@ -1,0 +1,43 @@
+part|title|match|player|team|market|line|proj|proj_adj|proj_mf|naive|actual|res|registered|source
+-|CS2|CS2 · GLT vs NAVI.J|Brillo|GLT|Maps 1-2 Kills|23.5|26.08|23.94|24.08||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · GLT vs NAVI.J|FAZERY|NAVI.J|Maps 1-2 Kills|31.5|31.54|30.61|30.10||42|O|yes|HLTV map-stats · kill matrix 42
+-|CS2|CS2 · GLT vs NAVI.J|Katkame|NAVI.J|Maps 1-2 Kills|29.5|28.23|27.40|28.81||38|O|yes|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|MahaR|NAVI.J|Maps 1-2 Kills|31.5|31.54|30.61|31.39||24|U|yes|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · GLT vs NAVI.J|kodak|NAVI.J|Maps 1-2 Kills|24.5|24.82|24.10|24.51||20|U|yes|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · GLT vs NAVI.J|rud|GLT|Maps 1-2 Kills|33.5|29.10|26.73|30.10||38|O|yes|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|shaiK|GLT|Maps 1-2 Kills|29.5|28.27|25.96|26.66||26|U|yes|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · GLT vs NAVI.J|skizzyee|NAVI.J|Maps 1-2 Kills|29.5|27.89|27.07|28.38||38|O|yes|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|smekk-|GLT|Maps 1-2 Kills|31.5|31.35|28.78|29.67||35|O|yes|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · GLT vs NAVI.J|szejn|GLT|Maps 1-2 Kills|31.5|33.29|30.58|30.53||32|O|yes|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · Nice Try vs FF|La1roN|Nice Try|Maps 1-2 Kills|28|25.21|25.16|27.52|||VOID|yes|HLTV · not in map roster
+-|CS2|CS2 · Nice Try vs FF|fakerealityy|Nice Try|Maps 1-2 Kills|29.5|28.21|28.15|28.81||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · Nice Try vs FF|oNESTLY|Nice Try|Maps 1-2 Kills|32|27.89|27.82|30.10||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · Nice Try vs FF|ryuzak1|Nice Try|Maps 1-2 Kills|24.5|25.41|25.33|25.37||21|U|yes|HLTV map-stats · kill matrix 21
+-|CS2|CS2 · Nice Try vs FF|ta9z|Nice Try|Maps 1-2 Kills|31.5|33.54|33.46|32.25||29|U|yes|HLTV map-stats · kill matrix 29
+-|VAL|VAL · EF vs PCFIC|BadreX|PCFIC|Maps 1-2 Kills|28.5|30.00|30.00|29.21||38|O|yes|vlr.gg maps 26+12 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|Gloomy|PCFIC|Maps 1-2 Kills|21.5|22.18|22.18|22.53||25|O|yes|vlr.gg maps 13+12 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|KROSTALY|EF|Maps 1-2 Kills|28.5|27.74|27.74|28.79||46|O|yes|vlr.gg maps 28+18 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|VdekJeNN|PCFIC|Maps 1-2 Kills|28.5|29.66|29.66|29.21||41|O|yes|vlr.gg maps 24+17 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|echo|EF|Maps 1-2 Kills|31.5|30.41|30.41|31.71||42|O|yes|vlr.gg maps 21+21 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|s0pp|EF|Maps 1-2 Kills|31.5|28.14|28.14|30.05||36|O|yes|vlr.gg maps 20+16 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sh0ut|PCFIC|Maps 1-2 Kills|28.5|27.38|27.38|27.96||51|O|yes|vlr.gg maps 26+25 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sh1ngo|PCFIC|Maps 1-2 Kills|29.5|32.80|32.80|30.88||48|O|yes|vlr.gg maps 27+21 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sociablee|EF|Maps 1-2 Kills|26.5|24.30|24.30|23.79||50|O|yes|vlr.gg maps 30+20 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|BatuJnAX|FUT|Maps 1-2 Kills|23.5|23.24|23.24|24.79||18|U|yes|vlr.gg maps 6+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|ComeBack|BBL|Maps 1-2 Kills|32.5|35.49|35.49|33.77||27|U|yes|vlr.gg maps 9+18 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Lar0k|BBL|Maps 1-2 Kills|33|35.48|35.48|35.05||21|U|yes|vlr.gg maps 5+16 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Loita|BBL|Maps 1-2 Kills|27.5|29.04|29.04|29.50||26|U|yes|vlr.gg maps 12+14 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Rose|BBL|Maps 1-2 Kills|23.5|24.54|24.54|23.51||7|U|yes|vlr.gg maps 1+6 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Wo0t|FUT|Maps 1-2 Kills|33.5|35.69|35.69|36.34||29|U|yes|vlr.gg maps 15+14 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|aspas|FUT|Maps 1-2 Kills|33.5|35.59|35.59|35.05||31|U|yes|vlr.gg maps 15+16 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|hezacoil|FUT|Maps 1-2 Kills|27.5|30.04|30.04|29.07||35|O|yes|vlr.gg maps 23+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|yetujey|FUT|Maps 1-2 Kills|29.5|32.05|32.05|30.78||26|U|yes|vlr.gg maps 6+20 (t+ct and all-tab identities)
+-|DOTA|DOTA · LYNX vs HULIGANI|QBFY|LYNX|Maps 1-2 Kills|7.5|8.41|||8.00||VOID|yes|OpenDota games 9159320752,9159534498
+-|DOTA|DOTA · LYNX vs HULIGANI|V1olent|LYNX|Maps 1-2 Kills|15|17.58|||19.20|9|U|yes|OpenDota games 9159320752,9159534498 · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs HULIGANI|kreker|LYNX|Maps 1-2 Kills|6|8.24|||9.00|7|O|yes|OpenDota games 9159320752,9159534498 · route 2 player history agrees
+-|DOTA|DOTA · LYNX vs HULIGANI|mellojul|LYNX|Maps 1-2 Kills|15.5|18.86|||20.60|7|U|yes|OpenDota games 9159320752,9159534498 · route 2 player history agrees
+-|DOTA|DOTA · YeS vs MODUS|Rain|YeS|Maps 1-2 Kills|17.5|16.94|||17.80|9|U|yes|OpenDota games 9159752973,9159927528 · route 2 player history agrees
+-|DOTA|DOTA · YeS vs MODUS|Rincyq|YeS|Maps 1-2 Kills|17.5|19.79|||20.80|25|O|yes|OpenDota games 9159752973,9159927528 · route 2 player history agrees
+-|DOTA|DOTA · YeS vs MODUS|Vazya|YeS|Maps 1-2 Kills|10.5|10.28|||10.80|14|O|yes|OpenDota games 9159752973,9159927528 · route 2 player history agrees
+-|DOTA|DOTA · YeS vs MODUS|aik|YeS|Maps 1-2 Kills|6.5|7.42|||7.80|9|O|yes|OpenDota games 9159752973,9159927528 · route 2 player history agrees
+-|DOTA|DOTA · YeS vs MODUS|mrls|YeS|Maps 1-2 Kills|9|8.56|||9.00|8|U|yes|OpenDota games 9159752973,9159927528 · route 2 player history agrees

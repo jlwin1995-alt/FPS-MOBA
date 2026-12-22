@@ -1,0 +1,22 @@
+[
+ {
+  "match": "CS2 \u00b7 Nice Try vs FF",
+  "player": "fakerealityy",
+  "market": "Maps 1-2 Kills",
+  "actual": 22.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 22",
+  "reason": "builder 22.0, ours 23 via bo3.gg",
+  "was": 23,
+  "line": 29.5
+ },
+ {
+  "match": "CS2 \u00b7 Nice Try vs FF",
+  "player": "oNESTLY",
+  "market": "Maps 1-2 Kills",
+  "actual": 22.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 22",
+  "reason": "builder 22.0, ours 23 via bo3.gg",
+  "was": 23,
+  "line": 32
+ }
+]

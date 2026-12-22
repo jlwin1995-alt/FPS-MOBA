@@ -1,0 +1,11 @@
+[
+ {
+  "match": "DOTA · YeS vs MODUS",
+  "player": "Vazya",
+  "market": "Maps 1-2 Kills",
+  "actual": 14.0,
+  "source": "builder OpenDota games 9159752973,9159927528 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 10.5
+ }
+]

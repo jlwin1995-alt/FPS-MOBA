@@ -1,0 +1,34 @@
+part|title|match|player|team|market|line|proj_shadow|actual|res|registered|source
+-|CS2|CS2 · GLT vs NAVI.J|Brillo|GLT|Maps 1-2 Kills|23.5|25.16|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · GLT vs NAVI.J|FAZERY|NAVI.J|Maps 1-2 Kills|31.5|29.84|42|O|no (shadow)|HLTV map-stats · kill matrix 42
+-|CS2|CS2 · GLT vs NAVI.J|Katkame|NAVI.J|Maps 1-2 Kills|29.5|29.32|38|O|no (shadow)|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|MahaR|NAVI.J|Maps 1-2 Kills|31.5|32.14|24|U|no (shadow)|HLTV map-stats · kill matrix 24
+-|CS2|CS2 · GLT vs NAVI.J|kodak|NAVI.J|Maps 1-2 Kills|24.5|23.67|20|U|no (shadow)|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · GLT vs NAVI.J|rud|GLT|Maps 1-2 Kills|33.5|28.52|38|O|no (shadow)|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|shaiK|GLT|Maps 1-2 Kills|29.5|28.41|26|U|no (shadow)|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · GLT vs NAVI.J|skizzyee|NAVI.J|Maps 1-2 Kills|29.5|28.71|38|O|no (shadow)|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · GLT vs NAVI.J|smekk-|GLT|Maps 1-2 Kills|31.5|31.78|35|O|no (shadow)|HLTV map-stats · kill matrix 35
+-|CS2|CS2 · GLT vs NAVI.J|szejn|GLT|Maps 1-2 Kills|31.5|30.67|32|O|no (shadow)|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · Nice Try vs FF|La1roN|Nice Try|Maps 1-2 Kills|28|27.49||VOID|no (shadow)|HLTV · not in map roster
+-|CS2|CS2 · Nice Try vs FF|fakerealityy|Nice Try|Maps 1-2 Kills|29.5|29.05|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · Nice Try vs FF|oNESTLY|Nice Try|Maps 1-2 Kills|32|29.21|22|U|no (shadow)|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · Nice Try vs FF|ryuzak1|Nice Try|Maps 1-2 Kills|24.5|25.64|21|U|no (shadow)|HLTV map-stats · kill matrix 21
+-|CS2|CS2 · Nice Try vs FF|ta9z|Nice Try|Maps 1-2 Kills|31.5|32.70|29|U|no (shadow)|HLTV map-stats · kill matrix 29
+-|VAL|VAL · EF vs PCFIC|BadreX|PCFIC|Maps 1-2 Kills|28.5|30.00|38|O|no (shadow)|vlr.gg maps 26+12 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|Gloomy|PCFIC|Maps 1-2 Kills|21.5|22.18|25|O|no (shadow)|vlr.gg maps 13+12 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|KROSTALY|EF|Maps 1-2 Kills|28.5|27.74|46|O|no (shadow)|vlr.gg maps 28+18 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|VdekJeNN|PCFIC|Maps 1-2 Kills|28.5|29.66|41|O|no (shadow)|vlr.gg maps 24+17 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|echo|EF|Maps 1-2 Kills|31.5|30.41|42|O|no (shadow)|vlr.gg maps 21+21 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|s0pp|EF|Maps 1-2 Kills|31.5|28.14|36|O|no (shadow)|vlr.gg maps 20+16 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sh0ut|PCFIC|Maps 1-2 Kills|28.5|27.38|51|O|no (shadow)|vlr.gg maps 26+25 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sh1ngo|PCFIC|Maps 1-2 Kills|29.5|32.80|48|O|no (shadow)|vlr.gg maps 27+21 (t+ct and all-tab identities)
+-|VAL|VAL · EF vs PCFIC|sociablee|EF|Maps 1-2 Kills|26.5|24.30|50|O|no (shadow)|vlr.gg maps 30+20 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|BatuJnAX|FUT|Maps 1-2 Kills|23.5|23.24|18|U|no (shadow)|vlr.gg maps 6+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|ComeBack|BBL|Maps 1-2 Kills|32.5|35.49|27|U|no (shadow)|vlr.gg maps 9+18 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Lar0k|BBL|Maps 1-2 Kills|33|35.48|21|U|no (shadow)|vlr.gg maps 5+16 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Loita|BBL|Maps 1-2 Kills|27.5|29.04|26|U|no (shadow)|vlr.gg maps 12+14 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Rose|BBL|Maps 1-2 Kills|23.5|24.54|7|U|no (shadow)|vlr.gg maps 1+6 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|Wo0t|FUT|Maps 1-2 Kills|33.5|35.69|29|U|no (shadow)|vlr.gg maps 15+14 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|aspas|FUT|Maps 1-2 Kills|33.5|35.59|31|U|no (shadow)|vlr.gg maps 15+16 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|hezacoil|FUT|Maps 1-2 Kills|27.5|30.04|35|O|no (shadow)|vlr.gg maps 23+12 (t+ct and all-tab identities)
+-|VAL|VAL · FUT vs BBL|yetujey|FUT|Maps 1-2 Kills|29.5|32.05|26|U|no (shadow)|vlr.gg maps 6+20 (t+ct and all-tab identities)
