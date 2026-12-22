@@ -1,0 +1,202 @@
+{
+ "slate": "2026-12-22",
+ "frozen_utc": "2026-12-22T02:18:52+00:00",
+ "rules": {
+  "agree10": {
+   "name": "Both models agree, both lean >= 10 pts",
+   "n": 3,
+   "legs": [
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "s0pp",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "UNDER",
+     "p_over": 0.3117,
+     "p_over_adj": 0.3117
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "Loita",
+     "market": "Maps 1-3 Kills",
+     "line": 42.5,
+     "side": "OVER",
+     "p_over": 0.6381,
+     "p_over_adj": 0.6381
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "echo",
+     "market": "Maps 1-3 Kills",
+     "line": 47,
+     "side": "UNDER",
+     "p_over": 0.3761,
+     "p_over_adj": 0.3761
+    }
+   ]
+  },
+  "all_under": {
+   "name": "Every leg, under",
+   "n": 8,
+   "legs": [
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "s0pp",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "UNDER",
+     "p_over": 0.3117,
+     "p_over_adj": 0.3117
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "Loita",
+     "market": "Maps 1-3 Kills",
+     "line": 42.5,
+     "side": "UNDER",
+     "p_over": 0.6381,
+     "p_over_adj": 0.6381
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "echo",
+     "market": "Maps 1-3 Kills",
+     "line": 47,
+     "side": "UNDER",
+     "p_over": 0.3761,
+     "p_over_adj": 0.3761
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "Rose",
+     "market": "Maps 1-3 Kills",
+     "line": 34.5,
+     "side": "UNDER",
+     "p_over": 0.569,
+     "p_over_adj": 0.569
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "Lar0k",
+     "market": "Maps 1-3 Kills",
+     "line": 50.5,
+     "side": "UNDER",
+     "p_over": 0.5428,
+     "p_over_adj": 0.5428
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "sociablee",
+     "market": "Maps 1-3 Kills",
+     "line": 39.5,
+     "side": "UNDER",
+     "p_over": 0.4835,
+     "p_over_adj": 0.4835
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "ComeBack",
+     "market": "Maps 1-3 Kills",
+     "line": 49.5,
+     "side": "UNDER",
+     "p_over": 0.5064,
+     "p_over_adj": 0.5064
+    },
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "KROSTALY",
+     "market": "Maps 1-3 Kills",
+     "line": 41.5,
+     "side": "UNDER",
+     "p_over": 0.5009,
+     "p_over_adj": 0.5009
+    }
+   ]
+  },
+  "under_core": {
+   "name": "Under shortlist (both models under, P(over) < 40%, line outside 20-25, PF L10 0.3-0.7, no Maps 1-3 kills)",
+   "n": 0,
+   "legs": []
+  },
+  "agree20": {
+   "name": "Both models agree, both lean >= 20 pts",
+   "n": 0,
+   "legs": []
+  },
+  "hs_side": {
+   "name": "Headshot legs, the model's side",
+   "n": 0,
+   "legs": []
+  },
+  "l10_over": {
+   "name": "Over where the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "l10_hs_over": {
+   "name": "Headshot over where the model leans over and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "lean25_l10_over": {
+   "name": "Over where the model leans over 25+ pts, both models agree and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "top12": {
+   "name": "Daily top-12 shortlist (H8/H16 legs, all rules agree, lean 15+, scored on frozen cell rates, 2 per match)",
+   "n": 1,
+   "legs": [
+    {
+     "match": "VAL \u00b7 BBL vs EF",
+     "player": "s0pp",
+     "market": "Maps 1-3 Kills",
+     "line": 47.5,
+     "side": "UNDER",
+     "p_over": 0.3117,
+     "p_over_adj": 0.3117,
+     "lean": 18.83,
+     "score": 23.0,
+     "rules": [
+      "agree10"
+     ]
+    }
+   ]
+  }
+ },
+ "moba_rules": {
+  "moba_lean20": {
+   "name": "MOBA: model leans >= 20 pts, model's side",
+   "n": 2,
+   "legs": [
+    {
+     "match": "DOTA [NO MARKET] \u00b7 TS vs Z10",
+     "player": "laise",
+     "market": "Maps 1-2 Kills",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.295
+    },
+    {
+     "match": "DOTA \u00b7 MODUS vs KALMY",
+     "player": "panto",
+     "market": "Maps 1-2 Kills",
+     "line": 5,
+     "side": "UNDER",
+     "p_over": 0.2836
+    }
+   ]
+  }
+ },
+ "moba_frozen_utc": "2026-12-22T02:18:52+00:00",
+ "val_rules": {
+  "val_lean20": {
+   "name": "Valorant: model leans >= 20 pts, model's side",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "val_frozen_utc": "2026-12-22T02:18:52+00:00",
+ "comparison": "every leg on the board (the base model's side)",
+ "late_matches": []
+}
