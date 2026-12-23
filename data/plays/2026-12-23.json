@@ -1,0 +1,434 @@
+{
+ "slate": "2026-12-23",
+ "frozen_utc": "2026-12-23T03:09:36+00:00",
+ "rules": {
+  "agree10": {
+   "name": "Both models agree, both lean >= 10 pts",
+   "n": 3,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SquEzxc",
+     "market": "Map 1 Kills",
+     "line": 14.5,
+     "side": "OVER",
+     "p_over": 0.6445,
+     "p_over_adj": 0.7329
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SquEzxc",
+     "market": "Map 1 HS",
+     "line": 4.5,
+     "side": "OVER",
+     "p_over": 0.6033,
+     "p_over_adj": 0.6615
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "kelieN",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "OVER",
+     "p_over": 0.6144,
+     "p_over_adj": 0.6973
+    }
+   ]
+  },
+  "all_under": {
+   "name": "Every leg, under",
+   "n": 20,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SquEzxc",
+     "market": "Map 1 Kills",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.6445,
+     "p_over_adj": 0.7329
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SynyX",
+     "market": "Map 1 Kills",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3799,
+     "p_over_adj": 0.478
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SquEzxc",
+     "market": "Map 1 HS",
+     "line": 4.5,
+     "side": "UNDER",
+     "p_over": 0.6033,
+     "p_over_adj": 0.6615
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "DAN9ARMATURA",
+     "market": "Map 1 Kills",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5978,
+     "p_over_adj": 0.6878
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "tw1sterzaza",
+     "market": "Map 1 Kills",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5738,
+     "p_over_adj": 0.6656
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "tw1sterzaza",
+     "market": "Map 1 HS",
+     "line": 7.5,
+     "side": "UNDER",
+     "p_over": 0.5614,
+     "p_over_adj": 0.6356
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "pleynnn",
+     "market": "Map 1 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.5612,
+     "p_over_adj": 0.6399
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "DAN9ARMATURA",
+     "market": "Map 1 HS",
+     "line": 7.5,
+     "side": "UNDER",
+     "p_over": 0.5572,
+     "p_over_adj": 0.6319
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SynyX",
+     "market": "Map 1 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.4627,
+     "p_over_adj": 0.5439
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "pleynnn",
+     "market": "Map 1 Kills",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4921,
+     "p_over_adj": 0.5945
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "Ryujin",
+     "market": "Map 1 Kills",
+     "line": 15,
+     "side": "UNDER",
+     "p_over": 0.3337,
+     "p_over_adj": 0.449
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "StRoGo",
+     "market": "Map 1 Kills",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3457,
+     "p_over_adj": 0.4455
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "kelieN",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "UNDER",
+     "p_over": 0.6144,
+     "p_over_adj": 0.6973
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "Ryujin",
+     "market": "Map 1 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.4096,
+     "p_over_adj": 0.5037
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "m3wsu",
+     "market": "Map 1 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.5716,
+     "p_over_adj": 0.6618
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "StRoGo",
+     "market": "Map 1 HS",
+     "line": 6,
+     "side": "UNDER",
+     "p_over": 0.4297,
+     "p_over_adj": 0.5127
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "m3wsu",
+     "market": "Map 1 Kills",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.5562,
+     "p_over_adj": 0.6676
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "kelieN",
+     "market": "Map 1 Kills",
+     "line": 14.5,
+     "side": "UNDER",
+     "p_over": 0.5546,
+     "p_over_adj": 0.6661
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "UNDER",
+     "p_over": 0.5107,
+     "p_over_adj": 0.6007
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 Kills",
+     "line": 16,
+     "side": "UNDER",
+     "p_over": 0.5003,
+     "p_over_adj": 0.6223
+    }
+   ]
+  },
+  "under_core": {
+   "name": "Under shortlist (both models under, P(over) < 40%, line outside 20-25, PF L10 0.3-0.7, no Maps 1-3 kills)",
+   "n": 2,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SynyX",
+     "market": "Map 1 Kills",
+     "line": 14,
+     "side": "UNDER",
+     "p_over": 0.3799,
+     "p_over_adj": 0.478
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "StRoGo",
+     "market": "Map 1 Kills",
+     "line": 11.5,
+     "side": "UNDER",
+     "p_over": 0.3457,
+     "p_over_adj": 0.4455
+    }
+   ]
+  },
+  "agree20": {
+   "name": "Both models agree, both lean >= 20 pts",
+   "n": 0,
+   "legs": []
+  },
+  "hs_side": {
+   "name": "Headshot legs, the model's side",
+   "n": 10,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SquEzxc",
+     "market": "Map 1 HS",
+     "line": 4.5,
+     "side": "OVER",
+     "p_over": 0.6033,
+     "p_over_adj": 0.6615
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "tw1sterzaza",
+     "market": "Map 1 HS",
+     "line": 7.5,
+     "side": "OVER",
+     "p_over": 0.5614,
+     "p_over_adj": 0.6356
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "pleynnn",
+     "market": "Map 1 HS",
+     "line": 8.5,
+     "side": "OVER",
+     "p_over": 0.5612,
+     "p_over_adj": 0.6399
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "DAN9ARMATURA",
+     "market": "Map 1 HS",
+     "line": 7.5,
+     "side": "OVER",
+     "p_over": 0.5572,
+     "p_over_adj": 0.6319
+    },
+    {
+     "match": "CS2 \u00b7 LUN vs ELI",
+     "player": "SynyX",
+     "market": "Map 1 HS",
+     "line": 8,
+     "side": "UNDER",
+     "p_over": 0.4627,
+     "p_over_adj": 0.5439
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "kelieN",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "OVER",
+     "p_over": 0.6144,
+     "p_over_adj": 0.6973
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "Ryujin",
+     "market": "Map 1 HS",
+     "line": 8.5,
+     "side": "UNDER",
+     "p_over": 0.4096,
+     "p_over_adj": 0.5037
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "m3wsu",
+     "market": "Map 1 HS",
+     "line": 8,
+     "side": "OVER",
+     "p_over": 0.5716,
+     "p_over_adj": 0.6618
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "StRoGo",
+     "market": "Map 1 HS",
+     "line": 6,
+     "side": "UNDER",
+     "p_over": 0.4297,
+     "p_over_adj": 0.5127
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "OVER",
+     "p_over": 0.5107,
+     "p_over_adj": 0.6007
+    }
+   ]
+  },
+  "l10_over": {
+   "name": "Over where the last-10 hit rate is 0.8+",
+   "n": 2,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "OVER",
+     "p_over": 0.5107,
+     "p_over_adj": 0.6007
+    },
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 Kills",
+     "line": 16,
+     "side": "OVER",
+     "p_over": 0.5003,
+     "p_over_adj": 0.6223
+    }
+   ]
+  },
+  "l10_hs_over": {
+   "name": "Headshot over where the model leans over and the last-10 hit rate is 0.8+",
+   "n": 1,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 WW vs Y27",
+     "player": "tried",
+     "market": "Map 1 HS",
+     "line": 7,
+     "side": "OVER",
+     "p_over": 0.5107,
+     "p_over_adj": 0.6007
+    }
+   ]
+  },
+  "lean25_l10_over": {
+   "name": "Over where the model leans over 25+ pts, both models agree and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "top12": {
+   "name": "Daily top-12 shortlist (H8/H16 legs, all rules agree, lean 15+, scored on frozen cell rates, 2 per match)",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "moba_rules": {
+  "moba_lean20": {
+   "name": "MOBA: model leans >= 20 pts, model's side",
+   "n": 2,
+   "legs": [
+    {
+     "match": "DOTA \u00b7 ICxI vs MODUS",
+     "player": "panto",
+     "market": "Maps 1-2 Kills",
+     "line": 6,
+     "side": "UNDER",
+     "p_over": 0.216
+    },
+    {
+     "match": "DOTA \u00b7 ICxI vs MODUS",
+     "player": "Antares",
+     "market": "Maps 1-2 Kills",
+     "line": 10.5,
+     "side": "OVER",
+     "p_over": 0.7766
+    }
+   ]
+  }
+ },
+ "moba_frozen_utc": "2026-12-23T03:09:36+00:00",
+ "val_rules": {
+  "val_lean20": {
+   "name": "Valorant: model leans >= 20 pts, model's side",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "val_frozen_utc": "2026-12-23T03:09:36+00:00",
+ "comparison": "every leg on the board (the base model's side)",
+ "late_matches": []
+}
