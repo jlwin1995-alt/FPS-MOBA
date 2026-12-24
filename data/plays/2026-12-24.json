@@ -1,0 +1,225 @@
+{
+ "slate": "2026-12-24",
+ "frozen_utc": "2026-12-24T03:42:27+00:00",
+ "rules": {
+  "agree10": {
+   "name": "Both models agree, both lean >= 10 pts",
+   "n": 0,
+   "legs": []
+  },
+  "all_under": {
+   "name": "Every leg, under",
+   "n": 10,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "StRoGo",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.4211,
+     "p_over_adj": 0.5537
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "StRoGo",
+     "market": "Maps 1-2 Kills",
+     "line": 24.5,
+     "side": "UNDER",
+     "p_over": 0.4313,
+     "p_over_adj": 0.5951
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "tried",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "UNDER",
+     "p_over": 0.5649,
+     "p_over_adj": 0.694
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "Ryujin",
+     "market": "Maps 1-2 Kills",
+     "line": 28.5,
+     "side": "UNDER",
+     "p_over": 0.4383,
+     "p_over_adj": 0.6133
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "kelieN",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.5459,
+     "p_over_adj": 0.6788
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "kelieN",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5368,
+     "p_over_adj": 0.7063
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "Ryujin",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4703,
+     "p_over_adj": 0.609
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "m3wsu",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.5156,
+     "p_over_adj": 0.6586
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "tried",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "UNDER",
+     "p_over": 0.4856,
+     "p_over_adj": 0.6746
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "m3wsu",
+     "market": "Maps 1-2 Kills",
+     "line": 29.5,
+     "side": "UNDER",
+     "p_over": 0.5119,
+     "p_over_adj": 0.6874
+    }
+   ]
+  },
+  "under_core": {
+   "name": "Under shortlist (both models under, P(over) < 40%, line outside 20-25, PF L10 0.3-0.7, no Maps 1-3 kills)",
+   "n": 0,
+   "legs": []
+  },
+  "agree20": {
+   "name": "Both models agree, both lean >= 20 pts",
+   "n": 0,
+   "legs": []
+  },
+  "hs_side": {
+   "name": "Headshot legs, the model's side",
+   "n": 5,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "StRoGo",
+     "market": "Maps 1-2 HS",
+     "line": 13,
+     "side": "UNDER",
+     "p_over": 0.4211,
+     "p_over_adj": 0.5537
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "tried",
+     "market": "Maps 1-2 HS",
+     "line": 13.5,
+     "side": "OVER",
+     "p_over": 0.5649,
+     "p_over_adj": 0.694
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "kelieN",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "OVER",
+     "p_over": 0.5459,
+     "p_over_adj": 0.6788
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "Ryujin",
+     "market": "Maps 1-2 HS",
+     "line": 15.5,
+     "side": "UNDER",
+     "p_over": 0.4703,
+     "p_over_adj": 0.609
+    },
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "m3wsu",
+     "market": "Maps 1-2 HS",
+     "line": 17,
+     "side": "OVER",
+     "p_over": 0.5156,
+     "p_over_adj": 0.6586
+    }
+   ]
+  },
+  "l10_over": {
+   "name": "Over where the last-10 hit rate is 0.8+",
+   "n": 1,
+   "legs": [
+    {
+     "match": "CS2 \u00b7 ELI vs WW",
+     "player": "tried",
+     "market": "Maps 1-2 Kills",
+     "line": 33.5,
+     "side": "OVER",
+     "p_over": 0.4856,
+     "p_over_adj": 0.6746
+    }
+   ]
+  },
+  "l10_hs_over": {
+   "name": "Headshot over where the model leans over and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "lean25_l10_over": {
+   "name": "Over where the model leans over 25+ pts, both models agree and the last-10 hit rate is 0.8+",
+   "n": 0,
+   "legs": []
+  },
+  "top12": {
+   "name": "Daily top-12 shortlist (H8/H16 legs, all rules agree, lean 15+, scored on frozen cell rates, 2 per match)",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "moba_rules": {
+  "moba_lean20": {
+   "name": "MOBA: model leans >= 20 pts, model's side",
+   "n": 1,
+   "legs": [
+    {
+     "match": "DOTA \u00b7 CH vs Na`Vi",
+     "player": "Ainkrad",
+     "market": "Maps 1-2 Kills",
+     "line": 11.5,
+     "side": "OVER",
+     "p_over": 0.729
+    }
+   ]
+  }
+ },
+ "moba_frozen_utc": "2026-12-24T03:42:27+00:00",
+ "val_rules": {
+  "val_lean20": {
+   "name": "Valorant: model leans >= 20 pts, model's side",
+   "n": 0,
+   "legs": []
+  }
+ },
+ "val_frozen_utc": "2026-12-24T03:42:27+00:00",
+ "comparison": "every leg on the board (the base model's side)",
+ "late_matches": []
+}

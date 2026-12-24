@@ -1,0 +1,130 @@
+{
+ "slate": "2026-12-24",
+ "variant": "vetosim",
+ "registered": false,
+ "source": "FPS_Player_Model_2026-12-24_vetosim_SHADOW.xlsx",
+ "built": "2026-12-24 03:35",
+ "matches": {
+  "CS2 \u00b7 ELI vs WW": {
+   "maps": [
+    "Dust2",
+    "Mirage",
+    "Ancient"
+   ],
+   "pick1": "Dust2 85%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  }
+ },
+ "rows": [
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "kelieN",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.01,
+   "P(over)": 0.5459,
+   "P(over) adj": 0.6788,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "kelieN",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 30.1,
+   "P(over)": 0.5368,
+   "P(over) adj": 0.7063,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "m3wsu",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 17.68,
+   "P(over)": 0.5156,
+   "P(over) adj": 0.6586,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "m3wsu",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 29.69,
+   "P(over)": 0.5119,
+   "P(over) adj": 0.6874,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "Ryujin",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 15.18,
+   "P(over)": 0.4703,
+   "P(over) adj": 0.609,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "Ryujin",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.54,
+   "P(over)": 0.4383,
+   "P(over) adj": 0.6133,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "StRoGo",
+   "Market": "Maps 1-2 HS",
+   "Line": 13,
+   "Proj": 12.72,
+   "P(over)": 0.4211,
+   "P(over) adj": 0.5537,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "StRoGo",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 23.51,
+   "P(over)": 0.4313,
+   "P(over) adj": 0.5951,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "tried",
+   "Market": "Maps 1-2 HS",
+   "Line": 13.5,
+   "Proj": 14.17,
+   "P(over)": 0.5649,
+   "P(over) adj": 0.694,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 ELI vs WW",
+   "Player": "tried",
+   "Market": "Maps 1-2 Kills",
+   "Line": 33.5,
+   "Proj": 33.25,
+   "P(over)": 0.4856,
+   "P(over) adj": 0.6746,
+   "Maps used": "Dust2 / Mirage",
+   "Rounds used": "21.5 / 21.5"
+  }
+ ]
+}

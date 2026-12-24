@@ -1,0 +1,209 @@
+{
+ "captured_utc": "2026-12-24T03:42:28+00:00",
+ "counts": {
+  "same": 22,
+  "moved": 0,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "kelieN",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "kelieN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "m3wsu",
+   "market": "Maps 1-2 HS",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "m3wsu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "Ryujin",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "Ryujin",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "StRoGo",
+   "market": "Maps 1-2 HS",
+   "frozen": 13,
+   "board": 13.0,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "StRoGo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "tried",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "tried",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33.5,
+   "board": 33.5,
+   "status": "same",
+   "start": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Htrd",
+   "market": "Maps 1-2 Kills",
+   "frozen": 5.5,
+   "board": 5.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "WoE",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": 12.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "daze",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "gotthejuice",
+   "market": "Maps 1-2 Kills",
+   "frozen": 18,
+   "board": 18.0,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Niku",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "pma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12,
+   "board": 12.0,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs LEGION",
+   "player": "aik",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7,
+   "board": 7.0,
+   "status": "same",
+   "start": "2026-12-24T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs LEGION",
+   "player": "mrls",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-24T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs LEGION",
+   "player": "Rain",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2026-12-24T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs LEGION",
+   "player": "Rincyq",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17,
+   "board": 17.0,
+   "status": "same",
+   "start": "2026-12-24T13:00:00+00:00"
+  }
+ ]
+}

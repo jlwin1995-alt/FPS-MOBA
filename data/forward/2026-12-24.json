@@ -1,0 +1,345 @@
+{
+ "slate": "2026-12-24",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-24T03:42:29+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.729,
+   "p_adj": 0.729,
+   "lean": 22.9,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4634
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "tried",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.5649,
+   "p_adj": 0.694,
+   "lean": 6.5,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5067
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "kelieN",
+   "market": "Maps 1-2 HS",
+   "line": 15.5,
+   "side": "OVER",
+   "p_over": 0.5459,
+   "p_adj": 0.6788,
+   "lean": 4.6,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5067
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "m3wsu",
+   "market": "Maps 1-2 HS",
+   "line": 17,
+   "side": "OVER",
+   "p_over": 0.5156,
+   "p_adj": 0.6586,
+   "lean": 1.6,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5067
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "StRoGo",
+   "market": "Maps 1-2 HS",
+   "line": 13,
+   "side": "UNDER",
+   "p_over": 0.4211,
+   "p_adj": 0.5537,
+   "lean": 7.9,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 1,
+   "score": 1,
+   "cell": 0.4941
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "line": 6.5,
+   "side": "OVER",
+   "p_over": 0.6422,
+   "p_adj": 0.6422,
+   "lean": 14.2,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  }
+ ],
+ "lean6": [
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.729,
+   "p_adj": 0.729,
+   "lean": 22.9,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4634
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "line": 6.5,
+   "side": "OVER",
+   "p_over": 0.6422,
+   "p_adj": 0.6422,
+   "lean": 14.2,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Htrd",
+   "market": "Maps 1-2 Kills",
+   "line": 5.5,
+   "side": "OVER",
+   "p_over": 0.6207,
+   "p_adj": 0.6207,
+   "lean": 12.1,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "WoE",
+   "market": "Maps 1-2 Kills",
+   "line": 12.5,
+   "side": "OVER",
+   "p_over": 0.6021,
+   "p_adj": 0.6021,
+   "lean": 10.2,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Niku",
+   "market": "Maps 1-2 Kills",
+   "line": 17.5,
+   "side": "UNDER",
+   "p_over": 0.4114,
+   "p_adj": 0.4114,
+   "lean": 8.9,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "StRoGo",
+   "market": "Maps 1-2 HS",
+   "line": 13,
+   "side": "UNDER",
+   "p_over": 0.4211,
+   "p_adj": 0.5537,
+   "lean": 7.9,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 1,
+   "score": 1,
+   "cell": 0.4941
+  }
+ ],
+ "h18": [],
+ "all_legs": 22,
+ "variant_1pm": [
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.729,
+   "p_adj": 0.729,
+   "lean": 22.9,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4634
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "tried",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.5649,
+   "p_adj": 0.694,
+   "lean": 6.5,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5067
+  },
+  {
+   "match": "CS2 \u00b7 ELI vs WW",
+   "player": "kelieN",
+   "market": "Maps 1-2 HS",
+   "line": 15.5,
+   "side": "OVER",
+   "p_over": 0.5459,
+   "p_adj": 0.6788,
+   "lean": 4.6,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5067
+  },
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "line": 6.5,
+   "side": "OVER",
+   "p_over": 0.6422,
+   "p_adj": 0.6422,
+   "lean": 14.2,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  },
+  {
+   "match": "DOTA \u00b7 YeS vs LEGION",
+   "player": "mrls",
+   "market": "Maps 1-2 Kills",
+   "line": 7.5,
+   "side": "UNDER",
+   "p_over": 0.4317,
+   "p_adj": 0.4317,
+   "lean": 6.8,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "DOTA \u00b7 CH vs Na`Vi",
+   "player": "Ainkrad",
+   "market": "Maps 1-2 Kills",
+   "line": 11.5,
+   "side": "OVER",
+   "p_over": 0.729,
+   "p_adj": 0.729,
+   "lean": 22.9,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4634
+  }
+ ]
+}
