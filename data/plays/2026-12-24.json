@@ -221,5 +221,46 @@
  },
  "val_frozen_utc": "2026-12-24T03:42:27+00:00",
  "comparison": "every leg on the board (the base model's side)",
- "late_matches": []
+ "late_matches": [],
+ "dota_rules": {
+  "dota_line": {
+   "name": "Dota: over below 6.5, under from 16.5 (the line's size alone)",
+   "n": 4,
+   "legs": [
+    {
+     "match": "DOTA \u00b7 CH vs Na`Vi",
+     "player": "Htrd",
+     "market": "Maps 1-2 Kills",
+     "line": 5.5,
+     "side": "OVER",
+     "p_over": 0.6207
+    },
+    {
+     "match": "DOTA \u00b7 CH vs Na`Vi",
+     "player": "Niku",
+     "market": "Maps 1-2 Kills",
+     "line": 17.5,
+     "side": "UNDER",
+     "p_over": 0.4114
+    },
+    {
+     "match": "DOTA \u00b7 CH vs Na`Vi",
+     "player": "gotthejuice",
+     "market": "Maps 1-2 Kills",
+     "line": 18,
+     "side": "UNDER",
+     "p_over": 0.5188
+    },
+    {
+     "match": "DOTA \u00b7 YeS vs LEGION",
+     "player": "Rincyq",
+     "market": "Maps 1-2 Kills",
+     "line": 17,
+     "side": "UNDER",
+     "p_over": 0.5684
+    }
+   ]
+  }
+ },
+ "dota_frozen_utc": "2026-12-24T06:59:49+00:00"
 }

@@ -23,6 +23,7 @@ const Rules = (() => {
     {id: "lean25_l10_over", h: "H17", name: "Over: the model leans over 25+ points, both models agree on over, and the PrizePicks last-10 hit rate is 0.8 or more", side: () => "OVER", scope: fps,
       test: r => nn(r.po) && nn(r.poAdj) && nn(r.l10) && r.po >= 0.75 - 1e-9 && r.poAdj >= 0.5 && r.l10 >= 0.8},
     {id: "val_lean20", h: "H19", name: "Valorant: the model leans 20+ points, its own side", side: modelSide, scope: r => r.title === "VAL", test: r => nn(r.po) && Math.abs(r.po - 0.5) >= 0.20 - 1e-9},
+    {id: "dota_line", h: "H20", name: "Dota: over below 6.5, under from 16.5 (the line's size alone)", side: r => (r.line < 6.5 ? "OVER" : "UNDER"), scope: r => r.title === "DOTA" && !String(r.match || "").includes("NO MARKET"), test: r => nn(r.line) && (r.line < 6.5 || r.line >= 16.5)},
     {id: "moba_lean20", h: "H14", name: "MOBA: the model leans 20+ points, its own side", side: modelSide, scope: r => !fps(r), test: r => nn(r.po) && Math.abs(r.po - 0.5) >= 0.20 - 1e-9},
   ];
 
@@ -34,7 +35,7 @@ const Rules = (() => {
     for (const r of rows) {
       const v = view(r);
       if (!fps(r) || !nn(v.po) || !nn(v.poAdj) || !r.market) continue;
-      const rs = list.filter(x => x.scope(r) && x.test(r)).filter(x => x.id !== "all_under" && x.id !== "val_lean20");   // val_lean20 (H19) is a rule of its own family and feeds no other rule
+      const rs = list.filter(x => x.scope(r) && x.test(r)).filter(x => x.id !== "all_under" && x.id !== "val_lean20" && x.id !== "dota_line");   // val_lean20 (H19) is a rule of its own family and feeds no other rule
       const sides = new Set(rs.map(x => x.side(r)));
       if (sides.size !== 1 || !rs.some(x => x.id === "agree10" || x.id === "l10_hs_over")) continue;
       const side = [...sides][0], lean = Math.abs(v.po - 0.5) * 100;

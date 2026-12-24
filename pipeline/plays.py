@@ -6,7 +6,7 @@ Reads the slate's frozen Log (projections as values at default settings) and app
 its commit time is the record that the selection was made before play. Settling never rewrites it.
 """
 import argparse, datetime as dt, json, os
-from .evaluate import RULES, MOBA_RULES, VAL_RULES, SLATE_RULES
+from .evaluate import RULES, MOBA_RULES, VAL_RULES, DOTA_RULES, SLATE_RULES
 
 
 def select(log_rows):
@@ -89,6 +89,35 @@ def add_rules(slate, site="site", out="data/plays"):
     return path, {rid: sel[rid]["n"] for rid in missing}
 
 
+def select_dota(moba_rows):
+    """The Dota line-size rule(s) (DOTA_RULES) over a slate's MOBA log rows: Dota legs only, the side set by the line's size (needs no model value)."""
+    out = {}
+    for rid, rule in DOTA_RULES.items():
+        legs = []
+        for r in moba_rows:
+            if rule["test"](r["Line"], match=r["Match"], market=r.get("Market")):
+                legs.append(dict(match=r["Match"], player=r["Player"], market=r["Market"], line=r["Line"], side=rule["side"](r["Line"]), p_over=r.get("P(over)")))
+        legs.sort(key=lambda l: (l["match"], l["line"]))
+        out[rid] = dict(name=rule["name"], n=len(legs), legs=legs)
+    return out
+
+
+def add_dota(slate, site="site", out="data/plays"):
+    """Add the Dota line-size rule to a plays file that has none (a slate frozen before it existed, still before the first Dota start). Everything already in the file is left as it is."""
+    path = f"{out}/{slate}.json"
+    with open(path, encoding="utf-8") as f:
+        res = json.load(f)
+    if "dota_rules" in res:
+        return path, None
+    with open(f"{site}/data/log/{slate}.json", encoding="utf-8") as f:
+        log = json.load(f)
+    res["dota_rules"] = select_dota(log.get("moba", []))
+    res["dota_frozen_utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(res, f, indent=1)
+    return path, {k: v["n"] for k, v in res["dota_rules"].items()}
+
+
 def select_val(fps_rows):
     """The Valorant rules (VAL_RULES) over a slate's FPS log rows: VAL legs only, the model's own side."""
     out = {}
@@ -144,14 +173,14 @@ def freeze(slate, site="site", out="data/plays", force=False):
         full = json.load(f)
     log = full["fps"]
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-    res = dict(slate=slate, frozen_utc=now, rules=select(log), moba_rules=select_moba(full.get("moba", [])), moba_frozen_utc=now, val_rules=select_val(log), val_frozen_utc=now, comparison="every leg on the board (the base model's side)",
+    res = dict(slate=slate, frozen_utc=now, rules=select(log), moba_rules=select_moba(full.get("moba", [])), moba_frozen_utc=now, val_rules=select_val(log), val_frozen_utc=now, dota_rules=select_dota(full.get("moba", [])), dota_frozen_utc=now, comparison="every leg on the board (the base model's side)",
                late_matches=late_matches(slate, now, site))
     for m in res["late_matches"]:
         print(f"WARNING {m['match']} started {m['minutes_before_freeze']} min before the freeze ({m['start_utc']} UTC): its plays are not a clean pre-play record")
     os.makedirs(out, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(res, f, indent=1)
-    return path, {k: v["n"] for k, v in {**res["rules"], **res["moba_rules"], **res["val_rules"]}.items()}
+    return path, {k: v["n"] for k, v in {**res["rules"], **res["moba_rules"], **res["val_rules"], **res["dota_rules"]}.items()}
 
 
 def main():
@@ -160,6 +189,7 @@ def main():
     ap.add_argument("--site", default="site")
     ap.add_argument("--out", default="data/plays")
     ap.add_argument("--add-moba", action="store_true", help="add the MOBA rules to an existing plays file, leaving what it holds untouched")
+    ap.add_argument("--add-dota", action="store_true", help="add the Dota line-size rule to an existing plays file, leaving what it holds untouched")
     ap.add_argument("--add-val", action="store_true", help="add the Valorant rules to an existing plays file, leaving what it holds untouched")
     ap.add_argument("--mark-late", action="store_true", help="record in an existing plays file which matches had started before its freeze")
     ap.add_argument("--add-rules", action="store_true", help="add the FPS rules the file lacks, leaving the ones it holds untouched")
@@ -172,6 +202,10 @@ def main():
     if a.add_rules:
         path, counts = add_rules(a.slate, a.site, a.out)
         print(path, counts if counts is not None else "no rule missing: left as it is")
+        return
+    if a.add_dota:
+        path, counts = add_dota(a.slate, a.site, a.out)
+        print(path, counts if counts is not None else "Dota rule already in the file: left as it is")
         return
     if a.add_val:
         path, counts = add_val(a.slate, a.site, a.out)

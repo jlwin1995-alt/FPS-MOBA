@@ -41,7 +41,7 @@ try {
   const key = (m, p, k) => `${m}|${p}|${k}`;
   const rows = [
     ...F.legs.map(g => ({k: key(g.match, g.player, g.market), match: g.match, player: g.player, title: g.title, po: g.out.p_over, poAdj: g.out.p_over_adj, line: g.line, market: g.market, l10: g.l10})),
-    ...Mo.legs.map(g => ({k: key(g.match, g.player, g.market), title: g.match.startsWith("DOTA") ? "DOTA" : "LOL", po: g.out.p_over, poAdj: null, line: g.line, market: g.market, l10: g.l10})),
+    ...Mo.legs.map(g => ({k: key(g.match, g.player, g.market), title: g.match.startsWith("DOTA") ? "DOTA" : "LOL", match: g.match, po: g.out.p_over, poAdj: null, line: g.line, market: g.market, l10: g.l10})),
   ];
   if (plays.rules && plays.rules.top12) {                              // H18: the slate-level shortlist the site mirrors must be exactly the frozen top 12
     const want = new Map(plays.rules.top12.legs.map(l => [key(l.match, l.player, l.market), l.side]));
@@ -51,7 +51,7 @@ try {
     for (const k of got.keys()) if (!want.has(k)) { bad++; if (bad <= 15) console.error(`RULE top12: site shows ${k}, not in the frozen plays`); }
   }
   for (const rule of RULES.list) {
-    const frozen = (plays.rules && plays.rules[rule.id]) || (plays.moba_rules && plays.moba_rules[rule.id]) || (plays.val_rules && plays.val_rules[rule.id]);
+    const frozen = (plays.rules && plays.rules[rule.id]) || (plays.moba_rules && plays.moba_rules[rule.id]) || (plays.val_rules && plays.val_rules[rule.id]) || (plays.dota_rules && plays.dota_rules[rule.id]);
     if (!frozen) continue;                                             // a slate frozen before this rule existed
     const want = new Map(frozen.legs.map(l => [key(l.match, l.player, l.market), l.side]));
     const got = new Map(rows.filter(r => rule.scope(r) && rule.test(r)).map(r => [r.k, rule.side(r)]));

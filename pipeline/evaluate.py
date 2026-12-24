@@ -38,6 +38,7 @@ HSOVER_AFTER = "2026-11-13"         # H16 (headshot overs where the last-10 hit 
 LEAN25_AFTER = "2026-11-14"         # H17 (strong-lean overs with last-10 0.8+) was declared 2026-11-15 after reading the settled legs of 2026-10-16..11-14, so only slates after 2026-11-14 test it
 TOP12_AFTER = "2026-11-17"          # H18 (the daily top-12 shortlist) was declared 2026-11-18 after a look at the settled legs and rule records of 2026-10-16..11-17, so only slates after 2026-11-17 test it
 VAL20_AFTER = "2026-12-17"          # H19 (Valorant legs where the model leans >= 20 points) was declared 2026-12-18 after reading the 351 settled VAL legs of 2026-10-16..12-17, so only slates after 2026-12-17 test it
+DOTALINE_AFTER = "2026-12-23"       # H20 (Dota line-size rule) was declared 2026-12-24 after reading the 1,083 settled Dota legs of 2026-10-22..12-23, so only slates after 2026-12-23 test it
 SIDE_AFTER = "2026-10-17"          # H7 was written after this slate: only later slates can test it
 
 
@@ -94,6 +95,20 @@ def val_lean20(po, title=None, **_):
 
 
 VAL_RULES = {"val_lean20": dict(name="Valorant: model leans >= 20 pts, model's side", test=val_lean20, after=VAL20_AFTER)}
+
+def dota_line_side(line):
+    """Play rule 'dota_line' (H20, declared 2026-12-24; Dota legs only): the side is set by the size of the line alone, not by the model: OVER when the line is below 6.5, UNDER when it is 16.5 or more, no play between.
+    Read off the settled Dota legs of 2026-10-22..12-23 (177 of 294, 60.2%, match-clustered interval 54.8-65.5%; by period 63%, 49%, 65%). The cut points were chosen after seeing the data, so it is a test and not a finding."""
+    if line is None:
+        return None
+    return "OVER" if line < 6.5 else ("UNDER" if line >= 16.5 else None)
+
+
+def dota_line(line, match="", market=None, **_):
+    return str(match).startswith("DOTA") and "NO MARKET" not in str(match) and (market is None or "Kills" in market) and dota_line_side(line) is not None
+
+
+DOTA_RULES = {"dota_line": dict(name="Dota: over below 6.5, under from 16.5 (the line's size alone)", test=dota_line, side=dota_line_side, after=DOTALINE_AFTER)}
 
 MOBA_RULES = {"moba_lean20": dict(name="MOBA: model leans >= 20 pts, model's side", test=moba_lean20, after=MOBA20_AFTER)}
 
@@ -207,6 +222,7 @@ HYPOTHESES = [
     dict(id="H15", name="The model's side on headshot legs clears breakeven", metric="hit rate of the base model's side on every headshot leg - flex breakeven", claim=">0", null=0, after=HS_AFTER),
     dict(id="H16", name="Headshot overs with last-10 0.8+ and a model over lean clear breakeven", metric="hit rate of 'over' on headshot legs where P(over) >= 50% and the PrizePicks last-10 hit rate is 0.8 or more - flex breakeven", claim=">0", null=0, after=HSOVER_AFTER),
     dict(id="H19", name="Valorant model-lean 20+ legs clear breakeven", metric="hit rate of the model's side on Valorant legs where P(over) is 20 or more points from 50% - flex breakeven", claim=">0", null=0, after=VAL20_AFTER),
+    dict(id="H20", name="Dota line-size rule clears breakeven", metric="hit rate of over on Dota legs with a line below 6.5 and under on legs with a line of 16.5 or more - flex breakeven", claim=">0", null=0, after=DOTALINE_AFTER),
     dict(id="H17", name="Strong-lean overs with last-10 0.8+ clear breakeven", metric="hit rate of 'over' on legs where P(over) >= 75%, the round-differential model also calls over and the PrizePicks last-10 hit rate is 0.8 or more - flex breakeven", claim=">0", null=0, after=LEAN25_AFTER),
     dict(id="H18", name="The daily top-12 shortlist clears breakeven", metric="hit rate of the shortlist's side (the side all rules on the leg agree on) over the 12 legs a fixed score picks each slate - flex breakeven", claim=">0", null=0, after=TOP12_AFTER),
 ]
@@ -547,6 +563,9 @@ def summarise(rows, mrows, moba=None):
     if "val_lean20" in vr:
         hyp["H19"] = (vr["val_lean20"]["est"], vr["val_lean20"]["n"], MIN_LEGS // 4)
         out["val_rules"] = {k: {a: b for a, b in v.items() if a != "est"} for k, v in vr.items()}
+    dr = dota_rules(moba) if moba else {}
+    if "dota_line" in dr:
+        hyp["H20"] = (dr["dota_line"]["est"], dr["dota_line"]["n"], MIN_LEGS // 4)
     mr = moba_rules(moba) if moba else {}
     if "moba_lean20" in mr:
         hyp["H14"] = (mr["moba_lean20"]["est"], mr["moba_lean20"]["n"], MIN_LEGS // 4)
@@ -600,10 +619,26 @@ def val_rules(rows):
     return out
 
 
+def dota_rules(rows):
+    """-> {rule id: stats + 'est'}: the rule's side (set by the line's size) on settled Dota legs it selects (pushes dropped), clustered by match."""
+    out, be = {}, max(BREAKEVEN.values())
+    for rid, rule in DOTA_RULES.items():
+        sel = [r for r in rows if r["act"] != r["line"] and rule["test"](r["line"], match=r["match"])]
+        if not sel:
+            continue
+        h = [1.0 if (rule["side"](r["line"]) == "OVER") == (r["act"] > r["line"]) else 0.0 for r in sel]
+        c = [r["cluster"] for r in sel]
+        er = est(lambda ix, h=h: sum(h[i] for i in ix) / len(ix) - be, c, len(h))
+        rt = sum(h) / len(h)
+        out[rid] = dict(name=rule["name"], n=len(h), hits=int(sum(h)), rate=round(rt, 4), wilson=wilson(int(sum(h)), len(h)), clustered_ci=None if er["ci"] is None else [round(er["ci"][0] + be, 4), round(er["ci"][1] + be, 4)],
+                        headroom=round(rt - be, 4), legs_to_confirm=None if rt <= be else int((1.96 * 0.5 / (rt - be)) ** 2) + 1, est=er, matches=len(set(c)))
+    return out
+
+
 def summarise_moba(rows):
     n = len(rows)
     out = dict(n_settled=n)
-    out["rules"] = {k: {a: b for a, b in v.items() if a != "est"} for k, v in moba_rules(rows).items()}
+    out["rules"] = {k: {a: b for a, b in v.items() if a != "est"} for k, v in {**moba_rules(rows), **dota_rules(rows)}.items()}
     mae = lambda f: (lambda xs: round(sum(xs) / len(xs), 4) if xs else None)([abs(f(r) - r["act"]) for r in rows if f(r) is not None])
     out.update(mae_line=mae(lambda r: r["line"]), mae_proj=mae(lambda r: r["proj"]), mae_naive=mae(lambda r: r["naive"]))
     if n < 30:
@@ -612,7 +647,7 @@ def summarise_moba(rows):
 
 
 # ----------------------------------------------------------------------------------------------- rolling breakdown by rule
-RULE_ORDER = [("agree10", "H8"), ("all_under", "H10"), ("under_core", "H11"), ("l10_over", "H12"), ("agree20", "H13"), ("hs_side", "H15"), ("l10_hs_over", "H16"), ("lean25_l10_over", "H17"), ("moba_lean20", "H14"), ("val_lean20", "H19")]
+RULE_ORDER = [("agree10", "H8"), ("all_under", "H10"), ("under_core", "H11"), ("l10_over", "H12"), ("agree20", "H13"), ("hs_side", "H15"), ("l10_hs_over", "H16"), ("lean25_l10_over", "H17"), ("moba_lean20", "H14"), ("val_lean20", "H19"), ("dota_line", "H20")]
 CUTS = [("All legs", lambda x: True), ("Over calls", lambda x: x["side"] == "OVER"), ("Under calls", lambda x: x["side"] == "UNDER"), ("Kills", lambda x: x["kind"] == "Kills"), ("Headshots", lambda x: x["kind"] == "HS"),
         ("Kills · over", lambda x: x["kind"] == "Kills" and x["side"] == "OVER"), ("Kills · under", lambda x: x["kind"] == "Kills" and x["side"] == "UNDER"),
         ("Headshots · over", lambda x: x["kind"] == "HS" and x["side"] == "OVER"), ("Headshots · under", lambda x: x["kind"] == "HS" and x["side"] == "UNDER")]
@@ -645,14 +680,21 @@ def rule_legs(stored):
                 if rule["test"](r["po"]):
                     side = "OVER" if r["po"] >= 0.5 else "UNDER"
                     out[rid].append(dict(slate=s, hit=(side == "OVER") == over, side=side, kind="Kills"))
+        for r in stored[s]["moba"]:
+            if r["act"] == r["line"]:
+                continue
+            for rid, rule in DOTA_RULES.items():
+                if rule["test"](r["line"], match=r["match"]):
+                    side = rule["side"](r["line"])
+                    out[rid].append(dict(slate=s, hit=(side == "OVER") == (r["act"] > r["line"]), side=side, kind="Kills"))
     return out
 
 
 def breakdown(stored):
     """Per rule: the hit rate in total and by call side and prop type, over its forward test slates, the last 10 and last 5 of them, and (descriptive) over every slate."""
     legs = rule_legs(stored)
-    afters = {**{rid: rule["after"] for rid, rule in RULES.items()}, **{rid: rule["after"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["after"] for rid, rule in VAL_RULES.items()}}
-    names = {**{rid: rule["name"] for rid, rule in RULES.items()}, **{rid: rule["name"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["name"] for rid, rule in VAL_RULES.items()}}
+    afters = {**{rid: rule["after"] for rid, rule in RULES.items()}, **{rid: rule["after"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["after"] for rid, rule in VAL_RULES.items()}, **{rid: rule["after"] for rid, rule in DOTA_RULES.items()}}
+    names = {**{rid: rule["name"] for rid, rule in RULES.items()}, **{rid: rule["name"] for rid, rule in MOBA_RULES.items()}, **{rid: rule["name"] for rid, rule in VAL_RULES.items()}, **{rid: rule["name"] for rid, rule in DOTA_RULES.items()}}
     out = []
     for rid, h in RULE_ORDER:
         after = afters[rid]
@@ -719,6 +761,7 @@ def run(slates, site="site", results_dir="data/results", imports="data/imports",
     fwd14 = [s for s in stored if s > MOBA20_AFTER]
     fwd15 = [s for s in stored if s > HS_AFTER]
     fwd19 = [s for s in stored if s > VAL20_AFTER]
+    fwd20 = [s for s in stored if s > DOTALINE_AFTER]
     fwd16 = [s for s in stored if s > HSOVER_AFTER]
     fwd17 = [s for s in stored if s > LEAN25_AFTER]
 
@@ -743,6 +786,7 @@ def run(slates, site="site", results_dir="data/results", imports="data/imports",
                             lean25_forward=dict(slates=fwd17, summary=(lambda x: x and dict(rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H17"]))(pooled(fwd17))) if fwd17 else None, lean25_after=LEAN25_AFTER,
                             val_all=(pooled(sorted(stored)) or {}).get("val_rules"),
                             val_forward=dict(slates=fwd19, summary=(lambda x: x and dict(rules=x.get("val_rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H19"]))(pooled(fwd19))) if fwd19 else None, val_after=VAL20_AFTER,
+                            dota_line_forward=dict(slates=fwd20, summary=(lambda x: x and dict(rules={k: v for k, v in ((x.get("moba") or {}).get("rules") or {}).items() if k == "dota_line"}, hypotheses=[h for h in x["hypotheses"] if h["id"] == "H20"]))(pooled(fwd20))) if fwd20 else None, dota_line_after=DOTALINE_AFTER,
                             hs_forward=dict(slates=fwd15, summary=(lambda x: x and dict(rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] == "H15"]))(pooled(fwd15))) if fwd15 else None,
                             forward=dict(slates=fwd, summary=(lambda x: x and dict(side=x.get("side"), rules=x.get("rules"), hypotheses=[h for h in x["hypotheses"] if h["id"] in ("H7", "H8")]))(pooled(fwd))) if fwd else None))
     report["breakdown"] = breakdown(stored)
