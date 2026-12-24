@@ -1,0 +1,42 @@
+[
+ {
+  "match": "DOTA · KALMY vs TS.A",
+  "player": "GH",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota · no game between these teams on 12-23 (match not played; Kalmychata has no 12-23 game in its OpenDota team history)",
+  "reason": "builder: match not played",
+  "line": 8.5
+ },
+ {
+  "match": "DOTA · KALMY vs TS.A",
+  "player": "No!ob",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota · no game between these teams on 12-23 (match not played; Kalmychata has no 12-23 game in its OpenDota team history)",
+  "reason": "builder: match not played",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · KALMY vs TS.A",
+  "player": "OmaR",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota · no game between these teams on 12-23 (match not played; Kalmychata has no 12-23 game in its OpenDota team history)",
+  "reason": "builder: match not played",
+  "line": 9.5
+ },
+ {
+  "match": "DOTA · KALMY vs TS.A",
+  "player": "alberkaaa",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota · no game between these teams on 12-23 (match not played; Kalmychata has no 12-23 game in its OpenDota team history)",
+  "reason": "builder: match not played",
+  "line": 14
+ },
+ {
+  "match": "DOTA · ICxI vs MODUS",
+  "player": "Antares",
+  "market": "Maps 1-2 Kills",
+  "source": "OpenDota games 9163524088,9163663819",
+  "reason": "builder: did not play",
+  "line": 10.5
+ }
+]

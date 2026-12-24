@@ -425,5 +425,262 @@
    "score": 2,
    "cell": 0.5242
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "tried",
+     "Map 1 HS",
+     7
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "StRoGo",
+     "Map 1 Kills",
+     11.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LUN vs ELI",
+     "pleynnn",
+     "Map 1 HS",
+     8.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LUN vs ELI",
+     "DAN9ARMATURA",
+     "Map 1 HS",
+     7.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "panto",
+     "Maps 1-2 Kills",
+     6
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "Antares",
+     "Maps 1-2 Kills",
+     10.5
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "panto",
+     "Maps 1-2 Kills",
+     6
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "Antares",
+     "Maps 1-2 Kills",
+     10.5
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs TS.A",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     14
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "Ryujin",
+     "Map 1 Kills",
+     15
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "StRoGo",
+     "Map 1 Kills",
+     11.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LUN vs ELI",
+     "SquEzxc",
+     "Map 1 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "h18": [],
+  "all_legs": {
+   "hits": 12,
+   "n": 24
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "tried",
+     "Map 1 HS",
+     7
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "StRoGo",
+     "Map 1 Kills",
+     11.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 LUN vs ELI",
+     "pleynnn",
+     "Map 1 HS",
+     8.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "panto",
+     "Maps 1-2 Kills",
+     6
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs TS.A",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     14
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   }
+  ],
+  "variant_conf": [
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "panto",
+     "Maps 1-2 Kills",
+     6
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 ICxI vs MODUS",
+     "Antares",
+     "Maps 1-2 Kills",
+     10.5
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs TS.A",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     14
+    ],
+    "side": "OVER",
+    "result": "VOID",
+    "outcome": "push"
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "Ryujin",
+     "Map 1 Kills",
+     15
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 WW vs Y27",
+     "StRoGo",
+     "Map 1 Kills",
+     11.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ]
+ }
 }
