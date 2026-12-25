@@ -341,5 +341,218 @@
    "score": 2,
    "cell": 0.4634
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Ainkrad",
+     "Maps 1-2 Kills",
+     11.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "tried",
+     "Maps 1-2 HS",
+     13.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "kelieN",
+     "Maps 1-2 HS",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "m3wsu",
+     "Maps 1-2 HS",
+     17
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "StRoGo",
+     "Maps 1-2 HS",
+     13
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Riddys",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Ainkrad",
+     "Maps 1-2 Kills",
+     11.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Riddys",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Htrd",
+     "Maps 1-2 Kills",
+     5.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "WoE",
+     "Maps 1-2 Kills",
+     12.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Niku",
+     "Maps 1-2 Kills",
+     17.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "StRoGo",
+     "Maps 1-2 HS",
+     13
+    ],
+    "side": "UNDER",
+    "result": "UNDER",
+    "outcome": 1
+   }
+  ],
+  "h18": [],
+  "all_legs": {
+   "hits": 13,
+   "n": 22
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Ainkrad",
+     "Maps 1-2 Kills",
+     11.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "tried",
+     "Maps 1-2 HS",
+     13.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "CS2 \u00b7 ELI vs WW",
+     "kelieN",
+     "Maps 1-2 HS",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Riddys",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 YeS vs LEGION",
+     "mrls",
+     "Maps 1-2 Kills",
+     7.5
+    ],
+    "side": "UNDER",
+    "result": "OVER",
+    "outcome": 0
+   }
+  ],
+  "variant_conf": [
+   {
+    "key": [
+     "DOTA \u00b7 CH vs Na`Vi",
+     "Ainkrad",
+     "Maps 1-2 Kills",
+     11.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ]
+ }
 }

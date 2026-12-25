@@ -737,25 +737,62 @@
     12,
     24
    ]
+  },
+  {
+   "slate": "2026-12-24",
+   "counted": true,
+   "frozen_utc": "2026-12-24T03:42:29+00:00",
+   "picks": [
+    4,
+    6
+   ],
+   "lean6": [
+    4,
+    6
+   ],
+   "h18": [
+    0,
+    0
+   ],
+   "slip6": [
+    4,
+    6,
+    0.4
+   ],
+   "slip5": [
+    4,
+    5,
+    2
+   ],
+   "v2": true,
+   "slip_1pm": [
+    2,
+    5,
+    0
+   ],
+   "all_legs": [
+    13,
+    22
+   ]
   }
  ],
  "total": {
   "picks": {
-   "hits": 59,
-   "n": 95,
-   "rate": 0.621,
+   "hits": 63,
+   "n": 101,
+   "rate": 0.624,
    "ci95": [
-    0.521,
+    0.526,
     0.712
    ]
   },
   "lean6": {
-   "hits": 61,
-   "n": 95,
-   "rate": 0.642,
+   "hits": 65,
+   "n": 101,
+   "rate": 0.644,
    "ci95": [
-    0.542,
-    0.731
+    0.546,
+    0.73
    ]
   },
   "h18": {
@@ -768,55 +805,55 @@
    ]
   },
   "all_legs": {
-   "hits": 1076,
-   "n": 2142,
-   "rate": 0.502,
+   "hits": 1089,
+   "n": 2164,
+   "rate": 0.503,
    "ci95": [
-    0.481,
-    0.523
+    0.482,
+    0.524
    ]
   }
  },
  "v2_five_pick": {
   "from_slate": "2026-12-07",
-  "hits": 43,
-  "n": 69,
-  "rate": 0.623,
+  "hits": 47,
+  "n": 74,
+  "rate": 0.635,
   "ci95": [
-   0.505,
-   0.728
+   0.521,
+   0.736
   ],
-  "slips": 13,
-  "mean_payout": 0.769
+  "slips": 14,
+  "mean_payout": 0.857
  },
  "variant_1pm": {
   "from_slate": "2026-12-09",
-  "hits": 32,
-  "n": 60,
-  "rate": 0.533,
+  "hits": 34,
+  "n": 65,
+  "rate": 0.523,
   "ci95": [
-   0.409,
-   0.654
+   0.404,
+   0.64
   ],
-  "slips": 11,
-  "short_nights": 1,
-  "mean_payout": 0.655
- },
- "variant_conf": {
-  "from_slate": "2026-12-16",
-  "hits": 20,
-  "n": 36,
-  "rate": 0.556,
-  "ci95": [
-   0.396,
-   0.705
-  ],
-  "slips": 6,
+  "slips": 12,
   "short_nights": 1,
   "mean_payout": 0.6
  },
+ "variant_conf": {
+  "from_slate": "2026-12-16",
+  "hits": 21,
+  "n": 37,
+  "rate": 0.568,
+  "ci95": [
+   0.409,
+   0.713
+  ],
+  "slips": 6,
+  "short_nights": 2,
+  "mean_payout": 0.6
+ },
  "six_pick_slips": {
-  "slips": 16,
-  "mean_payout": 1.05
+  "slips": 17,
+  "mean_payout": 1.012
  }
 }

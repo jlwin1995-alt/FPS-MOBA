@@ -1,0 +1,11 @@
+[
+ {
+  "match": "DOTA · CH vs Na`Vi",
+  "player": "Ainkrad",
+  "market": "Maps 1-2 Kills",
+  "actual": 13.0,
+  "source": "builder OpenDota games 9166362446,9166505901 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 11.5
+ }
+]
