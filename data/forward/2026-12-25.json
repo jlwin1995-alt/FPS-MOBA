@@ -1,0 +1,520 @@
+{
+ "slate": "2026-12-25",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-25T01:05:57+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "SquEzxc",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER",
+   "p_over": 0.3448,
+   "p_adj": 0.3318,
+   "lean": 15.5,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5468
+  },
+  {
+   "match": "CS2 \u00b7 THE vs WXM",
+   "player": "M4k",
+   "market": "Maps 1-2 Kills",
+   "line": 29,
+   "side": "UNDER",
+   "p_over": 0.2058,
+   "p_adj": 0.2631,
+   "lean": 29.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 Kills",
+   "line": 33,
+   "side": "UNDER",
+   "p_over": 0.3041,
+   "p_adj": 0.2845,
+   "lean": 19.6,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs Y27",
+   "player": "r3salt",
+   "market": "Maps 1-2 Kills",
+   "line": 28.5,
+   "side": "UNDER",
+   "p_over": 0.3183,
+   "p_adj": 0.3784,
+   "lean": 18.2,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "tried",
+   "market": "Maps 1-2 HS",
+   "line": 12,
+   "side": "OVER",
+   "p_over": 0.6539,
+   "p_adj": 0.6262,
+   "lean": 15.4,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "l10_hs_over",
+    "l10_over",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5649
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs DQZS",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.1578,
+   "p_adj": 0.1873,
+   "lean": 34.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.56
+  }
+ ],
+ "lean6": [
+  {
+   "match": "CS2 \u00b7 LVG vs DQZS",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.1578,
+   "p_adj": 0.1873,
+   "lean": 34.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.56
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs Na`Vi",
+   "player": "Shigetsu",
+   "market": "Maps 1-2 Kills",
+   "line": 12.5,
+   "side": "OVER",
+   "p_over": 0.8045,
+   "p_adj": 0.8045,
+   "lean": 30.4,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4762
+  },
+  {
+   "match": "CS2 \u00b7 THE vs WXM",
+   "player": "M4k",
+   "market": "Maps 1-2 Kills",
+   "line": 29,
+   "side": "UNDER",
+   "p_over": 0.2058,
+   "p_adj": 0.2631,
+   "lean": 29.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "DOTA \u00b7 Froglings vs CH",
+   "player": "bb3px",
+   "market": "Maps 1-2 Kills",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.2573,
+   "p_adj": 0.2573,
+   "lean": 24.3,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5116
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs Na`Vi",
+   "player": "alberkaaa",
+   "market": "Maps 1-2 Kills",
+   "line": 9.5,
+   "side": "OVER",
+   "p_over": 0.7385,
+   "p_adj": 0.7385,
+   "lean": 23.9,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4762
+  },
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 Kills",
+   "line": 33,
+   "side": "UNDER",
+   "p_over": 0.3041,
+   "p_adj": 0.2845,
+   "lean": 19.6,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "tried",
+   "market": "Maps 1-2 HS",
+   "line": 12,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 THE vs WXM",
+   "player": "M4k",
+   "market": "Maps 1-2 Kills",
+   "line": 29,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs DQZS",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 11,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 Kills",
+   "line": 33,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs Y27",
+   "player": "r3salt",
+   "market": "Maps 1-2 Kills",
+   "line": 28.5,
+   "side": "UNDER"
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs Y27",
+   "player": "tex1y",
+   "market": "Maps 1-2 HS",
+   "line": 17,
+   "side": "UNDER"
+  }
+ ],
+ "all_legs": 65,
+ "variant_1pm": [
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "SquEzxc",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "UNDER",
+   "p_over": 0.3448,
+   "p_adj": 0.3318,
+   "lean": 15.5,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1,
+   "score": 4,
+   "cell": 0.5468
+  },
+  {
+   "match": "CS2 \u00b7 THE vs WXM",
+   "player": "M4k",
+   "market": "Maps 1-2 Kills",
+   "line": 29,
+   "side": "UNDER",
+   "p_over": 0.2058,
+   "p_adj": 0.2631,
+   "lean": 29.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "CS2 \u00b7 NEM vs Y27",
+   "player": "r3salt",
+   "market": "Maps 1-2 Kills",
+   "line": 28.5,
+   "side": "UNDER",
+   "p_over": 0.3183,
+   "p_adj": 0.3784,
+   "lean": 18.2,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs DQZS",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.1578,
+   "p_adj": 0.1873,
+   "lean": 34.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.56
+  },
+  {
+   "match": "DOTA \u00b7 Froglings vs CH",
+   "player": "bb3px",
+   "market": "Maps 1-2 Kills",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.2573,
+   "p_adj": 0.2573,
+   "lean": 24.3,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5116
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "CS2 \u00b7 LVG vs DQZS",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.1578,
+   "p_adj": 0.1873,
+   "lean": 34.2,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.56
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs Na`Vi",
+   "player": "Shigetsu",
+   "market": "Maps 1-2 Kills",
+   "line": 12.5,
+   "side": "OVER",
+   "p_over": 0.8045,
+   "p_adj": 0.8045,
+   "lean": 30.4,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.4762
+  },
+  {
+   "match": "CS2 \u00b7 THE vs WXM",
+   "player": "M4k",
+   "market": "Maps 1-2 Kills",
+   "line": 29,
+   "side": "UNDER",
+   "p_over": 0.2058,
+   "p_adj": 0.2631,
+   "lean": 29.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  },
+  {
+   "match": "DOTA \u00b7 Froglings vs CH",
+   "player": "bb3px",
+   "market": "Maps 1-2 Kills",
+   "line": 11,
+   "side": "UNDER",
+   "p_over": 0.2573,
+   "p_adj": 0.2573,
+   "lean": 24.3,
+   "rules": [
+    "moba_lean20"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5116
+  },
+  {
+   "match": "CS2 \u00b7 WW vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 Kills",
+   "line": 33,
+   "side": "UNDER",
+   "p_over": 0.3041,
+   "p_adj": 0.2845,
+   "lean": 19.6,
+   "rules": [
+    "agree10",
+    "top12",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5703
+  }
+ ]
+}
