@@ -1,0 +1,218 @@
+{
+ "captured_utc": "2026-12-26T01:13:12+00:00",
+ "counts": {
+  "same": 23,
+  "moved": 0,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "alberkaaa",
+   "market": "Maps 1-2 Kills",
+   "frozen": 10,
+   "board": 10.0,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "GH",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "No!ob",
+   "market": "Maps 1-2 Kills",
+   "frozen": 12.5,
+   "board": 12.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "OmaR",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8,
+   "board": 8.0,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "Shigetsu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "aik",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "mrls",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "Rain",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "Rincyq",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 KALMY vs YeS",
+   "player": "Vazya",
+   "market": "Maps 1-2 Kills",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2026-12-26T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LEGION vs Na`Vi",
+   "player": "daze",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8,
+   "board": 8.0,
+   "status": "same",
+   "start": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LEGION vs Na`Vi",
+   "player": "gotthejuice",
+   "market": "Maps 1-2 Kills",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LEGION vs Na`Vi",
+   "player": "Niku",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LEGION vs Na`Vi",
+   "player": "pma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 13,
+   "board": 13.0,
+   "status": "same",
+   "start": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 LEGION vs Na`Vi",
+   "player": "Riddys",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-26T13:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "Immersion",
+   "market": "Maps 1-2 Kills",
+   "frozen": 6.5,
+   "board": 6.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "Infernal",
+   "market": "Maps 1-2 Kills",
+   "frozen": 8.5,
+   "board": 8.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "squad1x",
+   "market": "Maps 1-2 Kills",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "V-Tune",
+   "market": "Maps 1-2 Kills",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "Ghost",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "MidOne",
+   "market": "Maps 1-2 Kills",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "xNova",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 RISE vs Froglings",
+   "player": "yamich",
+   "market": "Maps 1-2 Kills",
+   "frozen": 7.5,
+   "board": 7.5,
+   "status": "same",
+   "start": "2026-12-26T10:00:00+00:00"
+  }
+ ]
+}

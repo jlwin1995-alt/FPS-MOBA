@@ -200,23 +200,35 @@ def empty_moba(slate, site="site"):
     return dict(slate=slate, built=None, config=prev.get("config", {}), players=[], matches=[], legs=[], gamelog=[], book=[], checks=[])
 
 
+def empty_fps(slate, site="site"):
+    """A slate with no CS2/Valorant workbook (MOBA-only days): no matches or legs, keeping the previous FPS config and map table so the Config tab still reads."""
+    prev = read_json(f"{site}/data/fps.json") or {}
+    return dict(slate=slate, built=None, config=prev.get("config", {}), maps=prev.get("maps", {}), players=[], mapstats={}, matches=[], legs=[], hltv_long={}, hltv_teams=[], veto=[], book=[], ladders=[], intel=[], checks=[])
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--fps", required=True)
+    ap.add_argument("--fps", default=None, help="omit on a day with no CS2/Valorant workbook: the slate is built with no FPS legs (needs --moba)")
     ap.add_argument("--moba", default=None, help="omit on a day with no LoL/Dota workbook: the slate is built with no MOBA legs")
     ap.add_argument("--site", default="site")
     ap.add_argument("--imports", default="data/imports")
     ap.add_argument("--live", action="store_true", help="make this slate the one the site shows even if a later-sorting slate is already live (e.g. the Map-1 board after a same-day suffix board)")
     ap.add_argument("--slate", default=None, help="the slate the upload folder is named for; the workbooks must say the same")
     a = ap.parse_args()
-    s1, fps, ex1, log1 = import_fps(a.fps)
+    if not a.fps and not a.moba:
+        raise SystemExit("give --fps, --moba, or both")
+    if a.fps:
+        s1, fps, ex1, log1 = import_fps(a.fps)
     if a.moba:
         s2, moba, ex2, log2 = import_moba(a.moba)
     else:
         s2, moba, ex2, log2 = s1, empty_moba(s1, a.site), [], []
+    if not a.fps:
+        s1, fps, ex1, log1 = s2, empty_fps(s2, a.site), [], []
     from .kpm import add_to_log                                          # the shadow "kills per map" projection, frozen into the Log with the other projections
     add_to_log(log1, fps)
-    require_stored_results("FPS", ex1)
+    if a.fps:
+        require_stored_results("FPS", ex1)
     if a.moba:
         require_stored_results("MOBA", ex2)
     if s1 != s2:
@@ -248,7 +260,7 @@ def main():
     idx = sorted(f[:-5] for f in os.listdir(f"{a.site}/data/log") if f.endswith(".json") and f != "index.json")
     dump(f"{a.site}/data/log/index.json", idx)
     if live:
-        dump(meta_path, dict(slate=s1, fps_built=fps["built"], moba_built=moba["built"] or "no workbook", fps_legs=len(fps["legs"]), moba_legs=len(moba["legs"]),
+        dump(meta_path, dict(slate=s1, fps_built=fps["built"] or "no workbook", moba_built=moba["built"] or "no workbook", fps_legs=len(fps["legs"]), moba_legs=len(moba["legs"]),
                              fps_matches=len(fps["matches"]), moba_matches=len(moba["matches"]), slates=idx))
     else:
         meta = read_json(meta_path)
