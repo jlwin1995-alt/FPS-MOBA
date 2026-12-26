@@ -386,5 +386,251 @@
    "score": 2,
    "cell": 0.0
   }
- ]
+ ],
+ "results": {
+  "picks": [
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "Shigetsu",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     10
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "daze",
+     "Maps 1-2 Kills",
+     8
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "Immersion",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "MidOne",
+     "Maps 1-2 Kills",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "Riddys",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "lean6": [
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "Shigetsu",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     10
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "daze",
+     "Maps 1-2 Kills",
+     8
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "Immersion",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "MidOne",
+     "Maps 1-2 Kills",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "Riddys",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "h18": [],
+  "all_legs": {
+   "hits": 16,
+   "n": 22
+  },
+  "variant_1pm": [
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "Shigetsu",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     10
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "daze",
+     "Maps 1-2 Kills",
+     8
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "Immersion",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "MidOne",
+     "Maps 1-2 Kills",
+     15.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ],
+  "variant_conf": [
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "Shigetsu",
+     "Maps 1-2 Kills",
+     14.5
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 KALMY vs YeS",
+     "alberkaaa",
+     "Maps 1-2 Kills",
+     10
+    ],
+    "side": "OVER",
+    "result": "UNDER",
+    "outcome": 0
+   },
+   {
+    "key": [
+     "DOTA \u00b7 LEGION vs Na`Vi",
+     "daze",
+     "Maps 1-2 Kills",
+     8
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   },
+   {
+    "key": [
+     "DOTA \u00b7 RISE vs Froglings",
+     "Immersion",
+     "Maps 1-2 Kills",
+     6.5
+    ],
+    "side": "OVER",
+    "result": "OVER",
+    "outcome": 1
+   }
+  ]
+ }
 }

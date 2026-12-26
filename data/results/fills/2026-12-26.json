@@ -1,0 +1,200 @@
+[
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "Immersion",
+  "market": "Maps 1-2 Kills",
+  "actual": 12.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 6.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "V-Tune",
+  "market": "Maps 1-2 Kills",
+  "actual": 7.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 16.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "squad1x",
+  "market": "Maps 1-2 Kills",
+  "actual": 14.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "Ghost",
+  "market": "Maps 1-2 Kills",
+  "actual": 15.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "MidOne",
+  "market": "Maps 1-2 Kills",
+  "actual": 19.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "xNova",
+  "market": "Maps 1-2 Kills",
+  "actual": 6.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 7.5
+ },
+ {
+  "match": "DOTA · RISE vs Froglings",
+  "player": "yamich",
+  "market": "Maps 1-2 Kills",
+  "actual": 10.0,
+  "source": "builder OpenDota games 9169761654,9169927178 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 7.5
+ },
+ {
+  "match": "DOTA · LEGION vs Na`Vi",
+  "player": "Niku",
+  "market": "Maps 1-2 Kills",
+  "actual": 29.0,
+  "source": "builder OpenDota games 9170270100,9170465167 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · LEGION vs Na`Vi",
+  "player": "Riddys",
+  "market": "Maps 1-2 Kills",
+  "actual": 8.0,
+  "source": "builder OpenDota games 9170270100,9170465167 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 6.5
+ },
+ {
+  "match": "DOTA · LEGION vs Na`Vi",
+  "player": "daze",
+  "market": "Maps 1-2 Kills",
+  "actual": 10.0,
+  "source": "builder OpenDota games 9170270100,9170465167 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 8
+ },
+ {
+  "match": "DOTA · LEGION vs Na`Vi",
+  "player": "gotthejuice",
+  "market": "Maps 1-2 Kills",
+  "actual": 23.0,
+  "source": "builder OpenDota games 9170270100,9170465167 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 18.5
+ },
+ {
+  "match": "DOTA · LEGION vs Na`Vi",
+  "player": "pma",
+  "market": "Maps 1-2 Kills",
+  "actual": 14.0,
+  "source": "builder OpenDota games 9170270100,9170465167 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 13
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "GH",
+  "market": "Maps 1-2 Kills",
+  "actual": 9.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 6.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "No!ob",
+  "market": "Maps 1-2 Kills",
+  "actual": 6.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 12.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "OmaR",
+  "market": "Maps 1-2 Kills",
+  "actual": 12.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 8
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "Shigetsu",
+  "market": "Maps 1-2 Kills",
+  "actual": 14.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 14.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "alberkaaa",
+  "market": "Maps 1-2 Kills",
+  "actual": 9.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 10
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "Rain",
+  "market": "Maps 1-2 Kills",
+  "actual": 17.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 15.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "Rincyq",
+  "market": "Maps 1-2 Kills",
+  "actual": 18.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "Vazya",
+  "market": "Maps 1-2 Kills",
+  "actual": 10.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 9.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "aik",
+  "market": "Maps 1-2 Kills",
+  "actual": 4.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 7.5
+ },
+ {
+  "match": "DOTA · KALMY vs YeS",
+  "player": "mrls",
+  "market": "Maps 1-2 Kills",
+  "actual": 7.0,
+  "source": "builder OpenDota games 9170620714,9170805560 · route 2 not run (OpenDota daily API limit)",
+  "reason": "builder's settled psv; own OpenDota pull refused (429)",
+  "line": 6.5
+ }
+]
