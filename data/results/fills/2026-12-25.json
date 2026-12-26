@@ -1,0 +1,47 @@
+[
+ {
+  "match": "DOTA · Froglings vs CH",
+  "player": "Ainkrad",
+  "market": "Maps 1-2 Kills",
+  "actual": 7.0,
+  "source": "builder OpenDota games 9168540414,9168683414 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 17.5
+ },
+ {
+  "match": "DOTA · RISE vs LEGION",
+  "player": "Ghost",
+  "market": "Maps 1-2 Kills",
+  "actual": 17.0,
+  "source": "builder OpenDota games 9167386660,9167479078 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 15
+ },
+ {
+  "match": "DOTA · RISE vs LEGION",
+  "player": "MidOne",
+  "market": "Maps 1-2 Kills",
+  "actual": 19.0,
+  "source": "builder OpenDota games 9167386660,9167479078 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 16.5
+ },
+ {
+  "match": "DOTA · RISE vs LEGION",
+  "player": "xNova",
+  "market": "Maps 1-2 Kills",
+  "actual": 8.0,
+  "source": "builder OpenDota games 9167386660,9167479078 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 7
+ },
+ {
+  "match": "DOTA · RISE vs LEGION",
+  "player": "yamich",
+  "market": "Maps 1-2 Kills",
+  "actual": 5.0,
+  "source": "builder OpenDota games 9167386660,9167479078 · route 2 player history agrees",
+  "reason": "builder's settled psv",
+  "line": 7.5
+ }
+]

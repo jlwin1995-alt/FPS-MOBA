@@ -1,0 +1,92 @@
+[
+ {
+  "match": "CS2 \u00b7 LVG vs DQZS",
+  "player": "C4LLM3SU3",
+  "market": "Maps 1-2 HS",
+  "actual": 12.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 12.0, ours 11 via bo3.gg",
+  "was": 11,
+  "line": 15
+ },
+ {
+  "match": "CS2 \u00b7 LVG vs DQZS",
+  "player": "C4LLM3SU3",
+  "market": "Maps 1-2 Kills",
+  "actual": 20.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 20",
+  "reason": "builder 20.0, ours 19 via bo3.gg",
+  "was": 19,
+  "line": 28.5
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "DAN9ARMATURA",
+  "market": "Maps 1-2 Kills",
+  "actual": 58.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 58",
+  "reason": "builder 58.0, ours 57 via bo3.gg",
+  "was": 57,
+  "line": 27.5
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "SquEzxc",
+  "market": "Maps 1-2 Kills",
+  "actual": 57.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 57",
+  "reason": "builder 57.0, ours 56 via bo3.gg",
+  "was": 56,
+  "line": 31.5
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "StRoGo",
+  "market": "Maps 1-2 HS",
+  "actual": 19.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 19.0, ours 16 via bo3.gg",
+  "was": 16,
+  "line": 11
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "StRoGo",
+  "market": "Maps 1-2 Kills",
+  "actual": 36.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 36",
+  "reason": "builder 36.0, ours 33 via bo3.gg",
+  "was": 33,
+  "line": 21.5
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "pleynnn",
+  "market": "Maps 1-2 HS",
+  "actual": 28.0,
+  "source": "builder HLTV map-stats \u00b7 CT+T identity",
+  "reason": "builder 28.0, ours 27 via bo3.gg",
+  "was": 27,
+  "line": 18
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "pleynnn",
+  "market": "Maps 1-2 Kills",
+  "actual": 58.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 58",
+  "reason": "builder 58.0, ours 57 via bo3.gg",
+  "was": 57,
+  "line": 33
+ },
+ {
+  "match": "CS2 \u00b7 WW vs LUN",
+  "player": "tried",
+  "market": "Maps 1-2 Kills",
+  "actual": 56.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 56",
+  "reason": "builder 56.0, ours 55 via bo3.gg",
+  "was": 55,
+  "line": 30.5
+ }
+]

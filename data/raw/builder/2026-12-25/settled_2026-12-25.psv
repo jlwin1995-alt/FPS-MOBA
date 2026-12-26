@@ -1,0 +1,66 @@
+part|title|match|player|team|market|line|proj|proj_adj|proj_mf|naive|actual|res|registered|source
+-|CS2|CS2 · LVG vs DQZS|C4LLM3SU3|LVG|Maps 1-2 HS|15|14.64|15.18|14.70||12|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs DQZS|C4LLM3SU3|LVG|Maps 1-2 Kills|28.5|27.29|28.34|27.95||20|U|yes|HLTV map-stats · kill matrix 20
+-|CS2|CS2 · LVG vs DQZS|EmiliaQAQ|LVG|Maps 1-2 HS|18|17.39|18.12|17.06||12|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs DQZS|EmiliaQAQ|LVG|Maps 1-2 Kills|28.5|26.26|27.33|26.66||18|U|yes|HLTV map-stats · kill matrix 18
+-|CS2|CS2 · LVG vs DQZS|Starry|LVG|Maps 1-2 HS|18.5|17.75|18.44|19.11||22|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs DQZS|Starry|LVG|Maps 1-2 Kills|30.5|28.51|29.62|30.10||38|O|yes|HLTV map-stats · kill matrix 38
+-|CS2|CS2 · LVG vs DQZS|Westmelon|LVG|Maps 1-2 HS|18|17.27|17.90|16.76||23|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs DQZS|Westmelon|LVG|Maps 1-2 Kills|28.5|27.65|28.69|27.52||32|O|yes|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · LVG vs DQZS|z4kr|LVG|Maps 1-2 HS|11|8.41|8.72|9.97||12|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs DQZS|z4kr|LVG|Maps 1-2 Kills|30.5|26.86|27.90|29.24||32|O|yes|HLTV map-stats · kill matrix 32
+-|CS2|CS2 · NEM vs Y27|SELLTER|NEM|Maps 1-2 HS|14.5|13.71|14.21|13.69||11|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEM vs Y27|SELLTER|NEM|Maps 1-2 Kills|27.5|25.15|26.07|25.27||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · NEM vs Y27|Sdaim|NEM|Maps 1-2 HS|17.5|16.41|17.01|15.45||28|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEM vs Y27|Sdaim|NEM|Maps 1-2 Kills|30.5|28.70|29.75|27.34||39|O|yes|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · NEM vs Y27|mag1k3Y|NEM|Maps 1-2 HS|9.5|9.21|9.55|9.16||12|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEM vs Y27|mag1k3Y|NEM|Maps 1-2 Kills|30.5|28.90|29.96|28.99||47|O|yes|HLTV map-stats · kill matrix 47
+-|CS2|CS2 · NEM vs Y27|r3salt|NEM|Maps 1-2 HS|15.5|13.61|14.10|12.63||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEM vs Y27|r3salt|NEM|Maps 1-2 Kills|28.5|25.67|26.61|25.27||34|O|yes|HLTV map-stats · kill matrix 34
+-|CS2|CS2 · NEM vs Y27|tex1y|NEM|Maps 1-2 HS|17|15.49|16.07|16.16||17|P|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · NEM vs Y27|tex1y|NEM|Maps 1-2 Kills|30.5|28.00|29.03|29.82||29|U|yes|HLTV map-stats · kill matrix 29
+-|CS2|CS2 · THE vs WXM|Cozen|THE|Maps 1-2 Kills|26.5|26.12|27.18|25.37|||VOID|yes|HLTV · forfeit (Default 0-1), no map played
+-|CS2|CS2 · THE vs WXM|DarkMeister|THE|Maps 1-2 Kills|30|28.37|29.54|27.52|||VOID|yes|HLTV · forfeit (Default 0-1), no map played
+-|CS2|CS2 · THE vs WXM|M4k|THE|Maps 1-2 Kills|29|24.67|25.70|25.37|||VOID|yes|HLTV · forfeit (Default 0-1), no map played
+-|CS2|CS2 · THE vs WXM|controlez|THE|Maps 1-2 Kills|29.5|30.86|32.11|29.67|||VOID|yes|HLTV · forfeit (Default 0-1), no map played
+-|CS2|CS2 · WW vs LUN|DAN9ARMATURA|LUN|Maps 1-2 HS|14.5|15.71|15.53|14.90||31|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|DAN9ARMATURA|LUN|Maps 1-2 Kills|27.5|28.05|27.74|28.01||58|O|yes|HLTV map-stats · kill matrix 58
+-|CS2|CS2 · WW vs LUN|Ryujin|WW|Maps 1-2 HS|15.5|14.75|14.44|14.57||17|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|Ryujin|WW|Maps 1-2 Kills|26.5|26.83|26.27|27.59||37|O|yes|HLTV map-stats · kill matrix 37
+-|CS2|CS2 · WW vs LUN|SquEzxc|LUN|Maps 1-2 HS|10.5|9.22|9.11|10.36||18|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|SquEzxc|LUN|Maps 1-2 Kills|31.5|31.05|30.73|30.56||57|O|yes|HLTV map-stats · kill matrix 57
+-|CS2|CS2 · WW vs LUN|StRoGo|WW|Maps 1-2 HS|11|12.75|12.47|12.63||19|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|StRoGo|WW|Maps 1-2 Kills|21.5|23.47|22.97|23.34||36|O|yes|HLTV map-stats · kill matrix 36
+-|CS2|CS2 · WW vs LUN|SynyX|LUN|Maps 1-2 HS|16|15.26|15.11|15.74||28|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|SynyX|LUN|Maps 1-2 Kills|28.5|27.09|26.79|28.01||45|O|yes|HLTV map-stats · kill matrix 45
+-|CS2|CS2 · WW vs LUN|kelieN|WW|Maps 1-2 HS|15.5|16.02|15.69|15.73||30|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|kelieN|WW|Maps 1-2 Kills|27.5|29.87|29.26|29.28||60|O|yes|HLTV map-stats · kill matrix 60
+-|CS2|CS2 · WW vs LUN|m3wsu|WW|Maps 1-2 HS|15.5|17.12|16.77|16.61||27|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|m3wsu|WW|Maps 1-2 Kills|27.5|29.00|28.38|28.43||42|O|yes|HLTV map-stats · kill matrix 42
+-|CS2|CS2 · WW vs LUN|pleynnn|LUN|Maps 1-2 HS|18|17.79|17.59|18.56||28|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|pleynnn|LUN|Maps 1-2 Kills|33|30.17|29.82|31.83||58|O|yes|HLTV map-stats · kill matrix 58
+-|CS2|CS2 · WW vs LUN|tried|WW|Maps 1-2 HS|12|14.11|13.79|13.40||18|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|tried|WW|Maps 1-2 Kills|30.5|33.78|33.05|32.68||56|O|yes|HLTV map-stats · kill matrix 56
+-|CS2|CS2 · WW vs LUN|tw1sterzaza|LUN|Maps 1-2 HS|15.5|16.29|16.10|15.42||22|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · WW vs LUN|tw1sterzaza|LUN|Maps 1-2 Kills|29.5|28.51|28.19|27.59||46|O|yes|HLTV map-stats · kill matrix 46
+-|DOTA|DOTA · Froglings vs CH|Ainkrad|CH|Maps 1-2 Kills|17.5|17.35|||16.80|7|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|Htrd|CH|Maps 1-2 Kills|7|8.06|||7.80|8|O|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|WoE|CH|Maps 1-2 Kills|16.5|16.32|||15.80|12|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|bb3px|CH|Maps 1-2 Kills|11|8.68|||8.40|9|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|Immersion|Froglings|Maps 1-2 Kills|7.5|8.50|||9.60|3|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|V-Tune|Froglings|Maps 1-2 Kills|15.5|14.33|||14.80|12|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · Froglings vs CH|squad1x|Froglings|Maps 1-2 Kills|16.5|15.95|||16.20|12|U|yes|OpenDota games 9168540414,9168683414 · route 2 player history agrees
+-|DOTA|DOTA · RISE vs LEGION|Ghost|RISE|Maps 1-2 Kills|15|16.77|||17.40|17|O|yes|OpenDota games 9167386660,9167479078 · route 2 player history agrees
+-|DOTA|DOTA · RISE vs LEGION|MidOne|RISE|Maps 1-2 Kills|16.5|16.77|||17.40|19|O|yes|OpenDota games 9167386660,9167479078 · route 2 player history agrees
+-|DOTA|DOTA · RISE vs LEGION|xNova|RISE|Maps 1-2 Kills|7|7.32|||7.60|8|O|yes|OpenDota games 9167386660,9167479078 · route 2 player history agrees
+-|DOTA|DOTA · RISE vs LEGION|yamich|RISE|Maps 1-2 Kills|7.5|7.95|||7.80|5|U|yes|OpenDota games 9167386660,9167479078 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|GH|KALMY|Maps 1-2 Kills|5|6.16|||7.80|8|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|No!ob|KALMY|Maps 1-2 Kills|11.5|11.64|||14.20|6|U|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|OmaR|KALMY|Maps 1-2 Kills|7|7.43|||9.40|12|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|Shigetsu|KALMY|Maps 1-2 Kills|12.5|18.39|||22.80|6|U|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|alberkaaa|KALMY|Maps 1-2 Kills|9.5|13.04|||17.00|5|U|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|Niku|Na`Vi|Maps 1-2 Kills|17.5|17.48|||16.00|24|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|Riddys|Na`Vi|Maps 1-2 Kills|6.5|7.87|||7.20|8|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|daze|Na`Vi|Maps 1-2 Kills|8|10.05|||9.20|15|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|gotthejuice|Na`Vi|Maps 1-2 Kills|18.5|18.79|||17.20|23|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees
+-|DOTA|DOTA · KALMY vs Na`Vi|pma|Na`Vi|Maps 1-2 Kills|13.5|13.33|||12.20|18|O|yes|OpenDota games 9168124432,9168297121 · route 2 player history agrees

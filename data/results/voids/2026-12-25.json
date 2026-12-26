@@ -1,0 +1,34 @@
+[
+ {
+  "match": "CS2 · THE vs WXM",
+  "player": "Cozen",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · forfeit (Default 0-1), no map played",
+  "reason": "builder: THE-WXM forfeit, no map played",
+  "line": 26.5
+ },
+ {
+  "match": "CS2 · THE vs WXM",
+  "player": "DarkMeister",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · forfeit (Default 0-1), no map played",
+  "reason": "builder: THE-WXM forfeit, no map played",
+  "line": 30
+ },
+ {
+  "match": "CS2 · THE vs WXM",
+  "player": "M4k",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · forfeit (Default 0-1), no map played",
+  "reason": "builder: THE-WXM forfeit, no map played",
+  "line": 29
+ },
+ {
+  "match": "CS2 · THE vs WXM",
+  "player": "controlez",
+  "market": "Maps 1-2 Kills",
+  "source": "HLTV · forfeit (Default 0-1), no map played",
+  "reason": "builder: THE-WXM forfeit, no map played",
+  "line": 29.5
+ }
+]
