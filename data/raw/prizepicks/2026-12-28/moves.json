@@ -1,0 +1,227 @@
+{
+ "captured_utc": "2026-12-27T23:37:32+00:00",
+ "counts": {
+  "same": 22,
+  "moved": 2,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "C4LLM3SU3",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 14.5,
+   "status": "moved",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "C4LLM3SU3",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "EmiliaQAQ",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "EmiliaQAQ",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Starry",
+   "market": "Maps 1-2 HS",
+   "frozen": 20,
+   "board": 20.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Starry",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": 32.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Westmelon",
+   "market": "Maps 1-2 HS",
+   "frozen": 18,
+   "board": 18.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Westmelon",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": 29.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.0,
+   "status": "moved",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "z4kr",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": 32.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Kinatie",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Liesr",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Liesr",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "outccc",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "outccc",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 HS",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23,
+   "board": 23.0,
+   "status": "same",
+   "start": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs LEGION",
+   "player": "daze",
+   "market": "Maps 1-3 Kills",
+   "frozen": 14,
+   "board": 14.0,
+   "status": "same",
+   "start": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs LEGION",
+   "player": "gotthejuice",
+   "market": "Maps 1-3 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs LEGION",
+   "player": "Niku",
+   "market": "Maps 1-3 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs LEGION",
+   "player": "pma",
+   "market": "Maps 1-3 Kills",
+   "frozen": 21.5,
+   "board": 21.5,
+   "status": "same",
+   "start": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "match": "DOTA \u00b7 Na`Vi vs LEGION",
+   "player": "Riddys",
+   "market": "Maps 1-3 Kills",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2026-12-28T16:00:00+00:00"
+  }
+ ]
+}

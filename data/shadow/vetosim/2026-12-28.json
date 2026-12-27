@@ -1,0 +1,229 @@
+{
+ "slate": "2026-12-28",
+ "variant": "vetosim",
+ "registered": false,
+ "source": "FPS_Player_Model_2026-12-28_vetosim_SHADOW.xlsx",
+ "built": "2026-12-27 23:35",
+ "matches": {
+  "CS2 \u00b7 LVG vs WXM": {
+   "maps": [
+    "Ancient",
+    "Inferno",
+    "Nuke"
+   ],
+   "pick1": "Ancient 91%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  }
+ },
+ "rows": [
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "C4LLM3SU3",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 14.39,
+   "P(over)": 0.3947,
+   "P(over) adj": 0.4414,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "C4LLM3SU3",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 28.19,
+   "P(over)": 0.4802,
+   "P(over) adj": 0.541,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "EmiliaQAQ",
+   "Market": "Maps 1-2 HS",
+   "Line": 17.5,
+   "Proj": 17.48,
+   "P(over)": 0.4979,
+   "P(over) adj": 0.5526,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "EmiliaQAQ",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28,
+   "Proj": 26.88,
+   "P(over)": 0.396,
+   "P(over) adj": 0.4595,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Starry",
+   "Market": "Maps 1-2 HS",
+   "Line": 20,
+   "Proj": 19.58,
+   "P(over)": 0.4264,
+   "P(over) adj": 0.4804,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Starry",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32.5,
+   "Proj": 31.05,
+   "P(over)": 0.4128,
+   "P(over) adj": 0.4775,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Westmelon",
+   "Market": "Maps 1-2 HS",
+   "Line": 18,
+   "Proj": 15.49,
+   "P(over)": 0.2463,
+   "P(over) adj": 0.2904,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Westmelon",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29,
+   "Proj": 25.49,
+   "P(over)": 0.2512,
+   "P(over) adj": 0.3047,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "z4kr",
+   "Market": "Maps 1-2 HS",
+   "Line": 11.5,
+   "Proj": 9.7,
+   "P(over)": 0.2935,
+   "P(over) adj": 0.3287,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "z4kr",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32.5,
+   "Proj": 28.61,
+   "P(over)": 0.2691,
+   "P(over) adj": 0.3258,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "1romma",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 15.7,
+   "P(over)": 0.6079,
+   "P(over) adj": 0.4828,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "1romma",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 28.18,
+   "P(over)": 0.7209,
+   "P(over) adj": 0.5783,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Kinatie",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 31.19,
+   "P(over)": 0.6579,
+   "P(over) adj": 0.496,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Liesr",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.47,
+   "P(over)": 0.5859,
+   "P(over) adj": 0.4531,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "Liesr",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 31.45,
+   "P(over)": 0.6717,
+   "P(over) adj": 0.5089,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "outccc",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 17.75,
+   "P(over)": 0.7559,
+   "P(over) adj": 0.645,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "outccc",
+   "Market": "Maps 1-2 Kills",
+   "Line": 25.5,
+   "Proj": 29.62,
+   "P(over)": 0.7387,
+   "P(over) adj": 0.5937,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "tutu",
+   "Market": "Maps 1-2 HS",
+   "Line": 14,
+   "Proj": 16.19,
+   "P(over)": 0.6474,
+   "P(over) adj": 0.522,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 LVG vs WXM",
+   "Player": "tutu",
+   "Market": "Maps 1-2 Kills",
+   "Line": 23,
+   "Proj": 28.02,
+   "P(over)": 0.765,
+   "P(over) adj": 0.6323,
+   "Maps used": "Ancient / Inferno",
+   "Rounds used": "21.5 / 21.5"
+  }
+ ]
+}
