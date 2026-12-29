@@ -1,0 +1,358 @@
+{
+ "slate": "2026-12-29",
+ "spec": "1.2",
+ "frozen_utc": "2026-12-29T01:55:21+00:00",
+ "counted": true,
+ "late_matches": [],
+ "picks": [
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "buster",
+   "market": "Maps 1-2 HS",
+   "line": 14.5,
+   "side": "OVER",
+   "p_over": 0.7135,
+   "p_adj": 0.7448,
+   "lean": 21.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5584
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.6897,
+   "p_adj": 0.672,
+   "lean": 19.0,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6375
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "UNDER",
+   "p_over": 0.3721,
+   "p_adj": 0.3558,
+   "lean": 12.8,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5456
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "fineshine",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "OVER",
+   "p_over": 0.6638,
+   "p_adj": 0.6929,
+   "lean": 16.4,
+   "rules": [
+    "agree10",
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5221
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "Kinatie",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.6267,
+   "p_adj": 0.6125,
+   "lean": 12.7,
+   "rules": [
+    "agree10",
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5221
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "outccc",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "OVER",
+   "p_over": 0.5364,
+   "p_adj": 0.5205,
+   "lean": 3.6,
+   "rules": [
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.51
+  }
+ ],
+ "lean6": [
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "buster",
+   "market": "Maps 1-2 HS",
+   "line": 14.5,
+   "side": "OVER",
+   "p_over": 0.7135,
+   "p_adj": 0.7448,
+   "lean": 21.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5584
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.6897,
+   "p_adj": 0.672,
+   "lean": 19.0,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6375
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "fineshine",
+   "market": "Maps 1-2 HS",
+   "line": 10.5,
+   "side": "OVER",
+   "p_over": 0.6638,
+   "p_adj": 0.6929,
+   "lean": 16.4,
+   "rules": [
+    "agree10",
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5221
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 HS",
+   "line": 16.5,
+   "side": "UNDER",
+   "p_over": 0.3721,
+   "p_adj": 0.3558,
+   "lean": 12.8,
+   "rules": [
+    "agree10",
+    "hs_side",
+    "under_core"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 1,
+   "D": 0,
+   "score": 2,
+   "cell": 0.5456
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "Kinatie",
+   "market": "Maps 1-2 HS",
+   "line": 13.5,
+   "side": "OVER",
+   "p_over": 0.6267,
+   "p_adj": 0.6125,
+   "lean": 12.7,
+   "rules": [
+    "agree10",
+    "hs_side"
+   ],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.5221
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "kenz1",
+   "market": "Maps 1-2 Kills",
+   "line": 30.5,
+   "side": "UNDER",
+   "p_over": 0.3886,
+   "p_adj": 0.4375,
+   "lean": 11.1,
+   "rules": [],
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "score": 1,
+   "cell": 0.0
+  }
+ ],
+ "h18": [
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "buster",
+   "market": "Maps 1-2 HS",
+   "line": 14.5,
+   "side": "OVER"
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER"
+  }
+ ],
+ "all_legs": 19,
+ "variant_1pm": [
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "buster",
+   "market": "Maps 1-2 HS",
+   "line": 14.5,
+   "side": "OVER",
+   "p_over": 0.7135,
+   "p_adj": 0.7448,
+   "lean": 21.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5584
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.6897,
+   "p_adj": 0.672,
+   "lean": 19.0,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6375
+  }
+ ],
+ "variant_conf": [
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "buster",
+   "market": "Maps 1-2 HS",
+   "line": 14.5,
+   "side": "OVER",
+   "p_over": 0.7135,
+   "p_adj": 0.7448,
+   "lean": 21.4,
+   "rules": [
+    "agree10",
+    "agree20",
+    "hs_side",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "score": 3,
+   "cell": 0.5584
+  },
+  {
+   "match": "CS2 \u00b7 MSTAR vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "line": 25.5,
+   "side": "OVER",
+   "p_over": 0.6897,
+   "p_adj": 0.672,
+   "lean": 19.0,
+   "rules": [
+    "agree10",
+    "top12"
+   ],
+   "A": 1,
+   "B": 1,
+   "C": 0,
+   "D": 0,
+   "score": 2,
+   "cell": 0.6375
+  }
+ ]
+}

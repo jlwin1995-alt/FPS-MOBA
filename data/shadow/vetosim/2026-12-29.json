@@ -1,0 +1,436 @@
+{
+ "slate": "2026-12-29",
+ "variant": "vetosim",
+ "registered": false,
+ "source": "FPS_Player_Model_2026-12-29_vetosim_SHADOW.xlsx",
+ "built": "2026-12-29 01:50",
+ "matches": {
+  "CS2 [NO MARKET] \u00b7 5S vs LVG": {
+   "maps": [
+    "Ancient",
+    "Nuke",
+    "Inferno"
+   ],
+   "pick1": "Ancient 74%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  },
+  "CS2 \u00b7 MSTAR vs WXM": {
+   "maps": [
+    "Nuke",
+    "Anubis",
+    "Ancient"
+   ],
+   "pick1": "Nuke 47%",
+   "picks_from": "HLTV veto sim (SHADOW, not registered)"
+  }
+ },
+ "rows": [
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Aapestt",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 18.91,
+   "P(over)": 0.7569,
+   "P(over) adj": 0.7569,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Aapestt",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 28.42,
+   "P(over)": 0.7331,
+   "P(over) adj": 0.7331,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "ariucle",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 17.98,
+   "P(over)": 0.6968,
+   "P(over) adj": 0.6968,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "ariucle",
+   "Market": "Maps 1-2 Kills",
+   "Line": 24.5,
+   "Proj": 24.82,
+   "P(over)": 0.5216,
+   "P(over) adj": 0.5216,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "clouden",
+   "Market": "Maps 1-2 HS",
+   "Line": 14,
+   "Proj": 16.32,
+   "P(over)": 0.659,
+   "P(over) adj": 0.659,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "clouden",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 31.11,
+   "P(over)": 0.7079,
+   "P(over) adj": 0.7079,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "neuz",
+   "Market": "Maps 1-2 HS",
+   "Line": 19,
+   "Proj": 20.98,
+   "P(over)": 0.6131,
+   "P(over) adj": 0.6131,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "neuz",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 31.21,
+   "P(over)": 0.6022,
+   "P(over) adj": 0.6022,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "C4LLM3SU3",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 13.18,
+   "P(over)": 0.3695,
+   "P(over) adj": 0.3695,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "C4LLM3SU3",
+   "Market": "Maps 1-2 Kills",
+   "Line": 29.5,
+   "Proj": 27.33,
+   "P(over)": 0.363,
+   "P(over) adj": 0.363,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "EmiliaQAQ",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 18.8,
+   "P(over)": 0.5245,
+   "P(over) adj": 0.5245,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "EmiliaQAQ",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 28.07,
+   "P(over)": 0.473,
+   "P(over) adj": 0.473,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Starry",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 17.5,
+   "P(over)": 0.4147,
+   "P(over) adj": 0.4147,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Starry",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 29.42,
+   "P(over)": 0.3729,
+   "P(over) adj": 0.3729,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Westmelon",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 16.04,
+   "P(over)": 0.372,
+   "P(over) adj": 0.372,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "Westmelon",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28,
+   "Proj": 27.03,
+   "P(over)": 0.4059,
+   "P(over) adj": 0.4059,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "z4kr",
+   "Market": "Maps 1-2 HS",
+   "Line": 9.5,
+   "Proj": 9.11,
+   "P(over)": 0.4514,
+   "P(over) adj": 0.4514,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 [NO MARKET] \u00b7 5S vs LVG",
+   "Player": "z4kr",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 29.78,
+   "P(over)": 0.4556,
+   "P(over) adj": 0.4556,
+   "Maps used": "Ancient / Nuke",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Apraki",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.23,
+   "P(over)": 0.5644,
+   "P(over) adj": 0.6173,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Apraki",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27,
+   "Proj": 27.3,
+   "P(over)": 0.4874,
+   "P(over) adj": 0.5556,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "buster",
+   "Market": "Maps 1-2 HS",
+   "Line": 14.5,
+   "Proj": 15.64,
+   "P(over)": 0.6039,
+   "P(over) adj": 0.6564,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "buster",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 30.53,
+   "P(over)": 0.5018,
+   "P(over) adj": 0.575,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "fineshine",
+   "Market": "Maps 1-2 HS",
+   "Line": 10.5,
+   "Proj": 10.76,
+   "P(over)": 0.5298,
+   "P(over) adj": 0.5763,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "fineshine",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 28.6,
+   "P(over)": 0.3233,
+   "P(over) adj": 0.3907,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Freeman",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 27.9,
+   "P(over)": 0.5257,
+   "P(over) adj": 0.5936,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "kenz1",
+   "Market": "Maps 1-2 HS",
+   "Line": 18.5,
+   "Proj": 17.66,
+   "P(over)": 0.4286,
+   "P(over) adj": 0.4886,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "kenz1",
+   "Market": "Maps 1-2 Kills",
+   "Line": 30.5,
+   "Proj": 29.24,
+   "P(over)": 0.4219,
+   "P(over) adj": 0.4938,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "1romma",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 17.5,
+   "P(over)": 0.5844,
+   "P(over) adj": 0.5477,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "1romma",
+   "Market": "Maps 1-2 Kills",
+   "Line": 27.5,
+   "Proj": 28.56,
+   "P(over)": 0.5665,
+   "P(over) adj": 0.5212,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Kinatie",
+   "Market": "Maps 1-2 HS",
+   "Line": 13.5,
+   "Proj": 14.45,
+   "P(over)": 0.5911,
+   "P(over) adj": 0.559,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Kinatie",
+   "Market": "Maps 1-2 Kills",
+   "Line": 32,
+   "Proj": 31.32,
+   "P(over)": 0.4292,
+   "P(over) adj": 0.3847,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Liesr",
+   "Market": "Maps 1-2 HS",
+   "Line": 17,
+   "Proj": 18.47,
+   "P(over)": 0.5805,
+   "P(over) adj": 0.545,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "Liesr",
+   "Market": "Maps 1-2 Kills",
+   "Line": 31.5,
+   "Proj": 31.6,
+   "P(over)": 0.5058,
+   "P(over) adj": 0.4616,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "outccc",
+   "Market": "Maps 1-2 HS",
+   "Line": 16.5,
+   "Proj": 16.36,
+   "P(over)": 0.4878,
+   "P(over) adj": 0.451,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "outccc",
+   "Market": "Maps 1-2 Kills",
+   "Line": 28.5,
+   "Proj": 27.53,
+   "P(over)": 0.438,
+   "P(over) adj": 0.3941,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "tutu",
+   "Market": "Maps 1-2 HS",
+   "Line": 15.5,
+   "Proj": 16.15,
+   "P(over)": 0.5574,
+   "P(over) adj": 0.5258,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  },
+  {
+   "Match": "CS2 \u00b7 MSTAR vs WXM",
+   "Player": "tutu",
+   "Market": "Maps 1-2 Kills",
+   "Line": 25.5,
+   "Proj": 27.2,
+   "P(over)": 0.6084,
+   "P(over) adj": 0.5706,
+   "Maps used": "Nuke / Anubis",
+   "Rounds used": "21.5 / 21.5"
+  }
+ ]
+}
