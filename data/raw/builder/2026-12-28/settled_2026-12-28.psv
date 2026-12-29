@@ -1,0 +1,25 @@
+part|title|match|player|team|market|line|proj|proj_adj|proj_mf|naive|actual|res|registered|source
+-|CS2|CS2 · LVG vs WXM|1romma|WXM|Maps 1-2 HS|14.5|15.03|13.77|16.32||15|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|1romma|WXM|Maps 1-2 Kills|24.5|26.91|24.63|27.95||21|U|yes|HLTV map-stats · kill matrix 21
+-|CS2|CS2 · LVG vs WXM|C4LLM3SU3|LVG|Maps 1-2 HS|15.5|12.86|13.25|13.92||14|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|C4LLM3SU3|LVG|Maps 1-2 Kills|28.5|25.93|26.73|27.09||39|O|yes|HLTV map-stats · kill matrix 39
+-|CS2|CS2 · LVG vs WXM|EmiliaQAQ|LVG|Maps 1-2 HS|17.5|18.42|19.01|17.14||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|EmiliaQAQ|LVG|Maps 1-2 Kills|28|27.34|28.20|26.66||31|O|yes|HLTV map-stats · kill matrix 31
+-|CS2|CS2 · LVG vs WXM|Kinatie|WXM|Maps 1-2 Kills|28.5|31.13|28.52|32.25||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · LVG vs WXM|Liesr|WXM|Maps 1-2 HS|15.5|18.20|16.68|18.28||10|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Liesr|WXM|Maps 1-2 Kills|28.5|33.61|30.79|33.11||18|U|yes|HLTV map-stats · kill matrix 18
+-|CS2|CS2 · LVG vs WXM|Starry|LVG|Maps 1-2 HS|20|18.25|18.81|20.07||16|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Starry|LVG|Maps 1-2 Kills|32.5|30.44|31.37|32.68||28|U|yes|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · LVG vs WXM|Westmelon|LVG|Maps 1-2 HS|18|16.83|17.33|17.06||11|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Westmelon|LVG|Maps 1-2 Kills|29|27.20|28.02|27.52||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · LVG vs WXM|outccc|WXM|Maps 1-2 HS|14.5|17.02|15.56|16.88||11|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|outccc|WXM|Maps 1-2 Kills|25.5|29.13|26.64|28.81||19|U|yes|HLTV map-stats · kill matrix 19
+-|CS2|CS2 · LVG vs WXM|tutu|WXM|Maps 1-2 HS|14|16.93|15.49|15.99||15|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|tutu|WXM|Maps 1-2 Kills|23|28.26|25.87|27.52||25|O|yes|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · LVG vs WXM|z4kr|LVG|Maps 1-2 HS|11.5|8.29|8.53|9.82||4|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|z4kr|LVG|Maps 1-2 Kills|32.5|27.16|27.99|29.24||26|U|yes|HLTV map-stats · kill matrix 26
+-|DOTA|DOTA · Na`Vi vs LEGION|Niku|Na`Vi|Maps 1-3 Kills|29.5|29.10|||27.00|36|O|yes|OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees
+-|DOTA|DOTA · Na`Vi vs LEGION|Riddys|Na`Vi|Maps 1-3 Kills|11.5|11.64|||10.80|22|O|yes|OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees
+-|DOTA|DOTA · Na`Vi vs LEGION|daze|Na`Vi|Maps 1-3 Kills|14|16.81|||15.60|26|O|yes|OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees
+-|DOTA|DOTA · Na`Vi vs LEGION|gotthejuice|Na`Vi|Maps 1-3 Kills|30.5|28.45|||26.40|25|U|yes|OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees
+-|DOTA|DOTA · Na`Vi vs LEGION|pma|Na`Vi|Maps 1-3 Kills|21.5|21.01|||19.50|23|O|yes|OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees

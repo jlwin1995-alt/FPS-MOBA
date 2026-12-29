@@ -1,0 +1,12 @@
+[
+ {
+  "match": "CS2 \u00b7 LVG vs WXM",
+  "player": "Kinatie",
+  "market": "Maps 1-2 Kills",
+  "actual": 22.0,
+  "source": "builder HLTV map-stats \u00b7 kill matrix 22",
+  "reason": "builder 22.0, ours 21 via bo3.gg",
+  "was": 21,
+  "line": 28.5
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "match": "DOTA · Na`Vi vs LEGION",
+  "player": "Niku",
+  "market": "Maps 1-3 Kills",
+  "actual": 36.0,
+  "source": "builder OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees",
+  "reason": "builder's settled psv; our pull failed the identity check",
+  "line": 29.5
+ },
+ {
+  "match": "DOTA · Na`Vi vs LEGION",
+  "player": "Riddys",
+  "market": "Maps 1-3 Kills",
+  "actual": 22.0,
+  "source": "builder OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees",
+  "reason": "builder's settled psv; our pull failed the identity check",
+  "line": 11.5
+ },
+ {
+  "match": "DOTA · Na`Vi vs LEGION",
+  "player": "daze",
+  "market": "Maps 1-3 Kills",
+  "actual": 26.0,
+  "source": "builder OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees",
+  "reason": "builder's settled psv; our pull failed the identity check",
+  "line": 14
+ },
+ {
+  "match": "DOTA · Na`Vi vs LEGION",
+  "player": "gotthejuice",
+  "market": "Maps 1-3 Kills",
+  "actual": 25.0,
+  "source": "builder OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees",
+  "reason": "builder's settled psv; our pull failed the identity check",
+  "line": 30.5
+ },
+ {
+  "match": "DOTA · Na`Vi vs LEGION",
+  "player": "pma",
+  "market": "Maps 1-3 Kills",
+  "actual": 23.0,
+  "source": "builder OpenDota games 9175741440,9175931169,9176088946 · route 2 player history agrees",
+  "reason": "builder's settled psv; our pull failed the identity check",
+  "line": 21.5
+ }
+]
