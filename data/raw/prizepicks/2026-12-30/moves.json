@@ -1,0 +1,191 @@
+{
+ "captured_utc": "2026-12-30T02:07:52+00:00",
+ "counts": {
+  "same": 18,
+  "moved": 2,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "C4LLM3SU3",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "C4LLM3SU3",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 29.0,
+   "status": "moved",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "EmiliaQAQ",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "EmiliaQAQ",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Starry",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Starry",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Westmelon",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Westmelon",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "z4kr",
+   "market": "Maps 1-2 HS",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "z4kr",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "1romma",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Kinatie",
+   "market": "Maps 1-2 HS",
+   "frozen": 12.5,
+   "board": 13.0,
+   "status": "moved",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Kinatie",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Liesr",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "Liesr",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27,
+   "board": 27.0,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "outccc",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "outccc",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 LVG vs WXM",
+   "player": "tutu",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2026-12-30T03:00:00+00:00"
+  }
+ ]
+}
