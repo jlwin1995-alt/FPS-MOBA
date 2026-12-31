@@ -1,0 +1,21 @@
+part|title|match|player|team|market|line|proj|proj_adj|proj_mf|naive|actual|res|registered|source
+-|CS2|CS2 · LVG vs WXM|1romma|WXM|Maps 1-2 HS|14.5|15.28|13.99|16.43||19|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|1romma|WXM|Maps 1-2 Kills|25.5|27.45|25.11|28.38||30|O|yes|HLTV map-stats · kill matrix 30
+-|CS2|CS2 · LVG vs WXM|C4LLM3SU3|LVG|Maps 1-2 HS|14.5|13.74|14.20|14.97||10|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|C4LLM3SU3|LVG|Maps 1-2 Kills|28.5|27.36|28.28|29.24||27|U|yes|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · LVG vs WXM|EmiliaQAQ|LVG|Maps 1-2 HS|18.5|18.62|19.26|17.46||26|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|EmiliaQAQ|LVG|Maps 1-2 Kills|28.5|27.56|28.49|26.66||43|O|yes|HLTV map-stats · kill matrix 43
+-|CS2|CS2 · LVG vs WXM|Kinatie|WXM|Maps 1-2 HS|12.5|15.34|14.01|14.74||11|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Kinatie|WXM|Maps 1-2 Kills|27.5|32.02|29.32|32.68||26|U|yes|HLTV map-stats · kill matrix 26
+-|CS2|CS2 · LVG vs WXM|Liesr|WXM|Maps 1-2 HS|15|18.25|16.72|17.88||16|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Liesr|WXM|Maps 1-2 Kills|27|33.11|30.32|31.82||28|O|yes|HLTV map-stats · kill matrix 28
+-|CS2|CS2 · LVG vs WXM|Starry|LVG|Maps 1-2 HS|18.5|16.98|17.54|18.20||12|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Starry|LVG|Maps 1-2 Kills|31.5|29.72|30.69|30.96||27|U|yes|HLTV map-stats · kill matrix 27
+-|CS2|CS2 · LVG vs WXM|Westmelon|LVG|Maps 1-2 HS|17.5|15.77|16.27|15.95||21|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|Westmelon|LVG|Maps 1-2 Kills|28.5|25.81|26.63|26.23||33|O|yes|HLTV map-stats · kill matrix 33
+-|CS2|CS2 · LVG vs WXM|outccc|WXM|Maps 1-2 HS|14.5|16.73|15.28|16.60||14|U|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|outccc|WXM|Maps 1-2 Kills|25.5|28.38|25.94|28.38||22|U|yes|HLTV map-stats · kill matrix 22
+-|CS2|CS2 · LVG vs WXM|tutu|WXM|Maps 1-2 HS|14.5|17.54|16.04|16.17||17|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|tutu|WXM|Maps 1-2 Kills|23.5|28.22|25.81|27.09||25|O|yes|HLTV map-stats · kill matrix 25
+-|CS2|CS2 · LVG vs WXM|z4kr|LVG|Maps 1-2 HS|10.5|8.74|9.00|10.09||14|O|yes|HLTV map-stats · CT+T identity
+-|CS2|CS2 · LVG vs WXM|z4kr|LVG|Maps 1-2 Kills|30.5|27.72|28.64|29.67||33|O|yes|HLTV map-stats · kill matrix 33
