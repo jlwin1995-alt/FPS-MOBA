@@ -1,0 +1,740 @@
+{
+ "captured_utc": "2027-01-02T00:44:11+00:00",
+ "counts": {
+  "same": 81,
+  "moved": 0,
+  "off_board": 0,
+  "ambiguous": 0
+ },
+ "legs": [
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "blameF",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "blameF",
+   "market": "Maps 1-2 Kills",
+   "frozen": 33,
+   "board": 33.0,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "faveN",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "faveN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "JDC",
+   "market": "Maps 1-2 HS",
+   "frozen": 16,
+   "board": 16.0,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "JDC",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "tabseN",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 BIG vs 1113",
+   "player": "tabseN",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25,
+   "board": 25.0,
+   "status": "same",
+   "start": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "doc",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "doc",
+   "market": "Maps 1-2 Kills",
+   "frozen": 32.5,
+   "board": 32.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "Gafolo",
+   "market": "Maps 1-2 HS",
+   "frozen": 12.5,
+   "board": 12.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "Gafolo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "koala",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "koala",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "maxxkor",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "maxxkor",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "rdnzao",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 DEN vs FAKEDOI",
+   "player": "rdnzao",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "cairne",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "cairne",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "fear",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "fear",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "jackasmo",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "jackasmo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "Jambo",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "Jambo",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31,
+   "board": 31.0,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "mazay",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "mazay",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30,
+   "board": 30.0,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "Bsover",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "dex",
+   "market": "Maps 1-2 Kills",
+   "frozen": 24.5,
+   "board": 24.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "draken",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28,
+   "board": 28.0,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "hampus",
+   "market": "Maps 1-2 Kills",
+   "frozen": 21,
+   "board": 21.0,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 FNC vs JS",
+   "player": "Svedjehed",
+   "market": "Maps 1-2 Kills",
+   "frozen": 23.5,
+   "board": 23.5,
+   "status": "same",
+   "start": "2027-01-02T16:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "3ippoch",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "3ippoch",
+   "market": "Maps 1-2 Kills",
+   "frozen": 25.5,
+   "board": 25.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "cptkurtka023",
+   "market": "Maps 1-2 HS",
+   "frozen": 19,
+   "board": 19.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "cptkurtka023",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29,
+   "board": 29.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "headtr1ck",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "headtr1ck",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "zeRRoFIX",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "zeRRoFIX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "Ag1l",
+   "market": "Maps 1-2 HS",
+   "frozen": 15,
+   "board": 15.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "Ag1l",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27,
+   "board": 27.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "alex",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "alex",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27,
+   "board": 27.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "dav1g",
+   "market": "Maps 1-2 HS",
+   "frozen": 11.5,
+   "board": 11.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "dav1g",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "mopoz",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "mopoz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "sausol",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 ICE vs KOI",
+   "player": "sausol",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30,
+   "board": 30.0,
+   "status": "same",
+   "start": "2027-01-02T13:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "decenty",
+   "market": "Maps 1-2 HS",
+   "frozen": 16.5,
+   "board": 16.5,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "decenty",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "saadzin",
+   "market": "Maps 1-2 HS",
+   "frozen": 11,
+   "board": 11.0,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "saadzin",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "VINI",
+   "market": "Maps 1-2 HS",
+   "frozen": 13.5,
+   "board": 13.5,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 IMP vs DKR",
+   "player": "VINI",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2027-01-02T21:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "abizz",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "abizz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "naz",
+   "market": "Maps 1-2 HS",
+   "frozen": 18,
+   "board": 18.0,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "naz",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27.5,
+   "board": 27.5,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "tom1jed",
+   "market": "Maps 1-2 HS",
+   "frozen": 19.5,
+   "board": 19.5,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 SHIN vs tt",
+   "player": "tom1jed",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2027-01-02T18:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "DAN9ARMATURA",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "DAN9ARMATURA",
+   "market": "Maps 1-2 Kills",
+   "frozen": 27,
+   "board": 27.0,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 HS",
+   "frozen": 17.5,
+   "board": 17.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "pleynnn",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "SquEzxc",
+   "market": "Maps 1-2 HS",
+   "frozen": 10.5,
+   "board": 10.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "SquEzxc",
+   "market": "Maps 1-2 Kills",
+   "frozen": 30.5,
+   "board": 30.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "SynyX",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "SynyX",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "tw1sterzaza",
+   "market": "Maps 1-2 HS",
+   "frozen": 14.5,
+   "board": 14.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "tw1sterzaza",
+   "market": "Maps 1-2 Kills",
+   "frozen": 26.5,
+   "board": 26.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "AquaRS",
+   "market": "Maps 1-2 HS",
+   "frozen": 18.5,
+   "board": 18.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "AquaRS",
+   "market": "Maps 1-2 Kills",
+   "frozen": 28.5,
+   "board": 28.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "b1st",
+   "market": "Maps 1-2 HS",
+   "frozen": 9.5,
+   "board": 9.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "b1st",
+   "market": "Maps 1-2 Kills",
+   "frozen": 31.5,
+   "board": 31.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "mir",
+   "market": "Maps 1-2 HS",
+   "frozen": 15.5,
+   "board": 15.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "mir",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "tO0RO",
+   "market": "Maps 1-2 HS",
+   "frozen": 18,
+   "board": 18.0,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  },
+  {
+   "match": "CS2 \u00b7 VP vs LUN",
+   "player": "tO0RO",
+   "market": "Maps 1-2 Kills",
+   "frozen": 29.5,
+   "board": 29.5,
+   "status": "same",
+   "start": "2027-01-02T19:00:00+00:00"
+  }
+ ]
+}
